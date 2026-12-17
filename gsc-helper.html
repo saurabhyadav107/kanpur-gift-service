@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>GSC URL Inspection Helper — Totta Elite</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: system-ui, sans-serif; background: #0f172a; color: #e2e8f0; min-height: 100vh; padding: 24px; }
+  h1 { font-size: 22px; font-weight: 700; color: #f8fafc; margin-bottom: 6px; }
+  .subtitle { color: #94a3b8; font-size: 14px; margin-bottom: 28px; }
+  .domain-badge { display: inline-block; background: #1e3a5f; color: #60a5fa; font-size: 12px; padding: 3px 10px; border-radius: 999px; font-weight: 600; margin-bottom: 20px; }
+  .progress-bar-wrap { background: #1e293b; border-radius: 8px; padding: 16px 20px; margin-bottom: 24px; display: flex; align-items: center; gap: 16px; }
+  .progress-label { font-size: 13px; color: #94a3b8; white-space: nowrap; }
+  .bar { flex: 1; height: 8px; background: #334155; border-radius: 4px; overflow: hidden; }
+  .bar-fill { height: 100%; background: linear-gradient(90deg, #22c55e, #16a34a); border-radius: 4px; transition: width 0.4s; }
+  .count { font-size: 13px; font-weight: 700; color: #22c55e; white-space: nowrap; }
+  .section { margin-bottom: 20px; }
+  .section-title { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: #64748b; margin-bottom: 10px; padding-left: 4px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 10px; }
+  .url-card { background: #1e293b; border: 1px solid #334155; border-radius: 10px; padding: 14px 16px; display: flex; align-items: center; gap: 12px; transition: border-color 0.2s; }
+  .url-card.done { border-color: #16a34a; background: #0f2318; }
+  .url-card.done .status-dot { background: #22c55e; }
+  .url-card.done .url-text { color: #86efac; }
+  .status-dot { width: 10px; height: 10px; border-radius: 50%; background: #475569; flex-shrink: 0; transition: background 0.3s; }
+  .url-text { flex: 1; font-size: 12px; color: #94a3b8; font-family: monospace; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .inspect-btn { flex-shrink: 0; background: #1d4ed8; color: #fff; border: none; padding: 6px 14px; border-radius: 6px; font-size: 12px; font-weight: 600; cursor: pointer; transition: background 0.2s, transform 0.1s; text-decoration: none; display: inline-block; white-space: nowrap; }
+  .inspect-btn:hover { background: #2563eb; transform: scale(1.03); }
+  .url-card.done .inspect-btn { background: #15803d; }
+  .url-card.done .inspect-btn:hover { background: #16a34a; }
+  .controls { display: flex; gap: 12px; margin-bottom: 28px; flex-wrap: wrap; }
+  .btn-all { background: #7c3aed; color: #fff; border: none; padding: 10px 22px; border-radius: 8px; font-size: 14px; font-weight: 700; cursor: pointer; transition: background 0.2s; }
+  .btn-all:hover { background: #6d28d9; }
+  .btn-sitemap { background: #0e7490; color: #fff; border: none; padding: 10px 22px; border-radius: 8px; font-size: 14px; font-weight: 700; cursor: pointer; transition: background 0.2s; }
+  .btn-sitemap:hover { background: #0891b2; }
+  .btn-reset { background: #334155; color: #94a3b8; border: none; padding: 10px 22px; border-radius: 8px; font-size: 14px; font-weight: 600; cursor: pointer; }
+  .note { background: #1c2e1c; border: 1px solid #166534; border-radius: 8px; padding: 14px 16px; font-size: 13px; color: #86efac; margin-bottom: 24px; line-height: 1.7; }
+  .note strong { color: #4ade80; }
+</style>
+</head>
+<body>
+
+<h1>🔍 GSC URL Inspection Helper</h1>
+<p class="subtitle">One-click URL Inspection for all 31 pages — Totta Elite</p>
+<div class="domain-badge">totta.kanpureliteservice.com</div>
+
+<div class="note">
+  <strong>How to use:</strong> Click <em>"Inspect"</em> on each URL → Google Search Console opens → check status → if it says <em>"URL is not on Google"</em>, click <strong>Request Indexing</strong> → come back here → click <em>"Mark Done"</em> ✓<br/>
+  Or click <strong>"Open ALL in GSC"</strong> to open all 31 at once (may open many tabs).
+</div>
+
+<div class="progress-bar-wrap">
+  <span class="progress-label">Progress</span>
+  <div class="bar"><div class="bar-fill" id="bar-fill" style="width:0%"></div></div>
+  <span class="count" id="count-label">0 / 31 done</span>
+</div>
+
+<div class="controls">
+  <button class="btn-all" onclick="openAll()">🚀 Open ALL 31 in GSC</button>
+  <button class="btn-sitemap" onclick="openSitemap()">📋 Submit Sitemap in GSC</button>
+  <button class="btn-reset" onclick="resetAll()">↺ Reset Progress</button>
+</div>
+
+<div id="url-list"></div>
+
+<script>
+const BASE_GSC = "https://search.google.com/search-console/inspect?resource_id=sc-domain%3Atotta.kanpureliteservice.com&url=";
+const SITEMAP_URL = "https://search.google.com/search-console/sitemaps?resource_id=sc-domain%3Atotta.kanpureliteservice.com";
+
+const URLS = [
+  { group: "🏠 Homepage", urls: [
+    "https://totta.kanpureliteservice.com/"
+  ]},
+  { group: "🏙️ City Hubs", urls: [
+    "https://totta.kanpureliteservice.com/kanpur",
+    "https://totta.kanpureliteservice.com/lucknow"
+  ]},
+  { group: "📄 Info Pages", urls: [
+    "https://totta.kanpureliteservice.com/about",
+    "https://totta.kanpureliteservice.com/contact",
+    "https://totta.kanpureliteservice.com/reviews",
+    "https://totta.kanpureliteservice.com/faq"
+  ]},
+  { group: "⚙️ Service Pages", urls: [
+    "https://totta.kanpureliteservice.com/services/vip-escorts",
+    "https://totta.kanpureliteservice.com/services/college-models",
+    "https://totta.kanpureliteservice.com/services/independent",
+    "https://totta.kanpureliteservice.com/services/luxury-escorts"
+  ]},
+  { group: "📍 Kanpur Localities (11)", urls: [
+    "https://totta.kanpureliteservice.com/kanpur/civil-lines",
+    "https://totta.kanpureliteservice.com/kanpur/swaroop-nagar",
+    "https://totta.kanpureliteservice.com/kanpur/govind-nagar",
+    "https://totta.kanpureliteservice.com/kanpur/kakadeo",
+    "https://totta.kanpureliteservice.com/kanpur/kidwai-nagar",
+    "https://totta.kanpureliteservice.com/kanpur/mall-road",
+    "https://totta.kanpureliteservice.com/kanpur/rawatpur",
+    "https://totta.kanpureliteservice.com/kanpur/shyam-nagar",
+    "https://totta.kanpureliteservice.com/kanpur/saket-nagar",
+    "https://totta.kanpureliteservice.com/kanpur/kanpur-cantt",
+    "https://totta.kanpureliteservice.com/kanpur/barra"
+  ]},
+  { group: "📍 Lucknow Localities (9)", urls: [
+    "https://totta.kanpureliteservice.com/lucknow/gomti-nagar",
+    "https://totta.kanpureliteservice.com/lucknow/hazratganj",
+    "https://totta.kanpureliteservice.com/lucknow/indira-nagar",
+    "https://totta.kanpureliteservice.com/lucknow/aliganj",
+    "https://totta.kanpureliteservice.com/lucknow/alambagh",
+    "https://totta.kanpureliteservice.com/lucknow/shaheed-path",
+    "https://totta.kanpureliteservice.com/lucknow/mahanagar",
+    "https://totta.kanpureliteservice.com/lucknow/gomti-nagar-extension",
+    "https://totta.kanpureliteservice.com/lucknow/amausi-airport"
+  ]}
+];
+
+// Flatten for indexing
+const ALL_URLS = URLS.flatMap(g => g.urls);
+const TOTAL = ALL_URLS.length;
+
+// Load done state from localStorage
+function getDone() {
+  try { return JSON.parse(localStorage.getItem("gsc_done") || "[]"); } catch { return []; }
+}
+function saveDone(done) {
+  localStorage.setItem("gsc_done", JSON.stringify(done));
+}
+function markDone(url) {
+  const done = getDone();
+  if (!done.includes(url)) done.push(url);
+  saveDone(done);
+  renderAll();
+}
+function resetAll() {
+  localStorage.removeItem("gsc_done");
+  renderAll();
+}
+
+function openAll() {
+  ALL_URLS.forEach(u => window.open(BASE_GSC + encodeURIComponent(u), "_blank"));
+}
+function openSitemap() {
+  window.open(SITEMAP_URL, "_blank");
+}
+
+function renderAll() {
+  const done = getDone();
+  const container = document.getElementById("url-list");
+  container.innerHTML = "";
+
+  URLS.forEach(group => {
+    const sec = document.createElement("div");
+    sec.className = "section";
+    sec.innerHTML = `<div class="section-title">${group.group}</div>`;
+    const grid = document.createElement("div");
+    grid.className = "grid";
+
+    group.urls.forEach(url => {
+      const isDone = done.includes(url);
+      const short = url.replace("https://totta.kanpureliteservice.com", "");
+      const card = document.createElement("div");
+      card.className = "url-card" + (isDone ? " done" : "");
+      card.innerHTML = `
+        <div class="status-dot"></div>
+        <span class="url-text" title="${url}">${short || "/"}</span>
+        <a class="inspect-btn" href="${BASE_GSC}${encodeURIComponent(url)}" target="_blank" onclick="setTimeout(()=>markDone('${url}'),2000)">
+          ${isDone ? "✓ Done" : "Inspect →"}
+        </a>
+      `;
+      grid.appendChild(card);
+    });
+
+    sec.appendChild(grid);
+    container.appendChild(sec);
+  });
+
+  // Update progress
+  const doneCount = done.length;
+  const pct = Math.round((doneCount / TOTAL) * 100);
+  document.getElementById("bar-fill").style.width = pct + "%";
+  document.getElementById("count-label").textContent = doneCount + " / " + TOTAL + " done";
+}
+
+renderAll();
+</script>
+</body>
+</html>

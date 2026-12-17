@@ -448,7 +448,7 @@ export default function AreaDetail() {
   const city = isLucknow ? "Lucknow" : "Kanpur";
   const cityPath = isLucknow ? "/lucknow" : "/kanpur";
   const cleanSlug = area.slug.replace(/^lucknow-/, "");
-  const canonicalUrl = `https://joya.kanpureliteservice.com/${isLucknow ? "lucknow" : "kanpur"}/${cleanSlug}`;
+  const canonicalUrl = `https://totta.kanpureliteservice.com/${isLucknow ? "lucknow" : "kanpur"}/${cleanSlug}`;
 
   const pageTitle = `${area.name} Escorts & Escort Service in ${area.name} ${city} | Call +91 8523045235 / +91 9621326466`;
   const pageDesc = `${area.name} escorts & call girls in ${city} — 100% verified profiles, zero advance payment, pay on arrival. Premier escort service in ${area.name} with 45-minute home & hotel delivery. Call +91 8523045235 or +91 9621326466.`;
@@ -461,10 +461,10 @@ export default function AreaDetail() {
       "name": `Escort Service in ${area.name}`,
       "provider": {
         "@type": "LocalBusiness",
-        "name": `Joya Elite — Escort Service in ${city}`,
+        "name": `Totta Elite — Escort Service in ${city}`,
         "telephone": "+91-8523045235",
         "telephone2": "+91-9621326466",
-        "url": "https://joya.kanpureliteservice.com/",
+        "url": "https://totta.kanpureliteservice.com/",
       },
       "areaServed": {
         "@type": "Place",
@@ -477,8 +477,8 @@ export default function AreaDetail() {
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://joya.kanpureliteservice.com/" },
-        { "@type": "ListItem", "position": 2, "name": `${city} Escort Hub`, "item": `https://joya.kanpureliteservice.com${cityPath}` },
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://totta.kanpureliteservice.com/" },
+        { "@type": "ListItem", "position": 2, "name": `${city} Escort Hub`, "item": `https://totta.kanpureliteservice.com${cityPath}` },
         { "@type": "ListItem", "position": 3, "name": `Escorts in ${area.name}`, "item": canonicalUrl },
       ],
     },
@@ -615,18 +615,18 @@ export default function AreaDetail() {
               <div className="space-y-4">
                 {area.faqs.map((faq, idx) => (
                   <div key={idx} className="p-4 rounded-lg bg-[#140f1c] border border-[#2d2438]">
-                    <h3 className="text-xs sm:text-sm font-bold text-[#f6f3ee] mb-1.5 uppercase" style={{ fontFamily: "Oswald, Poppins, sans-serif" }}>{faq.q}</h3>
+                    <h3 className="text-xs sm:text-sm font-bold text-[#f6f3ee] mb-1.5 uppercase" style={{ fontFamily: "Plus Jakarta Sans, system-ui, sans-serif" }}>{faq.q}</h3>
                     <p className="text-xs sm:text-sm leading-relaxed text-[#c4bdad]">{faq.a}</p>
                   </div>
                 ))}
                 <div className="p-4 rounded-lg bg-[#140f1c] border border-[#2d2438]">
-                  <h3 className="text-xs sm:text-sm font-bold text-[#f6f3ee] mb-1.5 uppercase" style={{ fontFamily: "Oswald, Poppins, sans-serif" }}>How do I book an escort in {area.name}, {city}?</h3>
+                  <h3 className="text-xs sm:text-sm font-bold text-[#f6f3ee] mb-1.5 uppercase" style={{ fontFamily: "Plus Jakarta Sans, system-ui, sans-serif" }}>How do I book an escort in {area.name}, {city}?</h3>
                   <p className="text-xs sm:text-sm leading-relaxed text-[#c4bdad]">
                     Call or WhatsApp <a href={`tel:${phoneNumber}`} className="text-[#dfb76c] font-bold">+91 8523045235</a>. Share your exact address or hotel in {area.name} and your companion preferences. We confirm and dispatch within 45 minutes.
                   </p>
                 </div>
                 <div className="p-4 rounded-lg bg-[#140f1c] border border-[#2d2438]">
-                  <h3 className="text-xs sm:text-sm font-bold text-[#f6f3ee] mb-1.5 uppercase" style={{ fontFamily: "Oswald, Poppins, sans-serif" }}>Is advance payment required in {area.name}?</h3>
+                  <h3 className="text-xs sm:text-sm font-bold text-[#f6f3ee] mb-1.5 uppercase" style={{ fontFamily: "Plus Jakarta Sans, system-ui, sans-serif" }}>Is advance payment required in {area.name}?</h3>
                   <p className="text-xs sm:text-sm leading-relaxed text-[#c4bdad]">
                     No. We operate on a <strong className="text-[#dfb76c]">100% Cash on Arrival</strong> basis across all localities including {area.name}. You pay only after meeting your companion in person.
                   </p>
@@ -636,7 +636,7 @@ export default function AreaDetail() {
 
             {/* Search keyword cloud */}
             <div className="card-luxury p-7">
-              <h3 className="text-xs font-bold text-[#dfb76c] uppercase mb-3 tracking-wider" style={{ fontFamily: "Oswald, Poppins, sans-serif" }}>
+              <h3 className="text-xs font-bold text-[#dfb76c] uppercase mb-3 tracking-wider" style={{ fontFamily: "Plus Jakarta Sans, system-ui, sans-serif" }}>
                 Popular Search Terms — {area.name} {city}
               </h3>
               <div className="flex flex-wrap gap-2 text-xs">
@@ -679,7 +679,7 @@ export default function AreaDetail() {
 
             {/* Trust signals */}
             <div className="card-luxury p-6">
-              <h4 className="text-xs uppercase font-bold text-[#dfb76c] mb-3.5" style={{ fontFamily: "Oswald, Poppins, sans-serif" }}>Why Trust Our Verified Escort Service?</h4>
+              <h4 className="text-xs uppercase font-bold text-[#dfb76c] mb-3.5" style={{ fontFamily: "Plus Jakarta Sans, system-ui, sans-serif" }}>Why Trust Our Verified Escort Service?</h4>
               <div className="space-y-2.5 text-xs text-[#c4bdad]">
                 <div className="flex items-center gap-2"><Shield className="h-3.5 w-3.5 text-[#dfb76c]" /> 100% Private Bookings</div>
                 <div className="flex items-center gap-2"><CheckCircle2 className="h-3.5 w-3.5 text-emerald-400" /> Verified Escort Profiles</div>
@@ -690,7 +690,7 @@ export default function AreaDetail() {
 
             {/* Other areas */}
             <div className="card-luxury p-6">
-              <h4 className="text-xs uppercase font-bold text-[#dfb76c] mb-3.5" style={{ fontFamily: "Oswald, Poppins, sans-serif" }}>Nearby Service Areas</h4>
+              <h4 className="text-xs uppercase font-bold text-[#dfb76c] mb-3.5" style={{ fontFamily: "Plus Jakarta Sans, system-ui, sans-serif" }}>Nearby Service Areas</h4>
               <nav className="flex flex-col gap-2 text-xs text-[#c4bdad]" aria-label="Other service areas">
                 {sidebarAreas.map((a) => (
                   <Link key={a.slug} href={`/${isLucknow ? "lucknow" : "kanpur"}/${a.slug}`} className="hover:text-[#dfb76c] transition-colors">
@@ -703,7 +703,7 @@ export default function AreaDetail() {
 
             {/* Service categories */}
             <div className="card-luxury p-6">
-              <h4 className="text-xs uppercase font-bold text-[#dfb76c] mb-3.5" style={{ fontFamily: "Oswald, Poppins, sans-serif" }}>Companion Categories</h4>
+              <h4 className="text-xs uppercase font-bold text-[#dfb76c] mb-3.5" style={{ fontFamily: "Plus Jakarta Sans, system-ui, sans-serif" }}>Companion Categories</h4>
               <nav className="flex flex-col gap-2 text-xs text-[#c4bdad]" aria-label="Service categories">
                 <Link href="/services/vip-escorts" className="hover:text-[#dfb76c] transition-colors">• VIP Escorts</Link>
                 <Link href="/services/college-models" className="hover:text-[#dfb76c] transition-colors">• College Model Escorts</Link>

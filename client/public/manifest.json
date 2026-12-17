@@ -1,27 +1,35 @@
 {
-  "name": "Kanpur & Lucknow VIP Escorts",
-  "short_name": "Kanpur Escorts",
-  "description": "Premier 24/7 VIP Escorts & Call Girls Directory in Kanpur and Lucknow. 100% Cash on Arrival.",
+  "id": "/",
+  "name": "Totta Elite — Kanpur & Lucknow Escorts",
+  "short_name": "Totta Elite",
+  "description": "Premier 24/7 VIP Escorts & Call Girls Directory in Kanpur and Lucknow. Verified companions, 100% Cash on Arrival, 45-minute express delivery.",
+  "lang": "en-IN",
+  "dir": "ltr",
   "start_url": "/",
+  "scope": "/",
   "display": "standalone",
   "background_color": "#08070b",
-  "theme_color": "#08070b",
-  "orientation": "portrait",
+  "theme_color": "#dfb76c",
+  "orientation": "portrait-primary",
+  "categories": ["lifestyle", "entertainment"],
   "icons": [
     {
       "src": "/favicon.png",
       "sizes": "192x192",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any"
     },
     {
       "src": "/apple-touch-icon.png",
       "sizes": "180x180",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any"
     },
     {
       "src": "/favicon.svg",
       "sizes": "any",
-      "type": "image/svg+xml"
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
     }
   ]
 }

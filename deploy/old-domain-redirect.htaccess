@@ -1,0 +1,19 @@
+# ════════════════════════════════════════════════════════════════
+# .htaccess for the OLD domain — joya.kanpureliteservice.com
+#
+# DO NOT deploy the app here. Upload ONLY this file, renamed to
+# ".htaccess", to the document root that joya.kanpureliteservice.com
+# points to on Hostinger. That subdomain's document root should be
+# otherwise EMPTY (delete/replace whatever old app files are there) —
+# its sole job from now on is to 301-redirect everything to the new
+# domain, totta.kanpureliteservice.com.
+#
+# This does the entire host+protocol switch in a SINGLE hop
+# (http or https joya -> https totta), so there is no redirect chain.
+# QSA preserves any query string; $1 preserves the full path.
+# ════════════════════════════════════════════════════════════════
+
+RewriteEngine On
+
+RewriteCond %{HTTP_HOST} ^(www\.)?joya\.kanpureliteservice\.com$ [NC]
+RewriteRule ^(.*)$ https://totta.kanpureliteservice.com/$1 [R=301,L,QSA]

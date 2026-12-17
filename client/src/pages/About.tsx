@@ -6,12 +6,12 @@ import { Link } from "wouter";
 
 const phoneNumber = "+918523045235";
 const phoneNumber2 = "+919621326466";
-const whatsappUrl2 = "https://wa.me/919621326466?text=Hello%20Joya%20Elite,%20I%20want%20to%20inquire%20about%20booking%20a%20companion.";
+const whatsappUrl2 = "https://wa.me/919621326466?text=Hello%20Totta%20Elite,%20I%20want%20to%20inquire%20about%20booking%20a%20companion.";
 
 export default function About() {
-  const pageTitle = "About Joya Elite | Kanpur & Lucknow Escorts Agency | High-Class Companions";
-  const pageDesc = "Learn about Joya Elite — North India's premier verified companion service across Kanpur and Lucknow. Strict 100% Cash on Arrival, 45-minute hotel delivery, and complete privacy.";
-  const canonicalUrl = "https://joya.kanpureliteservice.com/about";
+  const pageTitle = "About Totta Elite | Kanpur & Lucknow Escorts Agency | High-Class Companions";
+  const pageDesc = "Learn about Totta Elite — North India's premier verified companion service across Kanpur and Lucknow. Strict 100% Cash on Arrival, 45-minute hotel delivery, and complete privacy.";
+  const canonicalUrl = "https://totta.kanpureliteservice.com/about";
 
   const aboutSchema = [
     {
@@ -22,7 +22,7 @@ export default function About() {
           "@type": "ListItem",
           "position": 1,
           "name": "Home",
-          "item": "https://joya.kanpureliteservice.com/"
+          "item": "https://totta.kanpureliteservice.com/"
         },
         {
           "@type": "ListItem",
@@ -41,15 +41,15 @@ export default function About() {
       "mainEntity": {
         "@type": "Organization",
         "name": "Kanpur & Lucknow VIP Escorts",
-        "url": "https://joya.kanpureliteservice.com/",
-        "logo": "https://joya.kanpureliteservice.com/images/banner-2.avif",
+        "url": "https://totta.kanpureliteservice.com/",
+        "logo": "https://totta.kanpureliteservice.com/images/banner-2.avif",
       },
     }
   ];
 
   return (
     <div className="min-h-screen flex flex-col bg-[#08070b] text-[#f6f3ee]">
-      <SEOHead title={pageTitle} description={pageDesc} canonicalUrl={canonicalUrl} keywords="about joya elite, kanpur escorts agency, lucknow escorts agency, verified escorts up" schema={aboutSchema} />
+      <SEOHead title={pageTitle} description={pageDesc} canonicalUrl={canonicalUrl} keywords="about totta elite, kanpur escorts agency, lucknow escorts agency, verified escorts up" schema={aboutSchema} />
       <Header />
 
       {/* Breadcrumbs */}
@@ -124,10 +124,10 @@ export default function About() {
             The #1 Escort Service &amp; Call Girls <span className="gradient-text-gold">Standard in Kanpur &amp; Lucknow</span>
           </h2>
           <p>
-            Founded to elevate the companion directory landscape in Uttar Pradesh, Joya Elite bridges the gap between discerning guests and verified independent companions. Whether you are a business executive visiting Kanpur's industrial corridors or a corporate traveller staying in Lucknow's luxury hotel sector in Gomti Nagar, we provide an unmatched level of privacy, punctuality, and charm.
+            Founded to elevate the companion directory landscape in Uttar Pradesh, Totta Elite bridges the gap between discerning guests and verified independent companions. Whether you are a business executive visiting Kanpur's industrial corridors or a corporate traveller staying in Lucknow's luxury hotel sector in Gomti Nagar, we provide an unmatched level of privacy, punctuality, and charm.
           </p>
           <p>
-            Unlike unverified online classifieds, Joya Elite operates with absolute transparency. We do not charge registration fees, consultation charges, or advance deposits. Our clients enjoy complete peace of mind knowing that every date is handled with dignity, respect, and zero financial risk.
+            Unlike unverified online classifieds, Totta Elite operates with absolute transparency. We do not charge registration fees, consultation charges, or advance deposits. Our clients enjoy complete peace of mind knowing that every date is handled with dignity, respect, and zero financial risk.
           </p>
 
           <div className="pt-8 flex flex-wrap justify-center gap-4 text-center">

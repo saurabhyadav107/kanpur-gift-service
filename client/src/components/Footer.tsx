@@ -1,34 +1,33 @@
-import { Phone, MessageCircle, ShieldCheck, Heart, Sparkles, MapPin } from "lucide-react";
-import { Link } from "wouter";
+import { Phone, MessageCircle, ShieldCheck, Sparkles, MapPin } from "lucide-react";
 
 const phoneNumber = "+918523045235";
 const phoneNumber2 = "+919621326466";
 
 export function Footer() {
   const kanpurAreas = [
-    { name: "Civil Lines", slug: "civil-lines" },
-    { name: "Swaroop Nagar", slug: "swaroop-nagar" },
-    { name: "Govind Nagar", slug: "govind-nagar" },
-    { name: "Kidwai Nagar", slug: "kidwai-nagar" },
-    { name: "Kakadeo", slug: "kakadeo" },
-    { name: "Mall Road", slug: "mall-road" },
-    { name: "Rawatpur", slug: "rawatpur" },
-    { name: "Shyam Nagar", slug: "shyam-nagar" },
-    { name: "Saket Nagar", slug: "saket-nagar" },
-    { name: "Kanpur Cantt", slug: "kanpur-cantt" },
-    { name: "Barra", slug: "barra" },
+    { name: "Civil Lines",   href: "/kanpur/civil-lines" },
+    { name: "Swaroop Nagar", href: "/kanpur/swaroop-nagar" },
+    { name: "Mall Road",     href: "/kanpur/mall-road" },
+    { name: "Kakadeo",       href: "/kanpur/kakadeo" },
+    { name: "Govind Nagar",  href: "/kanpur/govind-nagar" },
+    { name: "Kidwai Nagar",  href: "/kanpur/kidwai-nagar" },
+    { name: "Rawatpur",      href: "/kanpur/rawatpur" },
+    { name: "Kanpur Cantt",  href: "/kanpur/kanpur-cantt" },
+    { name: "Shyam Nagar",   href: "/kanpur/shyam-nagar" },
+    { name: "Saket Nagar",   href: "/kanpur/saket-nagar" },
+    { name: "Barra",         href: "/kanpur/barra" },
   ];
 
   const lucknowAreas = [
-    { name: "Gomti Nagar", slug: "gomti-nagar" },
-    { name: "Hazratganj", slug: "hazratganj" },
-    { name: "Indira Nagar", slug: "indira-nagar" },
-    { name: "Aliganj", slug: "aliganj" },
-    { name: "Alambagh", slug: "alambagh" },
-    { name: "Shaheed Path", slug: "shaheed-path" },
-    { name: "Mahanagar", slug: "mahanagar" },
-    { name: "Gomti Nagar Ext", slug: "gomti-nagar-extension" },
-    { name: "Amausi Airport", slug: "amausi-airport" },
+    { name: "Gomti Nagar",     href: "/lucknow/gomti-nagar" },
+    { name: "Hazratganj",      href: "/lucknow/hazratganj" },
+    { name: "Indira Nagar",    href: "/lucknow/indira-nagar" },
+    { name: "Aliganj",         href: "/lucknow/aliganj" },
+    { name: "Shaheed Path",    href: "/lucknow/shaheed-path" },
+    { name: "Alambagh",        href: "/lucknow/alambagh" },
+    { name: "Mahanagar",       href: "/lucknow/mahanagar" },
+    { name: "Gomti Nagar Ext", href: "/lucknow/gomti-nagar-extension" },
+    { name: "Amausi Airport",  href: "/lucknow/amausi-airport" },
   ];
 
   return (
@@ -58,7 +57,7 @@ export function Footer() {
               </div>
             </div>
             <p className="leading-relaxed text-[#c4bdad]">
-              North India's premier verified call girls and high-class escort directory for Kanpur and Lucknow. Enjoy 100% Cash on Arrival, zero advance deposits, and express 45-minute hotel suite or private residence delivery.
+              North India's premier verified call girls and high-class companion directory for Kanpur and Lucknow. Enjoy 100% Cash on Arrival, zero advance deposits, and express 45-minute hotel suite or private residence delivery.
             </p>
             <div className="space-y-2 pt-2 text-[#e4decb]">
               <div className="flex items-center gap-2">
@@ -76,27 +75,26 @@ export function Footer() {
             </div>
           </div>
 
-          {/* Quick Pages */}
+          {/* Quick Anchor Navigation */}
           <div>
             <h4
               className="text-xs uppercase tracking-widest mb-4 font-bold text-[#f6f3ee] flex items-center gap-2"
-              style={{ fontFamily: "Oswald, Poppins, sans-serif" }}
+              style={{ fontFamily: "Plus Jakarta Sans, system-ui, sans-serif" }}
             >
-              <span className="w-2 h-2 rounded-full bg-[#dfb76c]" /> Verified Escort Service Portals
+              <span className="w-2 h-2 rounded-full bg-[#dfb76c]" /> Directory Navigation
             </h4>
             <div className="flex flex-col gap-2.5 text-[#c4bdad]">
-              <Link href="/" className="hover:text-[#dfb76c] transition-colors">Home Page</Link>
-              <Link href="/kanpur" className="hover:text-[#dfb76c] transition-colors">Kanpur Hub (/kanpur)</Link>
-              <Link href="/lucknow" className="hover:text-[#dfb76c] transition-colors">Lucknow Hub (/lucknow)</Link>
-              <Link href="/profiles" className="hover:text-[#dfb76c] transition-colors">All Models Directory</Link>
-              <Link href="/services/vip-escorts" className="hover:text-[#dfb76c] transition-colors">VIP Companion Services</Link>
-              <Link href="/services/college-models" className="hover:text-[#dfb76c] transition-colors">College Models Directory</Link>
-              <Link href="/services/independent" className="hover:text-[#dfb76c] transition-colors">Independent Companions</Link>
-              <Link href="/services/luxury-escorts" className="hover:text-[#dfb76c] transition-colors">Luxury Escorts Directory</Link>
-              <Link href="/reviews" className="hover:text-[#dfb76c] transition-colors">Client Reviews &amp; Ratings</Link>
-              <Link href="/about" className="hover:text-[#dfb76c] transition-colors">About Us &amp; Standards</Link>
-              <Link href="/contact" className="hover:text-[#dfb76c] transition-colors">Contact Us &amp; Helplines</Link>
-              <Link href="/faq" className="hover:text-[#dfb76c] transition-colors">Frequently Asked Questions</Link>
+              <a href="#models" className="hover:text-[#dfb76c] transition-colors">Verified Models Gallery</a>
+              <a href="#cities-coverage" className="hover:text-[#dfb76c] transition-colors">Kanpur &amp; Lucknow Coverage</a>
+              <a href="#services" className="hover:text-[#dfb76c] transition-colors">VIP Companion Services</a>
+              <a href="#quick-booking" className="hover:text-[#dfb76c] transition-colors">4-Step Booking Guide</a>
+              <a href="#pricing-policy" className="hover:text-[#dfb76c] transition-colors">Pricing &amp; Zero Advance Policy</a>
+              <a href="/pricing" className="hover:text-[#dfb76c] transition-colors">Pricing Guide (INR)</a>
+              <a href="/about" className="hover:text-[#dfb76c] transition-colors">About Us &amp; Standards</a>
+              <a href="#reviews" className="hover:text-[#dfb76c] transition-colors">Client Reviews &amp; Ratings</a>
+              <a href="/faq" className="hover:text-[#dfb76c] transition-colors">Frequently Asked Questions</a>
+              <a href="/contact" className="hover:text-[#dfb76c] transition-colors">Contact 24/7 Helplines</a>
+              <a href="/terms" className="hover:text-[#dfb76c] transition-colors">Terms, Privacy &amp; Legal Policy</a>
             </div>
           </div>
 
@@ -104,20 +102,20 @@ export function Footer() {
           <div>
             <h4
               className="text-xs uppercase tracking-widest mb-4 font-bold text-[#f6f3ee] flex items-center gap-2"
-              style={{ fontFamily: "Oswald, Poppins, sans-serif" }}
+              style={{ fontFamily: "Plus Jakarta Sans, system-ui, sans-serif" }}
             >
-              <MapPin className="h-3 w-3 text-[#dfb76c]" /> Kanpur Locations
+              <MapPin className="h-3 w-3 text-[#dfb76c]" /> Kanpur Hub Sectors
             </h4>
             <div className="grid grid-cols-2 gap-x-2 gap-y-2 text-[#c4bdad]">
               {kanpurAreas.map((area) => (
-                <Link
-                  key={area.slug}
-                  href={`/kanpur/${area.slug}`}
+                <a
+                  key={area.name}
+                  href={area.href}
                   className="hover:text-[#dfb76c] transition-colors truncate"
                   title={`Escorts in ${area.name} Kanpur`}
                 >
                   • {area.name}
-                </Link>
+                </a>
               ))}
             </div>
           </div>
@@ -126,20 +124,20 @@ export function Footer() {
           <div>
             <h4
               className="text-xs uppercase tracking-widest mb-4 font-bold text-[#f6f3ee] flex items-center gap-2"
-              style={{ fontFamily: "Oswald, Poppins, sans-serif" }}
+              style={{ fontFamily: "Playfair Display, Georgia, serif" }}
             >
-              <MapPin className="h-3 w-3 text-[#dfb76c]" /> Lucknow Locations
+              <MapPin className="h-3 w-3 text-[#dfb76c]" /> Lucknow Hub Sectors
             </h4>
             <div className="grid grid-cols-2 gap-x-2 gap-y-2 text-[#c4bdad]">
               {lucknowAreas.map((area) => (
-                <Link
-                  key={area.slug}
-                  href={`/lucknow/${area.slug}`}
+                <a
+                  key={area.name}
+                  href={area.href}
                   className="hover:text-[#dfb76c] transition-colors truncate"
                   title={`Escorts in ${area.name} Lucknow`}
                 >
                   • {area.name}
-                </Link>
+                </a>
               ))}
             </div>
           </div>
@@ -148,16 +146,15 @@ export function Footer() {
         {/* Bottom Bar */}
         <div className="pt-8 border-t border-[#282033] flex flex-col md:flex-row items-center justify-between gap-4 text-[#a89f8f] text-[11px]">
           <div>
-            © {new Date().getFullYear()} Joya Elite (`joya.kanpureliteservice.com`). All rights reserved. <span className="inline-block px-2 py-0.5 ml-2 rounded bg-amber-950/40 text-[#dfb76c] border border-amber-600/30 text-[10px] font-bold">18+ Adults Only</span>
+            © {new Date().getFullYear()} Totta Elite (`totta.kanpureliteservice.com`). All rights reserved. <span className="inline-block px-2 py-0.5 ml-2 rounded bg-amber-950/40 text-[#dfb76c] border border-amber-600/30 text-[10px] font-bold">18+ Adults Only</span>
           </div>
           <div className="flex items-center gap-6">
-            <Link href="/about" className="hover:text-[#dfb76c] transition-colors">Privacy Policy</Link>
-            <Link href="/about" className="hover:text-[#dfb76c] transition-colors">Terms of Service</Link>
-            <Link href="/faq" className="hover:text-[#dfb76c] transition-colors">Disclaimers</Link>
+            <a href="/terms" className="hover:text-[#dfb76c] transition-colors">Privacy Policy</a>
+            <a href="/terms" className="hover:text-[#dfb76c] transition-colors">Terms of Service</a>
+            <a href="/faq" className="hover:text-[#dfb76c] transition-colors">Disclaimers</a>
           </div>
         </div>
       </div>
     </footer>
   );
 }
-

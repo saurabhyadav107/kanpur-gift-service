@@ -1,15 +1,21 @@
 # ══════════════════════════════════════════════════════════════════
 # robots.txt — Kanpur & Lucknow VIP Escorts Service
-# Domain: https://joya.kanpureliteservice.com
+# Domain: https://totta.kanpureliteservice.com
+# Updated: 2026-09-17
 # ══════════════════════════════════════════════════════════════════
 
+# ── Content Signals ───────────────────────────────────────────────
+Content-Signal: search=yes, ai-train=no
+
+# ── Global catch-all ──────────────────────────────────────────────
 User-agent: *
 Allow: /
+Allow: /.well-known/
 Disallow: /api/
 Disallow: /admin/
 Disallow: /private/
 
-# Allow all critical static assets & resources for rendering
+# Allow critical static assets & resources for rendering
 Allow: /images/
 Allow: /assets/
 Allow: /favicon.ico
@@ -23,36 +29,48 @@ Allow: *.webp
 Allow: *.avif
 Allow: *.svg
 
-# Googlebot specific directives
+# ── Googlebot ─────────────────────────────────────────────────────
 User-agent: Googlebot
 Allow: /
 Allow: /images/
 Allow: /assets/
+Disallow: /api/
+Disallow: /admin/
+Disallow: /private/
 
-# Googlebot-Image specific directives
+# ── Googlebot-Image ───────────────────────────────────────────────
 User-agent: Googlebot-Image
 Allow: /images/
 Allow: /assets/
 
-# Bingbot specific directives
+# ── Bingbot ───────────────────────────────────────────────────────
 User-agent: Bingbot
 Allow: /
 Allow: /images/
 Allow: /assets/
+Disallow: /api/
+Disallow: /admin/
+Disallow: /private/
 
-# Applebot specific directives
+# ── Applebot ──────────────────────────────────────────────────────
 User-agent: Applebot
 Allow: /
 
-# DuckDuckBot specific directives
+# ── DuckDuckBot ───────────────────────────────────────────────────
 User-agent: DuckDuckBot
 Allow: /
 
-# Yandex specific directives
+# ── Yandex ────────────────────────────────────────────────────────
 User-agent: Yandex
 Allow: /
+Crawl-delay: 2
 
-# Social Media Crawlers (OpenGraph / Rich Snippets)
+# ── Baidu ─────────────────────────────────────────────────────────
+User-agent: Baiduspider
+Allow: /
+Crawl-delay: 2
+
+# ── Social Media Crawlers (OpenGraph / Rich Snippets) ─────────────
 User-agent: Twitterbot
 Allow: /
 
@@ -62,7 +80,10 @@ Allow: /
 User-agent: WhatsApp
 Allow: /
 
-# AI Crawlers & Scrapers
+User-agent: LinkedInBot
+Allow: /
+
+# ── AI Crawlers & Scrapers ────────────────────────────────────────
 User-agent: GPTBot
 Allow: /
 Allow: /llms.txt
@@ -75,5 +96,16 @@ User-agent: PerplexityBot
 Allow: /
 Allow: /llms.txt
 
-# XML Sitemap Location
-Sitemap: https://joya.kanpureliteservice.com/sitemap.xml
+User-agent: anthropic-ai
+Allow: /
+Allow: /llms.txt
+
+# ── SEO Audit Bots ───────────────────────────────────────────────
+User-agent: AhrefsBot
+Crawl-delay: 2
+
+User-agent: SemrushBot
+Crawl-delay: 2
+
+# ── XML Sitemap Location ─────────────────────────────────────────
+Sitemap: https://totta.kanpureliteservice.com/sitemap.xml

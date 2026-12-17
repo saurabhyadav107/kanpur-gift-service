@@ -8,8 +8,8 @@ import { Link } from "wouter";
 
 const phoneNumber = "+918523045235";
 const phoneNumber2 = "+919621326466";
-const whatsappUrl = "https://wa.me/918523045235?text=Hello%20Joya%20Elite,%20I%20want%20to%20book%20a%20companion%20in%20Lucknow.";
-const whatsappUrl2 = "https://wa.me/919621326466?text=Hello%20Joya%20Elite,%20I%20want%20to%20book%20a%20companion%20in%20Lucknow.";
+const whatsappUrl = "https://wa.me/918523045235?text=Hello%20Totta%20Elite,%20I%20want%20to%20book%20a%20companion%20in%20Lucknow.";
+const whatsappUrl2 = "https://wa.me/919621326466?text=Hello%20Totta%20Elite,%20I%20want%20to%20book%20a%20companion%20in%20Lucknow.";
 
 const lucknowLocalities = [
   { name: "Gomti Nagar", slug: "gomti-nagar", pincode: "226010", status: "VIP Corridor • 45 Min Delivery", popular: true, desc: "Lucknow's premier corporate and luxury hotel hub near Hyatt Regency." },
@@ -33,7 +33,7 @@ const lucknowProfiles: Profile[] = [
 ];
 
 const lucknowFaqs = [
-  { q: "Is advance payment required for escort booking in Lucknow?", a: "No. Joya Elite operates on a strict 100% Cash on Arrival policy across all Lucknow localities. You pay nothing until meeting your companion in person." },
+  { q: "Is advance payment required for escort booking in Lucknow?", a: "No. Totta Elite operates on a strict 100% Cash on Arrival policy across all Lucknow localities. You pay nothing until meeting your companion in person." },
   { q: "Which areas in Lucknow do you cover for hotel and home delivery?", a: "We provide 24/7 express delivery across Gomti Nagar, Hazratganj, Indira Nagar, Aliganj, Alambagh, Shaheed Path, Gomti Nagar Extension, Mahanagar, and Amausi Airport." },
   { q: "Can I book outcalls to luxury hotels in Gomti Nagar & Hazratganj?", a: "Yes. We regularly serve clients at top luxury hotels including Hyatt Regency Gomti Nagar, Taj Mahal Lucknow (Hazratganj), Renaissance Lucknow, Novotel, and Hilton Garden Inn." },
   { q: "How fast will my companion arrive in Lucknow?", a: "Companions typically arrive at your hotel suite or residence within 35 to 45 minutes of booking confirmation." }
@@ -43,9 +43,9 @@ export default function LucknowHub() {
   const [selectedProfile, setSelectedProfile] = useState<Profile | null>(null);
   const [openFaq, setOpenFaq] = useState<number | null>(null);
 
-  const title = "Lucknow Escorts | #1 Escort Service in Lucknow | Verified Call Girls | Joya Elite";
-  const desc = "Premier Lucknow Escorts Hub. Verified call girls, VIP companions & independent models across Gomti Nagar, Hazratganj, Indira Nagar, Aliganj & Shaheed Path. 100% Cash on Arrival, 45-min delivery. Call +91 8523045235.";
-  const keywords = "lucknow escorts, escort in lucknow, lucknow call girls, escort service in lucknow, independent escorts lucknow, gomti nagar escort, hazratganj call girl, aliganj escort, shaheed path escort, indira nagar call girl";
+  const title = "Lucknow Escorts & Executive Companion Directory | Totta Elite";
+  const desc = "Discreet 18+ companion service across Lucknow — Gomti Nagar, Hazratganj, Indira Nagar, Aliganj, Shaheed Path, and Amausi Airport. Cash on arrival, private enquiry. Call +91 8523045235.";
+  const keywords = "lucknow escorts, escort in lucknow, lucknow companion service, gomti nagar escort, hazratganj lucknow, shaheed path lucknow, indira nagar lucknow, aliganj lucknow";
 
   const lucknowSchema = [
     {
@@ -56,28 +56,44 @@ export default function LucknowHub() {
           "@type": "ListItem",
           "position": 1,
           "name": "Home",
-          "item": "https://joya.kanpureliteservice.com/"
+          "item": "https://totta.kanpureliteservice.com/"
         },
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "Lucknow Escorts Hub",
-          "item": "https://joya.kanpureliteservice.com/lucknow"
+          "name": "Lucknow Escorts",
+          "item": "https://totta.kanpureliteservice.com/lucknow"
         }
       ]
     },
     {
       "@context": "https://schema.org",
       "@type": "LocalBusiness",
-      "name": "Lucknow VIP Escorts & Call Girls Service",
-      "url": "https://joya.kanpureliteservice.com/lucknow",
-      "telephone": "+91-8523045235",
-      "image": "https://joya.kanpureliteservice.com/images/lucknow-401.jpg",
+      "name": "Totta Elite — Lucknow Companion Service",
+      "url": "https://totta.kanpureliteservice.com/lucknow",
+      "telephone": ["+91-8523045235", "+91-9621326466"],
+      "image": "https://totta.kanpureliteservice.com/images/lucknow-401.jpg",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Lucknow",
+        "addressRegion": "Uttar Pradesh",
+        "postalCode": "226010",
+        "addressCountry": "IN"
+      },
       "areaServed": {
         "@type": "City",
         "name": "Lucknow"
       },
       "priceRange": "₹₹₹"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": lucknowFaqs.map((f) => ({
+        "@type": "Question",
+        "name": f.q,
+        "acceptedAnswer": { "@type": "Answer", "text": f.a }
+      }))
     }
   ];
 
@@ -87,7 +103,7 @@ export default function LucknowHub() {
 
   return (
     <div className="min-h-screen flex flex-col bg-[#08070b] text-[#f6f3ee]">
-      <SEOHead title={title} description={desc} canonicalUrl="https://joya.kanpureliteservice.com/lucknow" keywords={keywords} schema={lucknowSchema} />
+      <SEOHead title={title} description={desc} canonicalUrl="https://totta.kanpureliteservice.com/lucknow" keywords={keywords} schema={lucknowSchema} />
       <Header />
 
       {/* Breadcrumbs */}
@@ -169,7 +185,7 @@ export default function LucknowHub() {
               <div key={p.id} className="card-luxury overflow-hidden flex flex-col justify-between cursor-pointer group" onClick={() => setSelectedProfile(p)}>
                 <div>
                   <div className="relative h-80 overflow-hidden">
-                    <img src={p.image} alt={`${p.name} - ${p.category} in ${p.location} Lucknow`} className="h-full w-full object-cover object-top group-hover:scale-105 transition-transform duration-700" loading="lazy" />
+                    <img src={p.image} alt={`${p.name} - ${p.category} in ${p.location} Lucknow`} width={400} height={320} className="h-full w-full object-cover object-top group-hover:scale-105 transition-transform duration-700" loading="lazy" />
                     <div className="absolute inset-0 bg-gradient-to-t from-[#0d0a13] via-transparent to-transparent opacity-90" />
                     <div className="absolute top-3 left-3"><span className="badge-vip shadow-md">{p.category}</span></div>
                     <div className="absolute bottom-3 left-3 text-xs text-[#f6f3ee] font-semibold flex items-center gap-1"><MapPin className="h-3.5 w-3.5 text-[#dfb76c]" /> {p.location}, Lucknow</div>
@@ -202,25 +218,70 @@ export default function LucknowHub() {
         <div className="mx-auto max-w-5xl px-4 space-y-10 text-left">
           <div>
             <h2 className="text-2xl sm:text-3xl font-bold uppercase text-[#f6f3ee] mb-4" style={{ fontFamily: "Playfair Display, Georgia, serif" }}>
-              Lucknow Escorts &amp; VIP Call Girls — <span className="gradient-text-gold">#1 Companion Agency in Lucknow</span>
+              Executive &amp; Private Companionship Across <span className="gradient-text-gold">Lucknow</span>
             </h2>
             <p className="text-xs sm:text-sm leading-relaxed text-[#c4bdad] mb-4">
-              Welcome to the official <strong>Lucknow Escorts Hub</strong> on <strong>Joya Elite</strong>. We offer high-profile, 100% verified <strong>Lucknow Call Girls</strong>, VIP models, independent escorts, and college student companions available 24/7 across Lucknow, Uttar Pradesh. Whether you are staying at a 5-star hotel in Gomti Nagar, attending conferences near Shaheed Path, or visiting Hazratganj, our agency guarantees express 45-minute hotel room delivery with 100% Cash on Arrival and zero advance deposit.
+              As Uttar Pradesh's capital and a major hospitality center, Lucknow welcomes corporate visitors, conference guests, and travellers staying around Vibhuti Khand in Gomti Nagar, the heritage boulevard of Hazratganj, and the modern Shaheed Path expressway. Our Lucknow desk coordinates discreet 18+ companion introductions tailored to hotel suite visits and private residential appointments.
             </p>
-            <p className="text-xs sm:text-sm leading-relaxed text-[#c4bdad]">Lucknow is the cultural and administrative heart of Uttar Pradesh. Our luxury escort service caters to high-profile travelers, executive delegates, and discerning gentlemen who require absolute discretion, verified beauty, and zero financial risks.</p>
+            <p className="text-xs sm:text-sm leading-relaxed text-[#c4bdad]">
+              From transit stays near Charbagh (Alambagh) and Amausi Airport to quiet residential blocks in Indira Nagar, Aliganj, and Mahanagar, every arrangement follows a strict Cash on Arrival policy with no advance deposit.
+            </p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             <div className="card-luxury p-5">
-              <h3 className="text-sm font-bold text-[#dfb76c] uppercase mb-2" style={{ fontFamily: "Playfair Display, Georgia, serif" }}>VIP Escorts in Gomti Nagar</h3>
-              <p className="text-xs leading-relaxed text-[#c4bdad]">Supermodel-class VIP companions for luxury hotel suite appointments near Hyatt Regency, Renaissance, and Novotel Lucknow.</p>
+              <h3 className="text-sm font-bold text-[#dfb76c] uppercase mb-2" style={{ fontFamily: "Playfair Display, Georgia, serif" }}>Gomti Nagar &amp; Vibhuti Khand</h3>
+              <p className="text-xs leading-relaxed text-[#c4bdad] mb-3">Executive companions accustomed to 5-star business hotels, formal dinners, and corporate hospitality along Gomti Nagar and Shaheed Path.</p>
+              <Link href="/services/luxury-escorts" className="text-xs font-bold text-[#dfb76c] hover:underline inline-flex items-center gap-1">
+                Luxury 5-Star Escorts <ArrowRight className="h-3 w-3" />
+              </Link>
             </div>
             <div className="card-luxury p-5">
-              <h3 className="text-sm font-bold text-[#dfb76c] uppercase mb-2" style={{ fontFamily: "Playfair Display, Georgia, serif" }}>Independent Escorts in Hazratganj</h3>
-              <p className="text-xs leading-relaxed text-[#c4bdad]">Mature, elegant independent call girls offering private dates and romantic evenings near Taj Hotel Hazratganj.</p>
+              <h3 className="text-sm font-bold text-[#dfb76c] uppercase mb-2" style={{ fontFamily: "Playfair Display, Georgia, serif" }}>Hazratganj &amp; Central Lucknow</h3>
+              <p className="text-xs leading-relaxed text-[#c4bdad] mb-3">Independent companions for unhurried evening conversations and private hotel outcalls in the cultural heart of Lucknow.</p>
+              <Link href="/services/independent" className="text-xs font-bold text-[#dfb76c] hover:underline inline-flex items-center gap-1">
+                Independent Escorts <ArrowRight className="h-3 w-3" />
+              </Link>
             </div>
             <div className="card-luxury p-5">
-              <h3 className="text-sm font-bold text-[#dfb76c] uppercase mb-2" style={{ fontFamily: "Playfair Display, Georgia, serif" }}>College Models in Indira Nagar &amp; Aliganj</h3>
-              <p className="text-xs leading-relaxed text-[#c4bdad]">Charming, youthful companions for casual dinners, city tours, and private hotel suite dates with zero advance fees.</p>
+              <h3 className="text-sm font-bold text-[#dfb76c] uppercase mb-2" style={{ fontFamily: "Playfair Display, Georgia, serif" }}>Indira Nagar, Aliganj &amp; Transit</h3>
+              <p className="text-xs leading-relaxed text-[#c4bdad] mb-3">Adult (18+) companion options for North Lucknow neighbourhoods as well as quick transit visits near Alambagh and Amausi Airport.</p>
+              <Link href="/services/college-models" className="text-xs font-bold text-[#dfb76c] hover:underline inline-flex items-center gap-1">
+                College Models <ArrowRight className="h-3 w-3" />
+              </Link>
+            </div>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 pt-4">
+            <div className="card-luxury p-6">
+              <h3 className="text-base font-bold text-[#dfb76c] uppercase mb-3" style={{ fontFamily: "Playfair Display, Georgia, serif" }}>
+                How Lucknow Bookings Work
+              </h3>
+              <ol className="space-y-2 text-xs text-[#c4bdad] list-decimal list-inside leading-relaxed">
+                <li>Reach our Lucknow concierge by phone or WhatsApp with your sector (e.g., Gomti Nagar, Hazratganj, Amausi) and preferred schedule.</li>
+                <li>Receive available companion options and select the profile that suits your evening.</li>
+                <li>Settle the agreed fee in cash or direct UPI only after meeting in person — never pay in advance.</li>
+              </ol>
+            </div>
+            <div className="card-luxury p-6">
+              <h3 className="text-base font-bold text-[#dfb76c] uppercase mb-3" style={{ fontFamily: "Playfair Display, Georgia, serif" }}>
+                Discretion, Safety &amp; Useful Links
+              </h3>
+              <p className="text-xs text-[#c4bdad] leading-relaxed mb-4">
+                Strictly for consenting adults (18+). Companions arrive in understated civilian attire to respect hotel and residential privacy across Lucknow.
+              </p>
+              <div className="flex flex-wrap gap-3 text-xs">
+                <Link href="/services/vip-escorts" className="text-[#dfb76c] hover:underline">VIP Escorts</Link>
+                <span className="text-[#524663]">•</span>
+                <Link href="/pricing" className="text-[#dfb76c] hover:underline">Pricing (INR)</Link>
+                <span className="text-[#524663]">•</span>
+                <Link href="/reviews" className="text-[#dfb76c] hover:underline">Client Reviews</Link>
+                <span className="text-[#524663]">•</span>
+                <Link href="/faq" className="text-[#dfb76c] hover:underline">Full FAQ</Link>
+                <span className="text-[#524663]">•</span>
+                <Link href="/contact" className="text-[#dfb76c] hover:underline">Contact</Link>
+                <span className="text-[#524663]">•</span>
+                <Link href="/terms" className="text-[#dfb76c] hover:underline">Terms &amp; Privacy</Link>
+              </div>
             </div>
           </div>
         </div>
@@ -239,13 +300,32 @@ export default function LucknowHub() {
               return (
                 <div key={idx} className="card-luxury p-5 cursor-pointer transition-all" onClick={() => toggleFaq(idx)}>
                   <div className="flex items-center justify-between gap-4">
-                    <h3 className="font-bold text-[#f6f3ee] text-sm sm:text-base uppercase" style={{ fontFamily: "Oswald, Poppins, sans-serif" }}>{faq.q}</h3>
+                    <h3 className="font-bold text-[#f6f3ee] text-sm sm:text-base uppercase" style={{ fontFamily: "Plus Jakarta Sans, system-ui, sans-serif" }}>{faq.q}</h3>
                     <ChevronDown className={`h-4 w-4 text-[#dfb76c] shrink-0 transition-transform ${isOpen ? "rotate-180" : ""}`} />
                   </div>
                   {isOpen && <p className="text-xs sm:text-sm leading-relaxed text-[#c4bdad] mt-3 pt-3 border-t border-[#2d2438]">{faq.a}</p>}
                 </div>
               );
             })}
+          </div>
+        </div>
+      </section>
+
+      <section className="py-12 bg-[#0c0911] border-t border-[#282033]/60">
+        <div className="mx-auto max-w-4xl px-4 text-center">
+          <h2 className="text-xl sm:text-2xl font-bold uppercase text-[#f6f3ee] mb-3" style={{ fontFamily: "Playfair Display, Georgia, serif" }}>
+            Enquire for <span className="gradient-text-gold">Lucknow</span> Availability
+          </h2>
+          <p className="text-xs sm:text-sm text-[#c4bdad] mb-6">
+            Contact our Lucknow concierge desk directly for 18+ companion availability across Gomti Nagar, Hazratganj, and all city sectors.
+          </p>
+          <div className="flex flex-wrap justify-center gap-4">
+            <a href={`tel:${phoneNumber}`} className="btn-luxury-gold text-xs sm:text-sm px-6 py-3">
+              <Phone className="h-4 w-4 inline mr-2" /> Call +91 8523045235
+            </a>
+            <a href={whatsappUrl} target="_blank" rel="noreferrer" className="btn-luxury-emerald text-xs sm:text-sm px-6 py-3">
+              <MessageCircle className="h-4 w-4 inline mr-2" /> WhatsApp Lucknow Desk
+            </a>
           </div>
         </div>
       </section>

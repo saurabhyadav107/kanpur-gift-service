@@ -3,7 +3,7 @@ import { Phone, MessageCircle, MapPin, X, Star, Sparkles, ShieldCheck } from "lu
 
 const phoneNumber = "+918523045235";
 const phoneNumber2 = "+919621326466";
-const whatsappUrl2 = "https://wa.me/919621326466?text=Hello%20Joya%20Elite,%20I%20want%20to%20inquire%20about%20booking%20a%20companion.";
+const whatsappUrl2 = "https://wa.me/919621326466?text=Hello%20Totta%20Elite,%20I%20want%20to%20inquire%20about%20booking%20a%20companion.";
 
 export interface Profile {
   id: number;
@@ -44,12 +44,17 @@ export function ProfileModal({ profile, onClose }: { profile: Profile | null; on
         </button>
 
         <div className="md:w-2/5 relative" style={{ minHeight: "300px" }}>
-          <img
-            src={profile.image}
-            alt={profile.alt}
-            className="h-full w-full object-cover object-top"
-            style={{ maxHeight: "520px" }}
-          />
+          <picture>
+            {profile.image.endsWith('.webp') && (
+              <source srcSet={profile.image} type="image/webp" />
+            )}
+            <img
+              src={profile.image.endsWith('.webp') ? profile.image.replace('.webp', '.jpg') : profile.image}
+              alt={profile.alt}
+              className="h-full w-full object-cover object-top"
+              style={{ maxHeight: "520px" }}
+            />
+          </picture>
           <div className="absolute inset-0" style={{ background: "linear-gradient(to top, #0d0a13 0%, transparent 40%)" }} />
           
           <div className="absolute top-3 left-3">

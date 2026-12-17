@@ -14,13 +14,13 @@ export default function ContactUs() {
       <SEOHead
         title="Contact Us & Booking Helplines | Kanpur & Lucknow Escorts"
         description="Contact Kanpur & Lucknow Escorts for fast 24/7 companion booking. Call Helpline 1: +91 8523045235 or Helpline 2: +91 9621326466."
-        canonicalUrl="https://joya.kanpureliteservice.com/contact"
+        canonicalUrl="https://totta.kanpureliteservice.com/contact"
         keywords="contact kanpur escorts, call girl number lucknow, companion helpline kanpur"
       />
       <Navbar />
 
       <section className="py-16 text-center border-b" style={{ background: "linear-gradient(135deg, #180509, #2b0811)", borderColor: "#3d1018" }}>
-        <h1 className="text-3xl sm:text-5xl font-bold uppercase text-white mb-4" style={{ fontFamily: "Oswald, sans-serif" }}>
+        <h1 className="text-3xl sm:text-5xl font-bold uppercase text-white mb-4" style={{ fontFamily: "Plus Jakarta Sans, system-ui, sans-serif" }}>
           Contact Us &amp; <span className="gradient-text-pink">Booking Helplines</span>
         </h1>
         <p className="max-w-2xl mx-auto text-sm sm:text-base text-pink-200">
@@ -31,7 +31,7 @@ export default function ContactUs() {
       <main className="flex-grow py-16">
         <div className="mx-auto max-w-5xl px-4 grid grid-cols-1 md:grid-cols-2 gap-8">
           <div className="p-8 rounded space-y-6" style={{ background: "#140509", border: "1px solid #3d1018" }}>
-            <h2 className="text-2xl font-bold uppercase text-white" style={{ fontFamily: "Oswald, sans-serif" }}>
+            <h2 className="text-2xl font-bold uppercase text-white" style={{ fontFamily: "Plus Jakarta Sans, system-ui, sans-serif" }}>
               24/7 Phone &amp; WhatsApp Helplines
             </h2>
             <p className="text-sm leading-relaxed" style={{ color: "#d4aab3" }}>
@@ -52,7 +52,7 @@ export default function ContactUs() {
           </div>
 
           <div className="p-8 rounded space-y-6" style={{ background: "#140509", border: "1px solid #3d1018" }}>
-            <h2 className="text-2xl font-bold uppercase text-white" style={{ fontFamily: "Oswald, sans-serif" }}>
+            <h2 className="text-2xl font-bold uppercase text-white" style={{ fontFamily: "Plus Jakarta Sans, system-ui, sans-serif" }}>
               City Coverage Areas
             </h2>
             

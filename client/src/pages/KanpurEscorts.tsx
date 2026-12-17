@@ -161,7 +161,7 @@ export default function KanpurEscorts() {
 
   const title = "Kanpur Escorts & Call Girls | Escort Service in Kanpur | Call +91 8523045235";
   const desc = "Verified Kanpur escorts and call girls — Civil Lines, Swaroop Nagar, Kakadeo, Govind Nagar & Mall Road. 100% pay on arrival, zero advance payment. Fast 45-min home/hotel delivery. Call +91 8523045235 / +91 9621326466.";
-  const canonical = "https://joya.kanpureliteservice.com/kanpur-escorts";
+  const canonical = "https://totta.kanpureliteservice.com/kanpur-escorts";
   const keywords = "kanpur escorts, escort in kanpur, kanpur call girls, call girl in kanpur, escort service kanpur, civil lines escort kanpur, swaroop nagar call girl, kakadeo escorts, govind nagar call girl";
 
   return (
@@ -175,7 +175,7 @@ export default function KanpurEscorts() {
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-semibold mb-4" style={{ background: "rgba(233,30,115,0.2)", border: "1px solid rgba(233,30,115,0.4)", color: "#ff6b9d" }}>
             <MapPin className="h-4 w-4" /> KANPUR COMPANION SERVICE
           </div>
-          <h1 className="text-3xl sm:text-5xl font-bold uppercase text-white mb-4" style={{ fontFamily: "Oswald, sans-serif", letterSpacing: "0.04em" }}>
+          <h1 className="text-3xl sm:text-5xl font-bold uppercase text-white mb-4" style={{ fontFamily: "Plus Jakarta Sans, system-ui, sans-serif", letterSpacing: "0.04em" }}>
             Kanpur <span className="gradient-text-pink">Escorts &amp; Call Girls</span>
           </h1>
           <p className="max-w-3xl mx-auto text-sm sm:text-base leading-relaxed mb-6" style={{ color: "#d4aab3" }}>
@@ -199,7 +199,7 @@ export default function KanpurEscorts() {
       <main className="flex-grow py-16">
         <div className="mx-auto max-w-7xl px-4">
           <div className="text-center mb-10">
-            <h2 className="text-2xl sm:text-3xl font-bold uppercase text-white mb-2" style={{ fontFamily: "Oswald, sans-serif" }}>
+            <h2 className="text-2xl sm:text-3xl font-bold uppercase text-white mb-2" style={{ fontFamily: "Plus Jakarta Sans, system-ui, sans-serif" }}>
               Verified Kanpur <span className="gradient-text-pink">Companion Profiles</span>
             </h2>
             <p className="text-xs sm:text-sm" style={{ color: "#c2929a" }}>Select any model profile to inspect bio, rating, details and direct booking links.</p>
@@ -215,7 +215,7 @@ export default function KanpurEscorts() {
                   <div className="absolute bottom-3 left-3 flex items-center gap-1 text-xs" style={{ color: "#d4aab3" }}><MapPin className="h-3 w-3 text-pink-500" /> {p.location}, Kanpur</div>
                 </div>
                 <div className="p-4">
-                  <h3 className="text-white font-bold text-lg uppercase" style={{ fontFamily: "Oswald, sans-serif" }}>{p.name}, <span className="text-pink-500">{p.age}</span></h3>
+                  <h3 className="text-white font-bold text-lg uppercase" style={{ fontFamily: "Plus Jakarta Sans, system-ui, sans-serif" }}>{p.name}, <span className="text-pink-500">{p.age}</span></h3>
                   <p className="text-xs line-clamp-2 my-2" style={{ color: "#c2929a" }}>{p.bio}</p>
                   <div className="flex items-center justify-between text-xs pt-2 border-t" style={{ borderColor: "#3d1018", color: "#fcd34d" }}>
                     <span>★ {p.rating} ({p.reviewsCount})</span>
@@ -228,7 +228,7 @@ export default function KanpurEscorts() {
 
           {/* Kanpur Area Landing Page Quick Links */}
           <div className="p-8 rounded" style={{ background: "#140509", border: "1px solid #3d1018" }}>
-            <h3 className="text-xl font-bold uppercase text-white mb-6" style={{ fontFamily: "Oswald, sans-serif" }}>📍 Kanpur Locality Pages</h3>
+            <h3 className="text-xl font-bold uppercase text-white mb-6" style={{ fontFamily: "Plus Jakarta Sans, system-ui, sans-serif" }}>📍 Kanpur Locality Pages</h3>
             <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4 text-xs">
               {kanpurAreas.map((a) => (
                 <a key={a.slug} href={`/areas/${a.slug}`} className="p-3 rounded hover:border-pink-500 transition-colors flex items-center gap-2" style={{ background: "#1a0709", border: "1px solid #3d1018", color: "#f5e6ea" }}>

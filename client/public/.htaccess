@@ -1,19 +1,79 @@
 # ════════════════════════════════════════════
-# .htaccess — joya.kanpureliteservice.com
+# .htaccess — totta.kanpureliteservice.com
 # Upload to your Hostinger public_html root
 # ════════════════════════════════════════════
+
+# ── Custom 404 for missing pages ─────────────
+ErrorDocument 404 /404.html
+
+# ── Disable auto trailing-slash redirect ──────
+# prerender.mjs writes each route as a real directory (e.g. /kanpur/index.html).
+# Without this, the server 301-redirects /kanpur -> /kanpur/ before serving it,
+# adding a needless extra hop on every canonical URL. All asset paths in this app
+# are root-absolute (/assets/..., /images/...), so disabling it is safe.
+DirectorySlash Off
 
 # ── Force HTTPS ──────────────────────────────
 RewriteEngine On
 RewriteCond %{HTTPS} off
 RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 
-# ── React SPA: route all paths to index.html ─
+# ── Never rewrite .well-known (MCP Server Card, etc.) ──
+RewriteRule ^\.well-known/ - [L]
+
+# ── Serve Markdown when an agent requests Accept: text/markdown ──
+RewriteCond %{HTTP:Accept} text/markdown [NC]
+RewriteCond %{REQUEST_URI} !\.md$ [NC]
+RewriteCond %{REQUEST_URI} !^/llms\.txt$ [NC]
+RewriteCond %{REQUEST_URI} ^/?$ [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ /index.md [L,T=text/markdown;charset=utf-8]
+
+# ── Serve prerendered directory routes directly (no trailing-slash redirect) ──
+# Belt-and-braces alongside "DirectorySlash Off" above, in case the host's
+# server doesn't honor that directive from .htaccess. If the requested path
+# (no trailing slash) is a real directory containing an index.html, serve it
+# directly instead of letting the server redirect to add the slash first.
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteCond %{REQUEST_FILENAME}/index.html -f
+RewriteRule ^(.*[^/])$ $1/index.html [L]
+
+# ── 301 Redirects: Old /areas/ URL scheme → canonical city URLs ──
+# Lucknow areas
+RewriteRule ^areas/indranagar/?$            /lucknow/indira-nagar [R=301,L]
+RewriteRule ^areas/indira-nagar/?$          /lucknow/indira-nagar [R=301,L]
+RewriteRule ^areas/gomtinagar/?$            /lucknow/gomti-nagar [R=301,L]
+RewriteRule ^areas/gomti-nagar/?$           /lucknow/gomti-nagar [R=301,L]
+RewriteRule ^areas/hazratganj/?$            /lucknow/hazratganj [R=301,L]
+RewriteRule ^areas/aliganj/?$               /lucknow/aliganj [R=301,L]
+RewriteRule ^areas/alambagh/?$              /lucknow/alambagh [R=301,L]
+RewriteRule ^areas/shaheedpath/?$           /lucknow/shaheed-path [R=301,L]
+RewriteRule ^areas/shaheed-path/?$          /lucknow/shaheed-path [R=301,L]
+RewriteRule ^areas/mahanagar/?$             /lucknow/mahanagar [R=301,L]
+RewriteRule ^areas/gomti-nagar-extension/?$ /lucknow/gomti-nagar-extension [R=301,L]
+RewriteRule ^areas/amausi-airport/?$        /lucknow/amausi-airport [R=301,L]
+RewriteRule ^areas/amausi/?$                /lucknow/amausi-airport [R=301,L]
+# Kanpur areas
+RewriteRule ^areas/civil-lines/?$           /kanpur/civil-lines [R=301,L]
+RewriteRule ^areas/swaroop-nagar/?$         /kanpur/swaroop-nagar [R=301,L]
+RewriteRule ^areas/govind-nagar/?$          /kanpur/govind-nagar [R=301,L]
+RewriteRule ^areas/kakadeo/?$               /kanpur/kakadeo [R=301,L]
+RewriteRule ^areas/kidwai-nagar/?$          /kanpur/kidwai-nagar [R=301,L]
+RewriteRule ^areas/mall-road/?$             /kanpur/mall-road [R=301,L]
+RewriteRule ^areas/rawatpur/?$              /kanpur/rawatpur [R=301,L]
+RewriteRule ^areas/shyam-nagar/?$           /kanpur/shyam-nagar [R=301,L]
+RewriteRule ^areas/saket-nagar/?$           /kanpur/saket-nagar [R=301,L]
+RewriteRule ^areas/kanpur-cantt/?$          /kanpur/kanpur-cantt [R=301,L]
+RewriteRule ^areas/barra/?$                 /kanpur/barra [R=301,L]
+# Any remaining /areas/ fallback → kanpur hub
+RewriteRule ^areas/?$                       /kanpur [R=301,L]
+
+# ── Missing pages return a real HTTP 404 (no SPA 200 catch-all) ──
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME} !-d
-RewriteRule ^(.*)$ /index.html [L]
+RewriteRule ^ - [R=404,L]
 
-# ── Security & Cache Headers ───────────────────
+# ── Security, Agent Link & Cache Headers ───────────────────
 <IfModule mod_headers.c>
   Header set X-Content-Type-Options "nosniff"
   Header set X-Frame-Options "SAMEORIGIN"
@@ -21,6 +81,22 @@ RewriteRule ^(.*)$ /index.html [L]
   Header set Referrer-Policy "strict-origin-when-cross-origin"
   # HSTS — tells browsers & Google to ALWAYS use HTTPS (1 year)
   Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains"
+
+  <FilesMatch "\.(html|htm)$">
+    Header set Link "</llms.txt>; rel=\"alternate\"; type=\"text/markdown\", </.well-known/mcp/server-card.json>; rel=\"describedby\"; type=\"application/json\""
+    Header merge Vary "Accept"
+  </FilesMatch>
+
+  <FilesMatch "\.(md|markdown)$">
+    Header set Content-Type "text/markdown; charset=utf-8"
+    Header set Link "</llms.txt>; rel=\"alternate\"; type=\"text/markdown\", </.well-known/mcp/server-card.json>; rel=\"describedby\"; type=\"application/json\""
+    Header merge Vary "Accept"
+  </FilesMatch>
+
+  <Files "server-card.json">
+    Header set Content-Type "application/json; charset=utf-8"
+    Header set Cache-Control "public, max-age=3600"
+  </Files>
 
   <FilesMatch "\.(avif|webp|jpg|jpeg|png|gif|ico|svg|woff2?|css|js)$">
     Header set Cache-Control "max-age=31536000, public, immutable"

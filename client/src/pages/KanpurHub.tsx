@@ -8,8 +8,8 @@ import { MapPin, Phone, MessageCircle, ArrowRight, ShieldCheck, Star, Sparkles, 
 
 const phoneNumber = "+918523045235";
 const phoneNumber2 = "+919621326466";
-const whatsappUrl = "https://wa.me/918523045235?text=Hello%20Joya%20Elite,%20I%20want%20to%20book%20a%20companion%20in%20Kanpur.";
-const whatsappUrl2 = "https://wa.me/919621326466?text=Hello%20Joya%20Elite,%20I%20want%20to%20book%20a%20companion%20in%20Kanpur.";
+const whatsappUrl = "https://wa.me/918523045235?text=Hello%20Totta%20Elite,%20I%20want%20to%20book%20a%20companion%20in%20Kanpur.";
+const whatsappUrl2 = "https://wa.me/919621326466?text=Hello%20Totta%20Elite,%20I%20want%20to%20book%20a%20companion%20in%20Kanpur.";
 
 const kanpurLocalities = [
   { name: "Civil Lines", slug: "civil-lines", pincode: "208001", status: "VIP Corridor • 45 Min Delivery", popular: true, desc: "Kanpur's premier administrative and high-profile hotel district." },
@@ -79,7 +79,7 @@ const kanpurProfiles: Profile[] = [
 const kanpurFaqs = [
   {
     q: "Is advance payment required for escort booking in Kanpur?",
-    a: "Never. Joya Elite operates on a 100% Cash on Arrival policy across all Kanpur localities. You pay only after meeting your companion in person at your hotel or residence."
+    a: "Never. Totta Elite operates on a 100% Cash on Arrival policy across all Kanpur localities. You pay only after meeting your companion in person at your hotel or residence."
   },
   {
     q: "Which areas in Kanpur do you cover for 45-minute delivery?",
@@ -91,7 +91,7 @@ const kanpurFaqs = [
   },
   {
     q: "Are the companion profile photos authentic?",
-    a: "Yes, 100%. All profiles featured on Joya Elite Kanpur Hub have undergone verification. What you preview on WhatsApp is exactly who arrives."
+    a: "Yes, 100%. All profiles featured on Totta Elite Kanpur Hub have undergone verification. What you preview on WhatsApp is exactly who arrives."
   }
 ];
 
@@ -99,9 +99,9 @@ export default function KanpurHub() {
   const [selectedProfile, setSelectedProfile] = useState<Profile | null>(null);
   const [openFaq, setOpenFaq] = useState<number | null>(null);
 
-  const title = "Kanpur Escorts | #1 Escort Service in Kanpur | Verified Call Girls | Joya Elite";
-  const desc = "Premier Kanpur Escorts Hub. Verified call girls, VIP companions & independent models across Civil Lines, Swaroop Nagar, Kakadeo, Govind Nagar & Mall Road. 100% Cash on Arrival, 45-min delivery. Call +91 8523045235.";
-  const keywords = "kanpur escorts, escort in kanpur, kanpur call girls, escort service in kanpur, independent escorts kanpur, civil lines escort, swaroop nagar call girl, kakadeo escort, mall road escort, govind nagar call girl";
+  const title = "Kanpur Escorts & VIP Companion Service | Totta Elite";
+  const desc = "Discreet 18+ companion and escort directory for Kanpur — Civil Lines, Swaroop Nagar, Mall Road, Kakadeo, and South Kanpur. Cash on arrival, zero advance. Call +91 8523045235.";
+  const keywords = "kanpur escorts, escort in kanpur, kanpur companion service, civil lines escort, swaroop nagar kanpur, kakadeo kanpur, mall road kanpur, govind nagar kanpur";
 
   const kanpurSchema = [
     {
@@ -112,28 +112,45 @@ export default function KanpurHub() {
           "@type": "ListItem",
           "position": 1,
           "name": "Home",
-          "item": "https://joya.kanpureliteservice.com/"
+          "item": "https://totta.kanpureliteservice.com/"
         },
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "Kanpur Escorts Hub",
-          "item": "https://joya.kanpureliteservice.com/kanpur"
+          "name": "Kanpur Escorts",
+          "item": "https://totta.kanpureliteservice.com/kanpur"
         }
       ]
     },
     {
       "@context": "https://schema.org",
       "@type": "LocalBusiness",
-      "name": "Kanpur VIP Escorts & Call Girls Service",
-      "url": "https://joya.kanpureliteservice.com/kanpur",
-      "telephone": "+91-8523045235",
-      "image": "https://joya.kanpureliteservice.com/images/301.jpg",
+      "name": "Totta Elite — Kanpur Companion Service",
+      "url": "https://totta.kanpureliteservice.com/kanpur",
+      "telephone": ["+91-8523045235", "+91-9621326466"],
+      "image": "https://totta.kanpureliteservice.com/images/301.jpg",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Civil Lines",
+        "addressLocality": "Kanpur",
+        "addressRegion": "Uttar Pradesh",
+        "postalCode": "208001",
+        "addressCountry": "IN"
+      },
       "areaServed": {
         "@type": "City",
         "name": "Kanpur"
       },
       "priceRange": "₹₹₹"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": kanpurFaqs.map((f) => ({
+        "@type": "Question",
+        "name": f.q,
+        "acceptedAnswer": { "@type": "Answer", "text": f.a }
+      }))
     }
   ];
 
@@ -143,7 +160,7 @@ export default function KanpurHub() {
 
   return (
     <div className="min-h-screen flex flex-col bg-[#08070b] text-[#f6f3ee]">
-      <SEOHead title={title} description={desc} canonicalUrl="https://joya.kanpureliteservice.com/kanpur" keywords={keywords} schema={kanpurSchema} />
+      <SEOHead title={title} description={desc} canonicalUrl="https://totta.kanpureliteservice.com/kanpur" keywords={keywords} schema={kanpurSchema} />
       <Header />
 
       {/* Breadcrumbs */}
@@ -273,6 +290,8 @@ export default function KanpurHub() {
                     <img
                       src={p.image}
                       alt={`${p.name} - ${p.category} in ${p.location} Kanpur`}
+                      width={400}
+                      height={320}
                       className="h-full w-full object-cover object-top group-hover:scale-105 transition-transform duration-700"
                       loading="lazy"
                     />
@@ -337,7 +356,7 @@ export default function KanpurHub() {
               Kanpur Escorts &amp; Call Girls — <span className="gradient-text-gold">#1 Verified Escort Service in Kanpur</span>
             </h2>
             <p className="text-xs sm:text-sm leading-relaxed text-[#c4bdad] mb-4">
-              Welcome to the official <strong>Kanpur Escorts Hub</strong> on <strong>Joya Elite</strong>. We offer high-class, 100% verified <strong>Kanpur Call Girls</strong>, VIP escorts, independent companions, college models, and housewife call girls available for 24/7 Incall and Outcall bookings across Kanpur, Uttar Pradesh. Whether you are staying at a luxury 5-star hotel on Mall Road, a private residence in Civil Lines, or a cozy apartment in Swaroop Nagar, our escort service guarantees doorstep arrival within 45 minutes with 100% Cash on Arrival and zero advance payment required.
+              Welcome to the official <strong>Kanpur Escorts Hub</strong> on <strong>Totta Elite</strong>. We offer high-class, 100% verified <strong>Kanpur Call Girls</strong>, VIP escorts, independent companions, college models, and housewife call girls available for 24/7 Incall and Outcall bookings across Kanpur, Uttar Pradesh. Whether you are staying at a luxury 5-star hotel on Mall Road, a private residence in Civil Lines, or a cozy apartment in Swaroop Nagar, our escort service guarantees doorstep arrival within 45 minutes with 100% Cash on Arrival and zero advance payment required.
             </p>
             <p className="text-xs sm:text-sm leading-relaxed text-[#c4bdad]">
               Kanpur is Uttar Pradesh's commercial capital, attracting business travelers, corporate delegates, and luxury seekers. Our escort agency in Kanpur caters to gentlemen who value privacy, elegance, clean hygienic accommodation, and authentic companion profiles.
@@ -349,25 +368,69 @@ export default function KanpurHub() {
               <h3 className="text-sm font-bold text-[#dfb76c] uppercase mb-2" style={{ fontFamily: "Playfair Display, Georgia, serif" }}>
                 VIP Escorts in Civil Lines &amp; Mall Road
               </h3>
-              <p className="text-xs leading-relaxed text-[#c4bdad]">
-                Supermodel-class VIP call girls for luxury hotel outcalls along Mall Road and Civil Lines hotel corridor. Ideal for corporate dinners and VIP suite appointments.
+              <p className="text-xs leading-relaxed text-[#c4bdad] mb-3">
+                Discreet companions for hotel outcalls along Mall Road and the Civil Lines corridor, suited for business travelers and private evening dinners.
               </p>
+              <Link href="/services/vip-escorts" className="text-xs font-bold text-[#dfb76c] hover:underline inline-flex items-center gap-1">
+                VIP Escorts <ArrowRight className="h-3 w-3" />
+              </Link>
             </div>
             <div className="card-luxury p-5">
               <h3 className="text-sm font-bold text-[#dfb76c] uppercase mb-2" style={{ fontFamily: "Playfair Display, Georgia, serif" }}>
                 College Models in Swaroop Nagar &amp; Kakadeo
               </h3>
-              <p className="text-xs leading-relaxed text-[#c4bdad]">
-                Youthful, sweet-tempered college model companions near Swaroop Nagar restaurants and Kakadeo coaching hub. Perfect for fun casual dates and romantic outings.
+              <p className="text-xs leading-relaxed text-[#c4bdad] mb-3">
+                Adult (18+) companion introductions near Swaroop Nagar dining avenues and Kakadeo residential blocks for relaxed social outings.
               </p>
+              <Link href="/services/college-models" className="text-xs font-bold text-[#dfb76c] hover:underline inline-flex items-center gap-1">
+                College Models <ArrowRight className="h-3 w-3" />
+              </Link>
             </div>
             <div className="card-luxury p-5">
               <h3 className="text-sm font-bold text-[#dfb76c] uppercase mb-2" style={{ fontFamily: "Playfair Display, Georgia, serif" }}>
-                Independent Companions in Govind Nagar
+                Independent Companions in South Kanpur
               </h3>
-              <p className="text-xs leading-relaxed text-[#c4bdad]">
-                Mature, affectionate independent escorts and housewife companions in South Kanpur (Govind Nagar, Kidwai Nagar, Barra) for discreet home visits.
+              <p className="text-xs leading-relaxed text-[#c4bdad] mb-3">
+                Direct independent companion arrangements across Govind Nagar, Kidwai Nagar, Saket Nagar, and Barra with cash on arrival.
               </p>
+              <Link href="/services/independent" className="text-xs font-bold text-[#dfb76c] hover:underline inline-flex items-center gap-1">
+                Independent Escorts <ArrowRight className="h-3 w-3" />
+              </Link>
+            </div>
+          </div>
+
+          {/* Booking Process, Privacy & Safety */}
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 pt-4">
+            <div className="card-luxury p-6">
+              <h3 className="text-base font-bold text-[#dfb76c] uppercase mb-3" style={{ fontFamily: "Playfair Display, Georgia, serif" }}>
+                Kanpur Enquiry &amp; Booking Process
+              </h3>
+              <ol className="space-y-2 text-xs text-[#c4bdad] list-decimal list-inside leading-relaxed">
+                <li>Call or message our Kanpur helpline with your locality or hotel zone and preferred timing.</li>
+                <li>Review available companion profiles and confirm your selection on WhatsApp.</li>
+                <li>Meet your companion in person and settle payment via Cash on Arrival or direct UPI — zero advance deposit.</li>
+              </ol>
+            </div>
+            <div className="card-luxury p-6">
+              <h3 className="text-base font-bold text-[#dfb76c] uppercase mb-3" style={{ fontFamily: "Playfair Display, Georgia, serif" }}>
+                Privacy, Safety &amp; 18+ Policy
+              </h3>
+              <p className="text-xs text-[#c4bdad] leading-relaxed mb-4">
+                All services are strictly for consenting adults (18+) only. We never ask for advance online payments or registration fees, and we keep client enquiries confidential.
+              </p>
+              <div className="flex flex-wrap gap-3 text-xs">
+                <Link href="/services/luxury-escorts" className="text-[#dfb76c] hover:underline">Luxury 5-Star Escorts</Link>
+                <span className="text-[#524663]">•</span>
+                <Link href="/pricing" className="text-[#dfb76c] hover:underline">Pricing (INR)</Link>
+                <span className="text-[#524663]">•</span>
+                <Link href="/reviews" className="text-[#dfb76c] hover:underline">Client Reviews</Link>
+                <span className="text-[#524663]">•</span>
+                <Link href="/faq" className="text-[#dfb76c] hover:underline">Full FAQ</Link>
+                <span className="text-[#524663]">•</span>
+                <Link href="/contact" className="text-[#dfb76c] hover:underline">Contact</Link>
+                <span className="text-[#524663]">•</span>
+                <Link href="/terms" className="text-[#dfb76c] hover:underline">Terms &amp; Privacy</Link>
+              </div>
             </div>
           </div>
         </div>
@@ -394,7 +457,7 @@ export default function KanpurHub() {
                   onClick={() => toggleFaq(idx)}
                 >
                   <div className="flex items-center justify-between gap-4">
-                    <h3 className="font-bold text-[#f6f3ee] text-sm sm:text-base uppercase" style={{ fontFamily: "Oswald, Poppins, sans-serif" }}>
+                    <h3 className="font-bold text-[#f6f3ee] text-sm sm:text-base uppercase" style={{ fontFamily: "Plus Jakarta Sans, system-ui, sans-serif" }}>
                       {faq.q}
                     </h3>
                     <ChevronDown className={`h-4 w-4 text-[#dfb76c] shrink-0 transition-transform ${isOpen ? "rotate-180" : ""}`} />
@@ -407,6 +470,26 @@ export default function KanpurHub() {
                 </div>
               );
             })}
+          </div>
+        </div>
+      </section>
+
+      {/* ─── BOTTOM KANPUR ENQUIRY CTA ─── */}
+      <section className="py-12 bg-[#0c0911] border-t border-[#282033]/60">
+        <div className="mx-auto max-w-4xl px-4 text-center">
+          <h2 className="text-xl sm:text-2xl font-bold uppercase text-[#f6f3ee] mb-3" style={{ fontFamily: "Playfair Display, Georgia, serif" }}>
+            Ready to Enquire in <span className="gradient-text-gold">Kanpur</span>?
+          </h2>
+          <p className="text-xs sm:text-sm text-[#c4bdad] mb-6">
+            Speak directly with our Kanpur concierge desk for 18+ companion availability and Cash on Arrival bookings.
+          </p>
+          <div className="flex flex-wrap justify-center gap-4">
+            <a href={`tel:${phoneNumber}`} className="btn-luxury-gold text-xs sm:text-sm px-6 py-3">
+              <Phone className="h-4 w-4 inline mr-2" /> Call +91 8523045235
+            </a>
+            <a href={whatsappUrl} target="_blank" rel="noreferrer" className="btn-luxury-emerald text-xs sm:text-sm px-6 py-3">
+              <MessageCircle className="h-4 w-4 inline mr-2" /> WhatsApp Kanpur Desk
+            </a>
           </div>
         </div>
       </section>

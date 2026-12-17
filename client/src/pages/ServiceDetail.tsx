@@ -217,7 +217,7 @@ export default function ServiceDetail() {
     ],
   };
 
-  const canonicalUrl = `https://joya.kanpureliteservice.com/services/${service.slug}`;
+  const canonicalUrl = `https://totta.kanpureliteservice.com/services/${service.slug}`;
 
   const serviceSchema = [
     {
@@ -228,7 +228,7 @@ export default function ServiceDetail() {
         "@type": "LocalBusiness",
         "name": "Kanpur Escorts — Escort Service in Kanpur",
         "telephone": "+91-8523045235",
-        "url": "https://joya.kanpureliteservice.com/",
+        "url": "https://totta.kanpureliteservice.com/",
       },
       "areaServed": { "@type": "City", "name": "Kanpur", "sameAs": "https://en.wikipedia.org/wiki/Kanpur" },
       "description": service.description,
@@ -238,8 +238,8 @@ export default function ServiceDetail() {
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://joya.kanpureliteservice.com/" },
-        { "@type": "ListItem", "position": 2, "name": "Escort Services Kanpur", "item": "https://joya.kanpureliteservice.com/#profiles" },
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://totta.kanpureliteservice.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Escort Services Kanpur", "item": "https://totta.kanpureliteservice.com/#profiles" },
         { "@type": "ListItem", "position": 3, "name": service.name, "item": canonicalUrl },
       ],
     },
@@ -355,7 +355,7 @@ export default function ServiceDetail() {
                 {service.faqs.map((faq, idx) => (
                   <div key={idx} className="card-luxury p-4 cursor-pointer" onClick={() => setOpenFaq(openFaq === idx ? null : idx)}>
                     <div className="flex items-center justify-between gap-4">
-                      <h3 className="text-xs sm:text-sm font-bold text-[#f6f3ee] uppercase" style={{ fontFamily: "Oswald, Poppins, sans-serif" }}>{faq.q}</h3>
+                      <h3 className="text-xs sm:text-sm font-bold text-[#f6f3ee] uppercase" style={{ fontFamily: "Plus Jakarta Sans, system-ui, sans-serif" }}>{faq.q}</h3>
                       <ChevronDown className={`h-4 w-4 text-[#dfb76c] shrink-0 transition-transform ${openFaq === idx ? "rotate-180" : ""}`} />
                     </div>
                     {openFaq === idx && (
@@ -424,7 +424,7 @@ export default function ServiceDetail() {
             </div>
 
             <div className="card-luxury p-6">
-              <h4 className="text-xs uppercase font-bold text-[#dfb76c] mb-3.5" style={{ fontFamily: "Oswald, Poppins, sans-serif" }}>Our Guarantees</h4>
+              <h4 className="text-xs uppercase font-bold text-[#dfb76c] mb-3.5" style={{ fontFamily: "Plus Jakarta Sans, system-ui, sans-serif" }}>Our Guarantees</h4>
               <div className="space-y-2.5 text-xs text-[#c4bdad]">
                 <div className="flex items-center gap-2"><ShieldCheck className="h-3.5 w-3.5 text-[#dfb76c]" /> 100% Private Booking</div>
                 <div className="flex items-center gap-2"><CheckCircle2 className="h-3.5 w-3.5 text-emerald-400" /> Verified Profiles Only</div>
@@ -433,7 +433,7 @@ export default function ServiceDetail() {
             </div>
 
             <div className="card-luxury p-6">
-              <h4 className="text-xs uppercase font-bold text-[#dfb76c] mb-3.5" style={{ fontFamily: "Oswald, Poppins, sans-serif" }}>Other Companion Categories</h4>
+              <h4 className="text-xs uppercase font-bold text-[#dfb76c] mb-3.5" style={{ fontFamily: "Plus Jakarta Sans, system-ui, sans-serif" }}>Other Companion Categories</h4>
               <nav className="flex flex-col gap-2 text-xs text-[#c4bdad]" aria-label="Other escort services">
                 <Link href="/services/vip-escorts" className="hover:text-[#dfb76c] transition-colors">• VIP Escorts</Link>
                 <Link href="/services/college-models" className="hover:text-[#dfb76c] transition-colors">• College Model Escorts</Link>

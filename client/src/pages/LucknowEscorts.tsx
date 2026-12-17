@@ -125,7 +125,7 @@ export default function LucknowEscorts() {
 
   const title = "Lucknow Escorts & Call Girls | Escort Service in Lucknow | Call +91 8523045235";
   const desc = "Premium verified Lucknow escorts and call girls — Gomti Nagar, Hazratganj, Indira Nagar, Aliganj, Alambagh & Shaheed Path. 100% pay cash on arrival, zero advance payment. Fast 45-minute delivery. Call +91 8523045235 / +91 9621326466.";
-  const canonical = "https://joya.kanpureliteservice.com/lucknow-escorts";
+  const canonical = "https://totta.kanpureliteservice.com/lucknow-escorts";
   const keywords = "lucknow escorts, escort in lucknow, lucknow call girls, call girl in lucknow, escort service lucknow, gomti nagar escort lucknow, hazratganj call girl, indira nagar escort, aliganj escort lucknow";
 
   return (
@@ -139,7 +139,7 @@ export default function LucknowEscorts() {
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-semibold mb-4" style={{ background: "rgba(233,30,115,0.2)", border: "1px solid rgba(233,30,115,0.4)", color: "#ff6b9d" }}>
             <MapPin className="h-4 w-4 text-pink-500" /> PREMIER ESCORT SERVICE IN LUCKNOW
           </div>
-          <h1 className="text-3xl sm:text-5xl font-bold uppercase text-white mb-4" style={{ fontFamily: "Oswald, sans-serif", letterSpacing: "0.04em" }}>
+          <h1 className="text-3xl sm:text-5xl font-bold uppercase text-white mb-4" style={{ fontFamily: "Plus Jakarta Sans, system-ui, sans-serif", letterSpacing: "0.04em" }}>
             Lucknow <span className="gradient-text-pink">Call Girls &amp; Escorts</span>
           </h1>
           <p className="max-w-3xl mx-auto text-sm sm:text-base leading-relaxed mb-6" style={{ color: "#d4aab3" }}>
@@ -163,7 +163,7 @@ export default function LucknowEscorts() {
       <main className="flex-grow py-16">
         <div className="mx-auto max-w-7xl px-4">
           <div className="text-center mb-10">
-            <h2 className="text-2xl sm:text-3xl font-bold uppercase text-white mb-2" style={{ fontFamily: "Oswald, sans-serif" }}>
+            <h2 className="text-2xl sm:text-3xl font-bold uppercase text-white mb-2" style={{ fontFamily: "Plus Jakarta Sans, system-ui, sans-serif" }}>
               Verified Lucknow <span className="gradient-text-pink">Escort Profiles</span>
             </h2>
             <p className="text-xs sm:text-sm" style={{ color: "#c2929a" }}>Select any Lucknow model to view genuine photos, height, languages, and booking CTAs.</p>
@@ -179,7 +179,7 @@ export default function LucknowEscorts() {
                   <div className="absolute bottom-3 left-3 flex items-center gap-1 text-xs" style={{ color: "#d4aab3" }}><MapPin className="h-3 w-3 text-pink-500" /> {p.location}, Lucknow</div>
                 </div>
                 <div className="p-4">
-                  <h3 className="text-white font-bold text-lg uppercase" style={{ fontFamily: "Oswald, sans-serif" }}>{p.name}, <span className="text-pink-500">{p.age}</span></h3>
+                  <h3 className="text-white font-bold text-lg uppercase" style={{ fontFamily: "Plus Jakarta Sans, system-ui, sans-serif" }}>{p.name}, <span className="text-pink-500">{p.age}</span></h3>
                   <p className="text-xs line-clamp-2 my-2" style={{ color: "#c2929a" }}>{p.bio}</p>
                   <div className="flex items-center justify-between text-xs pt-2 border-t" style={{ borderColor: "#3d1018", color: "#fcd34d" }}>
                     <span>★ {p.rating} ({p.reviewsCount})</span>
@@ -192,7 +192,7 @@ export default function LucknowEscorts() {
 
           {/* Lucknow Locality Pages Grid */}
           <div className="p-8 rounded" style={{ background: "#140509", border: "1px solid #3d1018" }}>
-            <h3 className="text-xl font-bold uppercase text-white mb-6" style={{ fontFamily: "Oswald, sans-serif" }}>📍 Dedicated Lucknow Locality Pages</h3>
+            <h3 className="text-xl font-bold uppercase text-white mb-6" style={{ fontFamily: "Plus Jakarta Sans, system-ui, sans-serif" }}>📍 Dedicated Lucknow Locality Pages</h3>
             <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-3 gap-4 text-xs">
               {lucknowAreas.map((a) => (
                 <a key={a.slug} href={`/areas/${a.slug}`} className="p-4 rounded hover:border-pink-500 transition-colors flex items-center gap-3" style={{ background: "#1a0709", border: "1px solid #3d1018", color: "#f5e6ea" }}>

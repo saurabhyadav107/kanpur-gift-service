@@ -65,7 +65,7 @@
   body {
     background-color: #08070b;
     color: #f6f3ee;
-    font-family: "Poppins", "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+    font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
     background-image: 
@@ -75,7 +75,7 @@
     background-attachment: fixed;
   }
   h1, h2, h3, h4, h5, h6 {
-    font-family: "Playfair Display", "Oswald", "Poppins", Georgia, serif;
+    font-family: "Playfair Display", Georgia, serif;
     font-weight: 700;
     letter-spacing: 0.02em;
   }
@@ -170,7 +170,7 @@
     gap: 0.5rem;
     background: linear-gradient(135deg, #c59739 0%, #e5c158 50%, #b88628 100%);
     color: #0a080e;
-    font-family: "Oswald", "Poppins", sans-serif;
+    font-family: "Plus Jakarta Sans", system-ui, sans-serif;
     font-weight: 700;
     letter-spacing: 0.08em;
     text-transform: uppercase;
@@ -201,7 +201,7 @@
     gap: 0.5rem;
     background: linear-gradient(135deg, #0f766e 0%, #059669 50%, #047857 100%);
     color: #ffffff;
-    font-family: "Oswald", "Poppins", sans-serif;
+    font-family: "Plus Jakarta Sans", system-ui, sans-serif;
     font-weight: 700;
     letter-spacing: 0.08em;
     text-transform: uppercase;
@@ -226,7 +226,7 @@
     gap: 0.5rem;
     background: linear-gradient(135deg, #581023 0%, #881337 50%, #701a75 100%);
     color: #ffffff;
-    font-family: "Oswald", "Poppins", sans-serif;
+    font-family: "Plus Jakarta Sans", system-ui, sans-serif;
     font-weight: 700;
     letter-spacing: 0.08em;
     text-transform: uppercase;
@@ -250,7 +250,7 @@
     gap: 0.5rem;
     background: rgba(223, 183, 108, 0.06);
     color: #dfb76c;
-    font-family: "Oswald", "Poppins", sans-serif;
+    font-family: "Plus Jakarta Sans", system-ui, sans-serif;
     font-weight: 700;
     letter-spacing: 0.08em;
     text-transform: uppercase;
@@ -274,7 +274,7 @@
     border-radius: 0.375rem;
     font-size: 0.78rem;
     font-weight: 700;
-    font-family: "Oswald", "Poppins", sans-serif;
+    font-family: "Plus Jakarta Sans", system-ui, sans-serif;
     letter-spacing: 0.06em;
     text-transform: uppercase;
     border: 1px solid #2d2438;
@@ -490,7 +490,7 @@
 .age-gate-shield-icon { width: 26px; height: 26px; color: #dfb76c; }
 
 .age-gate-number {
-  font-family: "Playfair Display", "Oswald", Georgia, serif;
+  font-family: "Playfair Display", Georgia, serif;
   font-size: clamp(3.5rem, 16vw, 5.5rem);
   font-weight: 800;
   line-height: 1;
@@ -521,7 +521,7 @@
 }
 
 .age-gate-desc {
-  font-family: "Poppins", system-ui, sans-serif;
+  font-family: "Plus Jakarta Sans", system-ui, sans-serif;
   font-size: clamp(0.85rem, 2.8vw, 0.95rem);
   color: #c4bdad; line-height: 1.7; margin-bottom: 0.85rem;
 }
@@ -536,7 +536,7 @@
 .age-gate-btn {
   position: relative; overflow: hidden; width: 100%;
   padding: 0.9rem 1.5rem; border-radius: 0.5rem;
-  font-family: "Oswald", "Poppins", sans-serif;
+  font-family: "Plus Jakarta Sans", system-ui, sans-serif;
   font-size: clamp(0.88rem, 3vw, 1rem); font-weight: 700;
   letter-spacing: 0.08em; text-transform: uppercase; border: none;
   cursor: pointer; transition: all 0.2s ease;

@@ -20,7 +20,7 @@ const reviews = [
     city: "Lucknow (Gomti Nagar)",
     rating: 5,
     date: "August 2026",
-    text: "Used Joya Elite's Lucknow service for a VIP suite booking in Gomti Nagar near Hyatt Regency. Priya was stunning, charming, and communicative. The pinnacle of companion service in UP."
+    text: "Used Totta Elite's Lucknow service for a VIP suite booking in Gomti Nagar near Hyatt Regency. Priya was stunning, charming, and communicative. The pinnacle of companion service in UP."
   },
   {
     id: 3,
@@ -44,7 +44,7 @@ const reviews = [
     city: "Kanpur (Kakadeo)",
     rating: 5,
     date: "August 2026",
-    text: "Booked Simran for a quiet dinner date. Flawless communication, genuine beauty, and total discretion. Will definitely book through Joya Elite again."
+    text: "Booked Simran for a quiet dinner date. Flawless communication, genuine beauty, and total discretion. Will definitely book through Totta Elite again."
   },
   {
     id: 6,
@@ -66,13 +66,13 @@ export default function ReviewsPage() {
           "@type": "ListItem",
           "position": 1,
           "name": "Home",
-          "item": "https://joya.kanpureliteservice.com/"
+          "item": "https://totta.kanpureliteservice.com/"
         },
         {
           "@type": "ListItem",
           "position": 2,
           "name": "Client Reviews & Testimonials",
-          "item": "https://joya.kanpureliteservice.com/reviews"
+          "item": "https://totta.kanpureliteservice.com/reviews"
         }
       ]
     },
@@ -80,8 +80,8 @@ export default function ReviewsPage() {
       "@context": "https://schema.org",
       "@type": "LocalBusiness",
       "name": "Kanpur & Lucknow VIP Escorts",
-      "url": "https://joya.kanpureliteservice.com/",
-      "image": "https://joya.kanpureliteservice.com/images/banner-2.avif",
+      "url": "https://totta.kanpureliteservice.com/",
+      "image": "https://totta.kanpureliteservice.com/images/banner-2.avif",
       "telephone": "+91-8523045235",
       "aggregateRating": {
         "@type": "AggregateRating",
@@ -110,7 +110,7 @@ export default function ReviewsPage() {
       <SEOHead
         title="Client Reviews & Testimonials | Kanpur & Lucknow Escorts | Verified Ratings"
         description="Read authentic client reviews and ratings for escort services in Kanpur and Lucknow. 100% verified feedback on punctuality, privacy, cash on arrival, and genuine profiles."
-        canonicalUrl="https://joya.kanpureliteservice.com/reviews"
+        canonicalUrl="https://totta.kanpureliteservice.com/reviews"
         keywords="escort reviews kanpur, call girl reviews lucknow, client testimonials escorts, kanpur escort service ratings"
         schema={reviewsSchema}
       />

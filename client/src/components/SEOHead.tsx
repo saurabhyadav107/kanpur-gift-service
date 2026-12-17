@@ -5,10 +5,11 @@ interface SEOHeadProps {
   description: string;
   canonicalUrl?: string;
   keywords?: string;
+  pageImage?: string;
   schema?: object | object[];
 }
 
-export function SEOHead({ title, description, canonicalUrl = "https://joya.kanpureliteservice.com/", keywords, schema }: SEOHeadProps) {
+export function SEOHead({ title, description, canonicalUrl = "https://totta.kanpureliteservice.com/", keywords, pageImage, schema }: SEOHeadProps) {
   useEffect(() => {
     // Title
     document.title = title;
@@ -52,12 +53,20 @@ export function SEOHead({ title, description, canonicalUrl = "https://joya.kanpu
     if (ogDesc) ogDesc.setAttribute("content", description);
     const ogUrl = document.querySelector('meta[property="og:url"]');
     if (ogUrl) ogUrl.setAttribute("content", canonicalUrl);
+    if (pageImage) {
+      const ogImage = document.querySelector('meta[property="og:image"]');
+      if (ogImage) ogImage.setAttribute("content", pageImage);
+    }
 
     // Twitter
     const twTitle = document.querySelector('meta[name="twitter:title"]');
     if (twTitle) twTitle.setAttribute("content", title);
     const twDesc = document.querySelector('meta[name="twitter:description"]');
     if (twDesc) twDesc.setAttribute("content", description);
+    if (pageImage) {
+      const twImage = document.querySelector('meta[name="twitter:image"]');
+      if (twImage) twImage.setAttribute("content", pageImage);
+    }
 
     // Dynamic Schema
     const scriptId = "dynamic-seo-schema";
@@ -72,16 +81,15 @@ export function SEOHead({ title, description, canonicalUrl = "https://joya.kanpu
       scriptEl.textContent = JSON.stringify(schema);
     }
 
-    // Cleanup: remove stale canonical and schema on route unmount
+    // Cleanup: remove stale dynamic schema on route unmount.
+    // NOTE: Do NOT remove the canonical tag — it is updated in-place on each
+    // mount and removing it creates a momentary absence gap visible to crawlers.
     return () => {
       document.body.removeAttribute("data-page");
       const staleSchema = document.getElementById(scriptId);
       if (staleSchema) staleSchema.remove();
-      const staleCanonical = document.querySelector('link[rel="canonical"]');
-      if (staleCanonical) staleCanonical.remove();
     };
-  }, [title, description, canonicalUrl, keywords, schema]);
+  }, [title, description, canonicalUrl, keywords, pageImage, schema]);
 
   return null;
 }
-

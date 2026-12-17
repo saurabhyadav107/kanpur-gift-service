@@ -37,13 +37,13 @@ export default function FaqPage() {
       <SEOHead
         title="Frequently Asked Questions (FAQ) | Kanpur & Lucknow Escorts"
         description="Got questions about booking escorts in Kanpur or Lucknow? Read answers on advance payment, privacy, hotel delivery, and booking process."
-        canonicalUrl="https://joya.kanpureliteservice.com/faq"
+        canonicalUrl="https://totta.kanpureliteservice.com/faq"
         keywords="escort faq kanpur, how to book call girl lucknow, escort payment questions"
       />
       <Navbar />
 
       <section className="py-16 text-center border-b" style={{ background: "linear-gradient(135deg, #180509, #2b0811)", borderColor: "#3d1018" }}>
-        <h1 className="text-3xl sm:text-5xl font-bold uppercase text-white mb-4" style={{ fontFamily: "Oswald, sans-serif" }}>
+        <h1 className="text-3xl sm:text-5xl font-bold uppercase text-white mb-4" style={{ fontFamily: "Plus Jakarta Sans, system-ui, sans-serif" }}>
           Frequently Asked <span className="gradient-text-pink">Questions</span>
         </h1>
         <p className="max-w-2xl mx-auto text-sm sm:text-base text-pink-200">
@@ -55,7 +55,7 @@ export default function FaqPage() {
         <div className="mx-auto max-w-4xl px-4 space-y-6">
           {faqs.map((f, i) => (
             <div key={i} className="p-6 rounded" style={{ background: "#140509", border: "1px solid #3d1018" }}>
-              <h3 className="text-base sm:text-lg font-bold text-white mb-3 flex items-start gap-2" style={{ fontFamily: "Oswald, sans-serif" }}>
+              <h3 className="text-base sm:text-lg font-bold text-white mb-3 flex items-start gap-2" style={{ fontFamily: "Plus Jakarta Sans, system-ui, sans-serif" }}>
                 <HelpCircle className="h-5 w-5 text-pink-500 flex-shrink-0 mt-0.5" />
                 {f.q}
               </h3>

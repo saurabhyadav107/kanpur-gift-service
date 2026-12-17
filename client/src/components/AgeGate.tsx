@@ -61,9 +61,9 @@ export default function AgeGate({ onAccept, onDecline }: AgeGateProps) {
           </div>
 
           {/* Headline */}
-          <h1 id="age-gate-title" className="age-gate-title">
+          <h2 id="age-gate-title" className="age-gate-title">
             Adults Only
-          </h1>
+          </h2>
 
           {/* Divider */}
           <div className="age-gate-divider" aria-hidden="true" />

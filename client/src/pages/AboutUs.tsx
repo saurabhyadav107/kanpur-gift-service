@@ -10,13 +10,13 @@ export default function AboutUs() {
       <SEOHead
         title="Why Choose Us | 100% Verified Escort Service Kanpur & Lucknow"
         description="Learn why Kanpur & Lucknow Escorts is the most trusted companion agency. Zero advance payment, 100% verified profiles, 45-minute home & hotel delivery."
-        canonicalUrl="https://joya.kanpureliteservice.com/about"
+        canonicalUrl="https://totta.kanpureliteservice.com/about"
         keywords="about kanpur escorts, trusted escort service lucknow, genuine call girl agency kanpur"
       />
       <Navbar />
 
       <section className="py-16 text-center border-b" style={{ background: "linear-gradient(135deg, #180509, #2b0811)", borderColor: "#3d1018" }}>
-        <h1 className="text-3xl sm:text-5xl font-bold uppercase text-white mb-4" style={{ fontFamily: "Oswald, sans-serif" }}>
+        <h1 className="text-3xl sm:text-5xl font-bold uppercase text-white mb-4" style={{ fontFamily: "Plus Jakarta Sans, system-ui, sans-serif" }}>
           Why Choose <span className="gradient-text-pink">Kanpur &amp; Lucknow Escorts</span>
         </h1>
         <p className="max-w-2xl mx-auto text-sm sm:text-base text-pink-200">
@@ -31,7 +31,7 @@ export default function AboutUs() {
               <div className="h-12 w-12 mx-auto rounded-full flex items-center justify-center mb-4 text-pink-500 bg-pink-950/40 border border-pink-800/40">
                 <Shield className="h-6 w-6" />
               </div>
-              <h3 className="text-lg font-bold text-white uppercase mb-2" style={{ fontFamily: "Oswald, sans-serif" }}>Zero Advance Payment</h3>
+              <h3 className="text-lg font-bold text-white uppercase mb-2" style={{ fontFamily: "Plus Jakarta Sans, system-ui, sans-serif" }}>Zero Advance Payment</h3>
               <p className="text-xs leading-relaxed" style={{ color: "#c2929a" }}>
                 We operate 100% on Pay Cash On Arrival. You pay only after meeting your verified companion at your home or hotel room. Zero deposits.
               </p>
@@ -41,7 +41,7 @@ export default function AboutUs() {
               <div className="h-12 w-12 mx-auto rounded-full flex items-center justify-center mb-4 text-pink-500 bg-pink-950/40 border border-pink-800/40">
                 <CheckCircle2 className="h-6 w-6" />
               </div>
-              <h3 className="text-lg font-bold text-white uppercase mb-2" style={{ fontFamily: "Oswald, sans-serif" }}>100% Verified Models</h3>
+              <h3 className="text-lg font-bold text-white uppercase mb-2" style={{ fontFamily: "Plus Jakarta Sans, system-ui, sans-serif" }}>100% Verified Models</h3>
               <p className="text-xs leading-relaxed" style={{ color: "#c2929a" }}>
                 Every photo and profile listed is personally verified. What you see on WhatsApp and on our website is the exact companion who arrives.
               </p>
@@ -51,7 +51,7 @@ export default function AboutUs() {
               <div className="h-12 w-12 mx-auto rounded-full flex items-center justify-center mb-4 text-pink-500 bg-pink-950/40 border border-pink-800/40">
                 <Clock className="h-6 w-6" />
               </div>
-              <h3 className="text-lg font-bold text-white uppercase mb-2" style={{ fontFamily: "Oswald, sans-serif" }}>45-Min Express Delivery</h3>
+              <h3 className="text-lg font-bold text-white uppercase mb-2" style={{ fontFamily: "Plus Jakarta Sans, system-ui, sans-serif" }}>45-Min Express Delivery</h3>
               <p className="text-xs leading-relaxed" style={{ color: "#c2929a" }}>
                 Our dispatch network guarantees rapid 45-minute companion arrival across all major sectors in Kanpur and Lucknow 24 hours a day.
               </p>
@@ -59,7 +59,7 @@ export default function AboutUs() {
           </div>
 
           <div className="p-8 rounded space-y-6" style={{ background: "#140509", border: "1px solid #3d1018" }}>
-            <h2 className="text-2xl font-bold uppercase text-white" style={{ fontFamily: "Oswald, sans-serif" }}>
+            <h2 className="text-2xl font-bold uppercase text-white" style={{ fontFamily: "Plus Jakarta Sans, system-ui, sans-serif" }}>
               Our Commitment to <span className="gradient-text-pink">Excellence &amp; Privacy</span>
             </h2>
             <p className="text-sm leading-relaxed" style={{ color: "#d4aab3" }}>

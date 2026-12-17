@@ -6,13 +6,13 @@ import { Link } from "wouter";
 
 const phoneNumber = "+918523045235";
 const phoneNumber2 = "+919621326466";
-const whatsappUrl = "https://wa.me/918523045235?text=Hello%20Joya%20Elite,%20I%20want%20to%20book%20a%20companion.";
-const whatsappUrl2 = "https://wa.me/919621326466?text=Hello%20Joya%20Elite,%20I%20want%20to%20book%20a%20companion.";
+const whatsappUrl = "https://wa.me/918523045235?text=Hello%20Totta%20Elite,%20I%20want%20to%20book%20a%20companion.";
+const whatsappUrl2 = "https://wa.me/919621326466?text=Hello%20Totta%20Elite,%20I%20want%20to%20book%20a%20companion.";
 
 export default function Contact() {
-  const pageTitle = "Contact Kanpur & Lucknow Escorts | Joya Elite 24/7 Helpline | +91 8523045235";
-  const pageDesc = "Contact Joya Elite VIP Concierge 24/7. Call +91 8523045235 or +91 9621326466 for instant companion booking in Kanpur & Lucknow. WhatsApp available, 100% Cash on Arrival.";
-  const canonicalUrl = "https://joya.kanpureliteservice.com/contact";
+  const pageTitle = "Contact Kanpur & Lucknow Escorts | Totta Elite 24/7 Helpline | +91 8523045235";
+  const pageDesc = "Contact Totta Elite VIP Concierge 24/7. Call +91 8523045235 or +91 9621326466 for instant companion booking in Kanpur & Lucknow. WhatsApp available, 100% Cash on Arrival.";
+  const canonicalUrl = "https://totta.kanpureliteservice.com/contact";
 
   const contactSchema = [
     {
@@ -23,7 +23,7 @@ export default function Contact() {
           "@type": "ListItem",
           "position": 1,
           "name": "Home",
-          "item": "https://joya.kanpureliteservice.com/"
+          "item": "https://totta.kanpureliteservice.com/"
         },
         {
           "@type": "ListItem",
@@ -43,7 +43,7 @@ export default function Contact() {
         "@type": "Organization",
         "name": "Kanpur & Lucknow VIP Escorts",
         "telephone": ["+91-8523045235", "+91-9621326466"],
-        "url": "https://joya.kanpureliteservice.com/"
+        "url": "https://totta.kanpureliteservice.com/"
       }
     }
   ];
@@ -170,7 +170,7 @@ export default function Contact() {
             Kanpur &amp; Lucknow Escort Booking — <span className="gradient-text-gold">Instant 24/7 Helpline</span>
           </h2>
           <p>
-            When booking an escort service in Kanpur or Lucknow, direct contact and authentic verification are essential. Joya Elite provides 24/7 phone helplines (<strong>+91 8523045235</strong> and <strong>+91 9621326466</strong>) and direct WhatsApp support so you can speak to our private dispatch manager, request genuine companion photo previews, and schedule 45-minute doorstep or hotel room delivery.
+            When booking an escort service in Kanpur or Lucknow, direct contact and authentic verification are essential. Totta Elite provides 24/7 phone helplines (<strong>+91 8523045235</strong> and <strong>+91 9621326466</strong>) and direct WhatsApp support so you can speak to our private dispatch manager, request genuine companion photo previews, and schedule 45-minute doorstep or hotel room delivery.
           </p>
           <p>
             Our dispatch service covers all key commercial and hotel zones including Civil Lines Kanpur, Swaroop Nagar, Mall Road, Kanpur Cantt, Gomti Nagar Lucknow, Hazratganj, Indira Nagar, Aliganj, and Shaheed Path near Phoenix Palassio. All bookings are strictly 100% Cash on Arrival — zero advance fees.

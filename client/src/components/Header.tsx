@@ -1,26 +1,24 @@
-import { Sparkles, Phone, MessageCircle, ArrowRight, Menu, X, ShieldCheck, Crown } from "lucide-react";
+import { Sparkles, Phone, MessageCircle, ArrowRight, Menu, X, Crown } from "lucide-react";
 import { useState } from "react";
-import { useLocation, Link } from "wouter";
 
 const phoneNumber = "+918523045235";
 const phoneNumber2 = "+919621326466";
-const whatsappUrl = "https://wa.me/918523045235?text=Hello%20Joya%20Elite,%20I%20want%20to%20inquire%20about%20booking%20a%20companion.";
-const whatsappUrl2 = "https://wa.me/919621326466?text=Hello%20Joya%20Elite,%20I%20want%20to%20inquire%20about%20booking%20a%20companion.";
+const whatsappUrl = "https://wa.me/918523045235?text=Hello%20Totta%20Elite,%20I%20want%20to%20inquire%20about%20booking%20a%20companion.";
+const whatsappUrl2 = "https://wa.me/919621326466?text=Hello%20Totta%20Elite,%20I%20want%20to%20inquire%20about%20booking%20a%20companion.";
 
 export function Header() {
-  const [location] = useLocation();
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   const navItems = [
-    { label: "Home", href: "/" },
-    { label: "Kanpur Hub", href: "/kanpur" },
-    { label: "Lucknow Hub", href: "/lucknow", isNew: true },
-    { label: "Verified Models", href: "/profiles" },
-    { label: "Services", href: "/services/vip-escorts" },
-    { label: "Reviews", href: "/reviews" },
-    { label: "About", href: "/about" },
-    { label: "Contact", href: "/contact" },
-    { label: "FAQ", href: "/faq" },
+    { label: "Models", href: "#models" },
+    { label: "Cities", href: "#cities-coverage" },
+    { label: "Services", href: "#services" },
+    { label: "Booking", href: "#quick-booking" },
+    { label: "Pricing", href: "#pricing-policy" },
+    { label: "About", href: "#about" },
+    { label: "Reviews", href: "#reviews" },
+    { label: "FAQ", href: "#faq" },
+    { label: "Contact", href: "#contact" },
   ];
 
   return (
@@ -53,17 +51,17 @@ export function Header() {
           <Crown className="h-3 w-3" /> LUXURY COMPANIONS
         </span>
         <span className="text-[#d8d1c3] hidden sm:inline">
-          Kanpur &amp; Lucknow Premier Escort Directory • 100% Cash On Arrival • Zero Advance
+          Kanpur &amp; Lucknow Premier Escort Directory • 100% Cash On Arrival • Zero Advance • 45-Min Arrival
         </span>
         <span className="text-[#d8d1c3] sm:hidden">
           100% Cash On Arrival • 45-Min Delivery
         </span>
-        <Link
-          href="/lucknow"
+        <a
+          href="#cities-coverage"
           className="font-bold underline hover:text-[#faebd7] text-[#dfb76c] ml-1 transition-colors inline-flex items-center gap-1"
         >
-          Explore Lucknow Hub <ArrowRight className="h-3 w-3" />
-        </Link>
+          Kanpur &amp; Lucknow Hubs <ArrowRight className="h-3 w-3" />
+        </a>
       </div>
 
       {/* ─── MAIN LUXURY HEADER NAVBAR ─── */}
@@ -71,7 +69,7 @@ export function Header() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6">
           <div className="flex items-center justify-between py-3.5">
             {/* Logo */}
-            <Link href="/" className="flex items-center gap-3 group">
+            <a href="#hero" className="flex items-center gap-3 group">
               <div
                 className="flex h-10 w-10 items-center justify-center rounded-lg shadow-lg"
                 style={{
@@ -92,37 +90,22 @@ export function Header() {
                   VIP Escort Service &amp; Call Girls Agency • 24/7 Discretion
                 </span>
               </div>
-            </Link>
+            </a>
 
-            {/* Desktop Nav */}
+            {/* Desktop Nav with Anchor Links */}
             <nav
               className="hidden xl:flex items-center gap-5 text-xs font-bold"
-              style={{ fontFamily: "Oswald, Poppins, sans-serif", letterSpacing: "0.08em" }}
+              style={{ fontFamily: "Plus Jakarta Sans, system-ui, sans-serif", letterSpacing: "0.08em" }}
             >
-              {navItems.map((item) => {
-                const isActive = location === item.href || (item.href !== "/" && location.startsWith(item.href));
-                return (
-                  <Link
-                    key={item.href}
-                    href={item.href}
-                    className={`transition-all uppercase flex items-center gap-1.5 py-1 ${
-                      isActive
-                        ? "text-[#dfb76c] font-bold border-b-2 border-[#dfb76c]"
-                        : "text-[#c4bdad] hover:text-[#dfb76c]"
-                    }`}
-                  >
-                    {item.label}
-                    {item.isNew && (
-                      <span
-                        className="px-1.5 py-0.2 rounded text-[8px] font-bold"
-                        style={{ background: "#c59739", color: "#08070b" }}
-                      >
-                        NEW
-                      </span>
-                    )}
-                  </Link>
-                );
-              })}
+              {navItems.map((item) => (
+                <a
+                  key={item.href}
+                  href={item.href}
+                  className="transition-all uppercase flex items-center gap-1.5 py-1 text-[#c4bdad] hover:text-[#dfb76c]"
+                >
+                  {item.label}
+                </a>
+              ))}
             </nav>
 
             {/* CTA Buttons */}
@@ -160,39 +143,30 @@ export function Header() {
           </div>
         </div>
 
-        {/* Mobile Navigation Drawer */}
+        {/* Mobile Navigation Drawer with Smooth Anchor Links */}
         {mobileMenuOpen && (
           <div className="xl:hidden px-4 pt-3 pb-6 border-t" style={{ background: "#0e0a14", borderColor: "rgba(223, 183, 108, 0.2)" }}>
-            <nav className="flex flex-col gap-2.5 text-sm font-semibold uppercase" style={{ fontFamily: "Oswald, Poppins, sans-serif" }}>
-              {navItems.map((item) => {
-                const isActive = location === item.href || (item.href !== "/" && location.startsWith(item.href));
-                return (
-                  <Link
-                    key={item.href}
-                    href={item.href}
-                    onClick={() => setMobileMenuOpen(false)}
-                    className={`py-2.5 px-3 rounded-lg flex items-center justify-between transition-colors ${
-                      isActive ? "bg-[#dfb76c]/15 text-[#dfb76c] font-bold border border-[#dfb76c]/30" : "text-[#c4bdad] hover:bg-[#1a1322]"
-                    }`}
-                  >
-                    <span>{item.label}</span>
-                    {item.isNew && (
-                      <span className="px-2 py-0.5 rounded text-[9px] font-bold" style={{ background: "#c59739", color: "#08070b" }}>
-                        NEW
-                      </span>
-                    )}
-                  </Link>
-                );
-              })}
+            <nav className="flex flex-col gap-2.5 text-sm font-semibold uppercase" style={{ fontFamily: "Plus Jakarta Sans, system-ui, sans-serif" }}>
+              {navItems.map((item) => (
+                <a
+                  key={item.href}
+                  href={item.href}
+                  onClick={() => setMobileMenuOpen(false)}
+                  className="py-2.5 px-3 rounded-lg flex items-center justify-between transition-colors text-[#c4bdad] hover:bg-[#1a1322] hover:text-[#dfb76c]"
+                >
+                  <span>{item.label}</span>
+                  <ArrowRight className="h-3.5 w-3.5 text-[#dfb76c]" />
+                </a>
+              ))}
               <div className="pt-3 border-t flex flex-col gap-2" style={{ borderColor: "#282033" }}>
                 <a href={`tel:${phoneNumber}`} className="btn-luxury-gold py-2.5 text-center text-xs">
-                  <Phone className="h-3.5 w-3.5 inline mr-2" /> Helpline 1: 8523045235
+                  <Phone className="h-3.5 w-3.5 inline mr-2" /> Helpline 1: +91 8523045235
                 </a>
                 <a
                   href={`tel:${phoneNumber2}`}
                   className="btn-luxury-burgundy py-2.5 text-center text-xs"
                 >
-                  <Phone className="h-3.5 w-3.5 inline mr-2" /> Helpline 2: 9621326466
+                  <Phone className="h-3.5 w-3.5 inline mr-2" /> Helpline 2: +91 9621326466
                 </a>
                 <a href={whatsappUrl2} target="_blank" rel="noreferrer" className="btn-luxury-emerald py-2.5 text-center text-xs">
                   <MessageCircle className="h-3.5 w-3.5 inline mr-2" /> WhatsApp VIP Booking
@@ -211,14 +185,14 @@ export function Header() {
         <a
           href={`tel:${phoneNumber}`}
           className="flex-1 flex items-center justify-center gap-1.5 py-3 text-xs font-bold text-[#08070b]"
-          style={{ background: "linear-gradient(135deg, #c59739, #e5c158)", fontFamily: "Oswald, Poppins, sans-serif" }}
+          style={{ background: "linear-gradient(135deg, #c59739, #e5c158)", fontFamily: "Plus Jakarta Sans, system-ui, sans-serif" }}
         >
           <Phone className="h-3.5 w-3.5" /> 8523045235
         </a>
         <a
           href={`tel:${phoneNumber2}`}
           className="flex-1 flex items-center justify-center gap-1.5 py-3 text-xs font-bold text-white"
-          style={{ background: "#701a75", fontFamily: "Oswald, Poppins, sans-serif" }}
+          style={{ background: "#701a75", fontFamily: "Plus Jakarta Sans, system-ui, sans-serif" }}
         >
           <Phone className="h-3.5 w-3.5" /> 9621326466
         </a>
@@ -227,7 +201,7 @@ export function Header() {
           target="_blank"
           rel="noreferrer"
           className="flex-1 flex items-center justify-center gap-1.5 py-3 text-xs font-bold text-white"
-          style={{ background: "#059669", fontFamily: "Oswald, Poppins, sans-serif" }}
+          style={{ background: "#059669", fontFamily: "Plus Jakarta Sans, system-ui, sans-serif" }}
         >
           <MessageCircle className="h-3.5 w-3.5" /> WHATSAPP
         </a>
@@ -235,4 +209,3 @@ export function Header() {
     </>
   );
 }
-

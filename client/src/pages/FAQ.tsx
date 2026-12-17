@@ -7,14 +7,14 @@ import { Link } from "wouter";
 
 const phoneNumber = "+918523045235";
 const phoneNumber2 = "+919621326466";
-const whatsappUrl2 = "https://wa.me/919621326466?text=Hello%20Joya%20Elite,%20I%20have%20a%20question%20about%20booking.";
+const whatsappUrl2 = "https://wa.me/919621326466?text=Hello%20Totta%20Elite,%20I%20have%20a%20question%20about%20booking.";
 
 export default function FAQ() {
   const [openItem, setOpenItem] = useState<string | null>("0-0");
 
-  const pageTitle = "Frequently Asked Questions | Kanpur & Lucknow Escorts | Joya Elite";
+  const pageTitle = "Frequently Asked Questions | Kanpur & Lucknow Escorts | Totta Elite";
   const pageDesc = "Frequently Asked Questions for Kanpur & Lucknow Escorts service: zero advance payment policy, 45-minute hotel room delivery, complete discretion, call girl booking guide. Call +91 8523045235.";
-  const canonicalUrl = "https://joya.kanpureliteservice.com/faq";
+  const canonicalUrl = "https://totta.kanpureliteservice.com/faq";
 
   const faqCategories = [
     {
@@ -22,8 +22,8 @@ export default function FAQ() {
       icon: DollarSign,
       faqs: [
         {
-          q: "Is any advance payment required to book a companion with Joya Elite?",
-          a: "No. Joya Elite strictly operates on a 100% Cash on Arrival / Pay After Meeting policy across Kanpur and Lucknow. You pay only after the companion arrives at your location."
+          q: "Is any advance payment required to book a companion with Totta Elite?",
+          a: "No. Totta Elite strictly operates on a 100% Cash on Arrival / Pay After Meeting policy across Kanpur and Lucknow. You pay only after the companion arrives at your location."
         },
         {
           q: "What payment methods are accepted?",
@@ -40,7 +40,7 @@ export default function FAQ() {
       icon: Clock,
       faqs: [
         {
-          q: "Which cities and localities does Joya Elite serve?",
+          q: "Which cities and localities does Totta Elite serve?",
           a: "We serve Kanpur (Civil Lines, Swaroop Nagar, Govind Nagar, Kidwai Nagar, Kakadeo, Mall Road, Rawatpur, Shyam Nagar, Saket Nagar, Kanpur Cantt, Barra) and Lucknow (Gomti Nagar, Hazratganj, Indira Nagar, Aliganj, Alambagh, Shaheed Path, Sushant Golf City, Mahanagar, Amausi Airport)."
         },
         {
@@ -79,7 +79,7 @@ export default function FAQ() {
           "@type": "ListItem",
           "position": 1,
           "name": "Home",
-          "item": "https://joya.kanpureliteservice.com/"
+          "item": "https://totta.kanpureliteservice.com/"
         },
         {
           "@type": "ListItem",
@@ -106,7 +106,7 @@ export default function FAQ() {
 
   return (
     <div className="min-h-screen flex flex-col bg-[#08070b] text-[#f6f3ee]">
-      <SEOHead title={pageTitle} description={pageDesc} canonicalUrl={canonicalUrl} keywords="faq joya elite, kanpur escorts faq, lucknow escorts faq, booking questions escort kanpur" schema={faqSchema} />
+      <SEOHead title={pageTitle} description={pageDesc} canonicalUrl={canonicalUrl} keywords="faq totta elite, kanpur escorts faq, lucknow escorts faq, booking questions escort kanpur" schema={faqSchema} />
       <Header />
 
       {/* Breadcrumbs */}
@@ -132,7 +132,7 @@ export default function FAQ() {
             FREQUENTLY ASKED <span className="gradient-text-gold">QUESTIONS</span>
           </h1>
           <p className="text-xs sm:text-base max-w-2xl mx-auto leading-relaxed text-[#c4bdad]">
-            Find answers to common questions about Joya Elite companion bookings, our strict 100% Cash on Arrival policy, privacy protection, and service locations across Kanpur &amp; Lucknow.
+            Find answers to common questions about Totta Elite companion bookings, our strict 100% Cash on Arrival policy, privacy protection, and service locations across Kanpur &amp; Lucknow.
           </p>
         </div>
       </section>
@@ -162,7 +162,7 @@ export default function FAQ() {
                       onClick={() => toggleAccordion(itemId)}
                     >
                       <div className="flex items-center justify-between gap-4">
-                        <h3 className="font-bold text-[#f6f3ee] text-sm sm:text-base uppercase" style={{ fontFamily: "Oswald, Poppins, sans-serif" }}>
+                        <h3 className="font-bold text-[#f6f3ee] text-sm sm:text-base uppercase" style={{ fontFamily: "Plus Jakarta Sans, system-ui, sans-serif" }}>
                           {faq.q}
                         </h3>
                         <ChevronDown className={`h-4 w-4 text-[#dfb76c] shrink-0 transition-transform ${isOpen ? "rotate-180" : ""}`} />
@@ -191,7 +191,7 @@ export default function FAQ() {
             Why Choose #1 Kanpur Escorts &amp; <span className="gradient-text-gold">Lucknow Call Girls Service?</span>
           </h2>
           <p>
-            When searching for <strong>Kanpur Escorts</strong> or <strong>Lucknow Escorts</strong> online, clients often worry about unverified agency listings or advance deposit scams. Joya Elite eliminates all risk by enforcing a strict <strong>100% Cash on Arrival / Pay After Arrival</strong> policy. You never send any money beforehand — you pay cash only after your companion arrives in person at your hotel room or residence.
+            When searching for <strong>Kanpur Escorts</strong> or <strong>Lucknow Escorts</strong> online, clients often worry about unverified agency listings or advance deposit scams. Totta Elite eliminates all risk by enforcing a strict <strong>100% Cash on Arrival / Pay After Arrival</strong> policy. You never send any money beforehand — you pay cash only after your companion arrives in person at your hotel room or residence.
           </p>
           <p>
             Our dispatch service operates 24 hours a day, 7 days a week, covering Civil Lines, Swaroop Nagar, Mall Road, Kanpur Cantt, Gomti Nagar, Hazratganj, Indira Nagar, Aliganj, and Shaheed Path near Phoenix Palassio hotels. For direct booking and photo previews, call <a href={`tel:${phoneNumber}`} className="text-[#dfb76c] font-bold">+91 8523045235</a> or WhatsApp <a href={whatsappUrl2} className="text-[#dfb76c] font-bold">+91 9621326466</a>.

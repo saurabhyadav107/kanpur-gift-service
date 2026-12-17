@@ -98,7 +98,7 @@ export function Navbar() {
             </a>
 
             {/* Desktop Nav */}
-            <nav className="hidden xl:flex items-center gap-5 text-xs font-bold" style={{ fontFamily: "Oswald, Poppins, sans-serif", letterSpacing: "0.08em" }}>
+            <nav className="hidden xl:flex items-center gap-5 text-xs font-bold" style={{ fontFamily: "Plus Jakarta Sans, system-ui, sans-serif", letterSpacing: "0.08em" }}>
               {navItems.map((item) => (
                 <a
                   key={item.href}
@@ -150,7 +150,7 @@ export function Navbar() {
         {/* Mobile Navigation Drawer */}
         {mobileMenuOpen && (
           <div className="xl:hidden border-t px-4 py-4 space-y-3" style={{ background: "#0e0a14", borderColor: "rgba(223, 183, 108, 0.2)" }}>
-            <nav className="flex flex-col space-y-2 text-sm font-semibold uppercase" style={{ fontFamily: "Oswald, Poppins, sans-serif" }}>
+            <nav className="flex flex-col space-y-2 text-sm font-semibold uppercase" style={{ fontFamily: "Plus Jakarta Sans, system-ui, sans-serif" }}>
               {navItems.map((item) => (
                 <a
                   key={item.href}
@@ -192,14 +192,14 @@ export function Navbar() {
         <a
           href={`tel:${phoneNumber}`}
           className="flex-1 flex items-center justify-center gap-1.5 py-3 text-xs font-bold text-[#08070b]"
-          style={{ background: "linear-gradient(135deg, #c59739, #e5c158)", fontFamily: "Oswald, Poppins, sans-serif" }}
+          style={{ background: "linear-gradient(135deg, #c59739, #e5c158)", fontFamily: "Plus Jakarta Sans, system-ui, sans-serif" }}
         >
           <Phone className="h-3.5 w-3.5" /> 8523045235
         </a>
         <a
           href={`tel:${phoneNumber2}`}
           className="flex-1 flex items-center justify-center gap-1.5 py-3 text-xs font-bold text-white"
-          style={{ background: "#701a75", fontFamily: "Oswald, Poppins, sans-serif" }}
+          style={{ background: "#701a75", fontFamily: "Plus Jakarta Sans, system-ui, sans-serif" }}
         >
           <Phone className="h-3.5 w-3.5" /> 9621326466
         </a>
@@ -208,7 +208,7 @@ export function Navbar() {
           target="_blank"
           rel="noreferrer"
           className="flex-1 flex items-center justify-center gap-1.5 py-3 text-xs font-bold text-white"
-          style={{ background: "#059669", fontFamily: "Oswald, Poppins, sans-serif" }}
+          style={{ background: "#059669", fontFamily: "Plus Jakarta Sans, system-ui, sans-serif" }}
         >
           <MessageCircle className="h-3.5 w-3.5" /> WHATSAPP
         </a>

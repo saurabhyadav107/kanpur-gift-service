@@ -214,9 +214,9 @@ export default function Profiles() {
   return (
     <div className="min-h-screen flex flex-col bg-[#08070b] text-[#f6f3ee]">
       <SEOHead
-        title="Escort Profiles & Models Directory | Kanpur & Lucknow Escorts | Joya Elite"
+        title="Escort Profiles & Models Directory | Kanpur & Lucknow Escorts | Totta Elite"
         description="Browse all verified escort profiles & models in Kanpur and Lucknow. Filter by VIP, College Model, Independent, Luxury escorts with genuine photos and reviews."
-        canonicalUrl="https://joya.kanpureliteservice.com/profiles"
+        canonicalUrl="https://totta.kanpureliteservice.com/profiles"
         keywords="escort profiles kanpur, model directory lucknow, call girl photos kanpur, verified escorts lucknow"
       />
       <Header />
@@ -342,7 +342,7 @@ export default function Profiles() {
                 Kanpur Escorts &amp; Lucknow Escorts — <span className="gradient-text-gold">Verified Profiles Directory</span>
               </h2>
               <p>
-                The <strong>Joya Elite Profiles Directory</strong> showcases verified <strong>Kanpur Escorts</strong> and <strong>Lucknow Escorts</strong> available for same-day outcall hotel stays and private home appointments. Every companion listed in our directory undergoes individual profile verification so that the photographs, age, location, and companion attributes you see on our site match the companion who arrives at your doorstep.
+                The <strong>Totta Elite Profiles Directory</strong> showcases verified <strong>Kanpur Escorts</strong> and <strong>Lucknow Escorts</strong> available for same-day outcall hotel stays and private home appointments. Every companion listed in our directory undergoes individual profile verification so that the photographs, age, location, and companion attributes you see on our site match the companion who arrives at your doorstep.
               </p>
               <p>
                 Filter profiles by city (<strong>Kanpur Hub</strong> vs. <strong>Lucknow Hub</strong>) or category (VIP Escorts, College Models, Independent Companions, Luxury Outcalls). All bookings feature 100% Cash on Arrival with 45-minute express delivery to all hotel zones including Civil Lines, Swaroop Nagar, Mall Road, Kanpur Cantt, Gomti Nagar, Hazratganj, Indira Nagar, Aliganj, and Shaheed Path.

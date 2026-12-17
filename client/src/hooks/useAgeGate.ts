@@ -6,9 +6,10 @@ const DECLINED_KEY = "ageGateDeclined";
 export type AgeGateStatus = "pending" | "accepted" | "declined";
 
 function isSearchEngineBot(): boolean {
-  if (typeof navigator === "undefined") return true;
+  // SSR / Node.js environment — treat as bot so no gate blocks prerendering
+  if (typeof window === "undefined" || typeof navigator === "undefined") return true;
   const ua = navigator.userAgent || "";
-  return /Googlebot|bingbot|Baiduspider|DuckDuckBot|yandexbot|facebookexternalhit|twitterbot|LinkedInBot|WhatsApp|TelegramBot|Applebot|Pinterestbot|Sogou|Exabot|Slurp|Lighthouse|Storebot-Google|Google-PageSpeed|GPTBot|ChatGPT-User|ClaudeBot|PerplexityBot|anthropic-ai|Bytespider/i.test(ua);
+  return /Googlebot|Googlebot-Image|Googlebot-Mobile|bingbot|Baiduspider|DuckDuckBot|yandexbot|YandexBot|facebookexternalhit|twitterbot|LinkedInBot|WhatsApp|TelegramBot|Applebot|Pinterestbot|Sogou|Exabot|Slurp|Lighthouse|Chrome-Lighthouse|Storebot-Google|Google-PageSpeed|GPTBot|ChatGPT-User|ClaudeBot|PerplexityBot|anthropic-ai|Bytespider|AhrefsBot|SemrushBot|MJ12bot|DotBot|ia_archiver|archive\.org_bot|Screaming Frog/i.test(ua);
 }
 
 function getInitialStatus(): AgeGateStatus {
