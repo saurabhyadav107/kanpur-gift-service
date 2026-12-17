@@ -1,6 +1,6 @@
 # ══════════════════════════════════════════════════════════════════
-# robots.txt — Kanpur & Lucknow VIP Escorts Service
-# Domain: https://totta.kanpureliteservice.com
+# robots.txt — Kanpur VIP Escorts Service
+# Domain: https://kanpureliteservice.com
 # Updated: 2026-09-17
 # ══════════════════════════════════════════════════════════════════
 
@@ -14,6 +14,8 @@ Allow: /.well-known/
 Disallow: /api/
 Disallow: /admin/
 Disallow: /private/
+Disallow: /hbuilds/
+Disallow: /.git/
 
 # Allow critical static assets & resources for rendering
 Allow: /images/
@@ -37,6 +39,8 @@ Allow: /assets/
 Disallow: /api/
 Disallow: /admin/
 Disallow: /private/
+Disallow: /hbuilds/
+Disallow: /.git/
 
 # ── Googlebot-Image ───────────────────────────────────────────────
 User-agent: Googlebot-Image
@@ -51,6 +55,8 @@ Allow: /assets/
 Disallow: /api/
 Disallow: /admin/
 Disallow: /private/
+Disallow: /hbuilds/
+Disallow: /.git/
 
 # ── Applebot ──────────────────────────────────────────────────────
 User-agent: Applebot
@@ -108,4 +114,4 @@ User-agent: SemrushBot
 Crawl-delay: 2
 
 # ── XML Sitemap Location ─────────────────────────────────────────
-Sitemap: https://totta.kanpureliteservice.com/sitemap.xml
+Sitemap: https://kanpureliteservice.com/sitemap.xml

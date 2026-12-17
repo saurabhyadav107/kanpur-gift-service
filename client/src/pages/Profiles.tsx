@@ -18,7 +18,7 @@ const allModels: Profile[] = [
     reviewsCount: 142,
     height: "5'6\"",
     languages: ["Hindi", "English"],
-    bio: "VIP PREMIUM ESCORT AGENCY SERVICE IN CIVIL LINES KANPUR ❣️ 100% GENUINE & SAFE SERVICE WITH CLEAN HYGIENIC ACCOMMODATION. AVAILABLE 24/7 INCALL & OUTCALL BOTH. • SERVICES: A-Level 5-Star VIP Escort ◾ S-GFE (Special Girlfriend Experience) ◾ Hotel Suite Outcall ◾ 100% Cash On Arrival.",
+    bio: "VIP PREMIUM ESCORT AGENCY SERVICE IN CIVIL LINES KANPUR ❣️ 100% GENUINE & SAFE SERVICE WITH CLEAN HYGIENIC ACCOMMODATION. AVAILABLE INCALL & OUTCALL BOTH. • SERVICES: A-Level 5-Star VIP Escort ◾ S-GFE (Special Girlfriend Experience) ◾ Hotel Suite Outcall ◾ Private Enquiry.",
     tags: ["VIP Escort", "Civil Lines", "Incall/Outcall", "GFE"],
     city: "Kanpur"
   },
@@ -34,7 +34,7 @@ const allModels: Profile[] = [
     reviewsCount: 118,
     height: "5'4\"",
     languages: ["Hindi", "English"],
-    bio: "COLLEGE MODEL ESCORT SERVICE IN SWAROOP NAGAR KANPUR 🔥 100% REAL & VERIFIED COMPANION. AVAILABLE 24/7 INCALL & OUTCALL BOTH WITH 45-MIN FAST DELIVERY. • SERVICES: Young College Companion ◾ S-GFE ◾ Cozy Hotel Dates ◾ 100% Discretion.",
+    bio: "COLLEGE MODEL ESCORT SERVICE IN SWAROOP NAGAR KANPUR 🔥 100% REAL & VERIFIED COMPANION. AVAILABLE INCALL & OUTCALL BOTH WITH scheduled FAST DELIVERY. • SERVICES: Young College Companion ◾ S-GFE ◾ Cozy Hotel Dates ◾ 100% Discretion.",
     tags: ["College Model", "Swaroop Nagar", "Incall/Outcall", "Verified"],
     city: "Kanpur"
   },
@@ -50,7 +50,7 @@ const allModels: Profile[] = [
     reviewsCount: 96,
     height: "5'5\"",
     languages: ["Hindi", "English"],
-    bio: "INDEPENDENT VIP ESCORT SERVICE IN KAKADEO KANPUR ❣️ 100% PRIVATE DIRECT BOOKING WITH ZERO ADVANCE DEPOSIT. AVAILABLE 24/7 INCALL & OUTCALL BOTH. • SERVICES: Independent Companion ◾ GFE Experience ◾ Private Home Visit ◾ Safe Hygienic Environment.",
+    bio: "INDEPENDENT VIP ESCORT SERVICE IN KAKADEO KANPUR ❣️ 100% PRIVATE DIRECT BOOKING WITH ZERO ADVANCE DEPOSIT. AVAILABLE INCALL & OUTCALL BOTH. • SERVICES: Independent Companion ◾ GFE Experience ◾ Private Home Visit ◾ Safe Hygienic Environment.",
     tags: ["Independent Escort", "Kakadeo", "Direct Booking", "Incall/Outcall"],
     city: "Kanpur"
   },
@@ -66,7 +66,7 @@ const allModels: Profile[] = [
     reviewsCount: 164,
     height: "5'7\"",
     languages: ["English", "Hindi"],
-    bio: "LUXURY 5-STAR ESCORT AGENCY SERVICE ON MALL ROAD KANPUR 👑 HIGH-CLASS SUPERMODEL COMPANION FOR EXECUTIVE GENTLEMEN. AVAILABLE 24/7 INCALL & OUTCALL. • SERVICES: Supermodel VIP Escort ◾ S-GFE ◾ Luxury Hotel Suite Delivery ◾ 100% Confidentiality.",
+    bio: "LUXURY 5-STAR ESCORT AGENCY SERVICE ON MALL ROAD KANPUR 👑 HIGH-CLASS SUPERMODEL COMPANION FOR EXECUTIVE GENTLEMEN. AVAILABLE INCALL & OUTCALL. • SERVICES: Supermodel VIP Escort ◾ S-GFE ◾ Luxury Hotel Suite Delivery ◾ 100% Confidentiality.",
     tags: ["Luxury Escort", "Mall Road", "5-Star Service", "VIP Outcall"],
     city: "Kanpur"
   },
@@ -75,128 +75,128 @@ const allModels: Profile[] = [
     name: "Priya",
     age: 23,
     category: "VIP",
-    image: "/images/lucknow-401.jpg",
-    alt: "Priya - VIP Call Girl in Gomti Nagar Lucknow",
+    image: "/images/kanpur-401.jpg",
+    alt: "Priya - VIP Call Girl in Gomti Nagar Kanpur",
     location: "Gomti Nagar",
     rating: 5.0,
     reviewsCount: 156,
     height: "5'5\"",
     languages: ["Hindi", "English"],
-    bio: "VIP PREMIUM ESCORT AGENCY SERVICE IN GOMTI NAGAR LUCKNOW ❣️ 100% GENUINE SERVICE WITH GOOD & SAFE HYGIENIC HOTEL ROOM ACCOMMODATION NEAR HYATT REGENCY. AVAILABLE 24/7 INCALL & OUTCALL BOTH. • SERVICES: A-Level 5-Star VIP Call Girl ◾ S-GFE ◾ Hotel Suite Outcall ◾ 100% Cash On Arrival.",
+    bio: "VIP PREMIUM ESCORT AGENCY SERVICE IN GOMTI NAGAR LUCKNOW ❣️ 100% GENUINE SERVICE WITH GOOD & SAFE HYGIENIC HOTEL ROOM ACCOMMODATION NEAR HYATT REGENCY. AVAILABLE INCALL & OUTCALL BOTH. • SERVICES: A-Level 5-Star VIP Call Girl ◾ S-GFE ◾ Hotel Suite Outcall ◾ Private Enquiry.",
     tags: ["VIP Call Girl", "Gomti Nagar", "Incall/Outcall", "S-GFE"],
-    city: "Lucknow"
+    city: "Kanpur"
   },
   {
     id: 402,
     name: "Aanya",
     age: 24,
     category: "Independent",
-    image: "/images/lucknow-402.jpg",
-    alt: "Aanya - Independent Escort in Hazratganj Lucknow",
+    image: "/images/kanpur-402.jpg",
+    alt: "Aanya - Independent Escort in Hazratganj Kanpur",
     location: "Hazratganj",
     rating: 4.9,
     reviewsCount: 132,
     height: "5'6\"",
     languages: ["Hindi", "English"],
-    bio: "INDEPENDENT VIP ESCORT SERVICE IN HAZRATGANJ LUCKNOW 🔥 100% PRIVATE DIRECT BOOKING NEAR TAJ HOTEL. AVAILABLE 24/7 INCALL & OUTCALL BOTH. • SERVICES: Independent Call Girl ◾ GFE Companion ◾ Outcall Hotel Delivery ◾ 100% Cash On Arrival.",
+    bio: "INDEPENDENT VIP ESCORT SERVICE IN HAZRATGANJ LUCKNOW 🔥 100% PRIVATE DIRECT BOOKING NEAR TAJ HOTEL. AVAILABLE INCALL & OUTCALL BOTH. • SERVICES: Independent Call Girl ◾ GFE Companion ◾ Outcall Hotel Delivery ◾ Private Enquiry.",
     tags: ["Independent Escort", "Hazratganj", "Taj Hotel Outcall", "Incall/Outcall"],
-    city: "Lucknow"
+    city: "Kanpur"
   },
   {
     id: 403,
     name: "Nisha",
     age: 22,
     category: "College Model",
-    image: "/images/lucknow-403.jpg",
-    alt: "Nisha - College Model Call Girl in Indira Nagar Lucknow",
+    image: "/images/kanpur-403.jpg",
+    alt: "Nisha - College Model Call Girl in Indira Nagar Kanpur",
     location: "Indira Nagar",
     rating: 4.9,
     reviewsCount: 108,
     height: "5'4\"",
     languages: ["Hindi", "English"],
-    bio: "COLLEGE MODEL CALL GIRL AGENCY SERVICE IN INDIRA NAGAR LUCKNOW ❣️ 100% REAL PHOTOS & FAST 45-MIN DOORSTEP DELIVERY. AVAILABLE 24/7 INCALL & OUTCALL. • SERVICES: Young College Girl ◾ S-GFE ◾ Clean Safe Environment ◾ Pay On Arrival.",
-    tags: ["College Model", "Indira Nagar", "45-Min Fast Delivery", "GFE"],
-    city: "Lucknow"
+    bio: "COLLEGE MODEL CALL GIRL AGENCY SERVICE IN INDIRA NAGAR LUCKNOW ❣️ 100% REAL PHOTOS & FAST discreet outcall arrangements. AVAILABLE INCALL & OUTCALL. • SERVICES: Young College Girl ◾ S-GFE ◾ Clean Safe Environment ◾ Private Enquiry.",
+    tags: ["College Model", "Indira Nagar", "scheduled Fast Delivery", "GFE"],
+    city: "Kanpur"
   },
   {
     id: 404,
     name: "Kavya",
     age: 25,
     category: "Luxury Escort",
-    image: "/images/lucknow-404.jpg",
-    alt: "Kavya - Luxury Escort in Aliganj Lucknow",
+    image: "/images/kanpur-404.jpg",
+    alt: "Kavya - Luxury Escort in Aliganj Kanpur",
     location: "Aliganj",
     rating: 5.0,
     reviewsCount: 174,
     height: "5'7\"",
     languages: ["English", "Hindi"],
-    bio: "LUXURY 5-STAR VIP ESCORT SERVICE IN ALIGANJ & MAHANAGAR LUCKNOW 👑 HIGH PROFILE SUPERMODEL COMPANION. AVAILABLE 24/7 INCALL & OUTCALL. • SERVICES: 5-Star VIP Escort ◾ S-GFE ◾ Executive Suite Dates ◾ Safe Clean Accommodation.",
+    bio: "LUXURY 5-STAR VIP ESCORT SERVICE IN ALIGANJ & MAHANAGAR LUCKNOW 👑 HIGH PROFILE SUPERMODEL COMPANION. AVAILABLE INCALL & OUTCALL. • SERVICES: 5-Star VIP Escort ◾ S-GFE ◾ Executive Suite Dates ◾ Safe Clean Accommodation.",
     tags: ["Luxury Escort", "Aliganj", "5-Star Service", "Incall/Outcall"],
-    city: "Lucknow"
+    city: "Kanpur"
   },
   {
     id: 407,
     name: "Shanaya",
     age: 22,
     category: "VIP",
-    image: "/images/lucknow-user-1.jpg",
-    alt: "Shanaya - VIP Call Girl in Gomti Nagar Extension Lucknow",
+    image: "/images/kanpur-user-1.jpg",
+    alt: "Shanaya - VIP Call Girl in Gomti Nagar Extension Kanpur",
     location: "Gomti Nagar Ext",
     rating: 5.0,
     reviewsCount: 168,
     height: "5'6\"",
     languages: ["Hindi", "English"],
-    bio: "STYLISH VIP CALL GIRL AGENCY SERVICE IN GOMTI NAGAR EXTENSION LUCKNOW ❣️ 100% GENUINE & SAFE ACCOMMODATION. AVAILABLE 24/7 INCALL & OUTCALL. • SERVICES: VIP Companion ◾ S-GFE ◾ Hotel Suite Outcall ◾ 100% Cash On Arrival.",
+    bio: "STYLISH VIP CALL GIRL AGENCY SERVICE IN GOMTI NAGAR EXTENSION LUCKNOW ❣️ 100% GENUINE & SAFE ACCOMMODATION. AVAILABLE INCALL & OUTCALL. • SERVICES: VIP Companion ◾ S-GFE ◾ Hotel Suite Outcall ◾ Private Enquiry.",
     tags: ["VIP Call Girl", "Gomti Nagar Ext", "Incall/Outcall", "GFE"],
-    city: "Lucknow"
+    city: "Kanpur"
   },
   {
     id: 408,
     name: "Kritika",
     age: 23,
     category: "College Model",
-    image: "/images/lucknow-user-2.jpg",
-    alt: "Kritika - College Model Escort in Hazratganj Lucknow",
+    image: "/images/kanpur-user-2.jpg",
+    alt: "Kritika - College Model Escort in Hazratganj Kanpur",
     location: "Hazratganj",
     rating: 4.9,
     reviewsCount: 142,
     height: "5'5\"",
     languages: ["Hindi", "English"],
-    bio: "PLAYFUL COLLEGE MODEL ESCORT SERVICE IN HAZRATGANJ LUCKNOW 🔥 100% GENUINE SAFE SERVICE. AVAILABLE 24/7 INCALL & OUTCALL BOTH. • SERVICES: College Girl Escort ◾ S-GFE ◾ Cozy Hotel Dates ◾ Zero Advance Deposit.",
+    bio: "PLAYFUL COLLEGE MODEL ESCORT SERVICE IN HAZRATGANJ LUCKNOW 🔥 100% GENUINE SAFE SERVICE. AVAILABLE INCALL & OUTCALL BOTH. • SERVICES: College Girl Escort ◾ S-GFE ◾ Cozy Hotel Dates ◾ Zero Advance Deposit.",
     tags: ["College Model", "Hazratganj", "Sweet Romance", "Incall/Outcall"],
-    city: "Lucknow"
+    city: "Kanpur"
   },
   {
     id: 409,
     name: "Tanisha",
     age: 24,
     category: "Luxury Escort",
-    image: "/images/lucknow-user-3.jpg",
-    alt: "Tanisha - Luxury Escort in Shaheed Path Lucknow",
+    image: "/images/kanpur-user-3.jpg",
+    alt: "Tanisha - Luxury Escort in Shaheed Path Kanpur",
     location: "Shaheed Path",
     rating: 5.0,
     reviewsCount: 185,
     height: "5'7\"",
     languages: ["English", "Hindi"],
-    bio: "GLAMOROUS LUXURY 5-STAR ESCORT SERVICE NEAR SHAHEED PATH LUCKNOW 👑 HIGH PROFILE SUPERMODEL. AVAILABLE 24/7 INCALL & OUTCALL. • SERVICES: Supermodel VIP Escort ◾ S-GFE ◾ Executive Suite Outcall ◾ 100% Clean Service.",
+    bio: "GLAMOROUS LUXURY 5-STAR ESCORT SERVICE NEAR SHAHEED PATH LUCKNOW 👑 HIGH PROFILE SUPERMODEL. AVAILABLE INCALL & OUTCALL. • SERVICES: Supermodel VIP Escort ◾ S-GFE ◾ Executive Suite Outcall ◾ 100% Clean Service.",
     tags: ["Luxury Escort", "Shaheed Path", "Executive Suite", "5-Star Service"],
-    city: "Lucknow"
+    city: "Kanpur"
   },
   {
     id: 410,
     name: "Mehak",
     age: 25,
     category: "Independent",
-    image: "/images/lucknow-user-4.jpg",
-    alt: "Mehak - Independent Escort in Aliganj Lucknow",
+    image: "/images/kanpur-user-4.jpg",
+    alt: "Mehak - Independent Escort in Aliganj Kanpur",
     location: "Aliganj",
     rating: 4.9,
     reviewsCount: 136,
     height: "5'6\"",
     languages: ["Hindi", "English"],
-    bio: "GRACEFUL INDEPENDENT CALL GIRL SERVICE IN ALIGANJ LUCKNOW ❣️ 100% SAFE CLEAN ACCOMMODATION. AVAILABLE 24/7 INCALL & OUTCALL. • SERVICES: Independent Call Girl ◾ GFE Companion ◾ Private Home Visit ◾ 100% Cash On Arrival.",
+    bio: "GRACEFUL INDEPENDENT CALL GIRL SERVICE IN ALIGANJ LUCKNOW ❣️ 100% SAFE CLEAN ACCOMMODATION. AVAILABLE INCALL & OUTCALL. • SERVICES: Independent Call Girl ◾ GFE Companion ◾ Private Home Visit ◾ Private Enquiry.",
     tags: ["Independent Escort", "Aliganj", "Home & Hotel Delivery", "Incall/Outcall"],
-    city: "Lucknow"
+    city: "Kanpur"
   }
 ];
 
@@ -214,10 +214,10 @@ export default function Profiles() {
   return (
     <div className="min-h-screen flex flex-col bg-[#08070b] text-[#f6f3ee]">
       <SEOHead
-        title="Escort Profiles & Models Directory | Kanpur & Lucknow Escorts | Totta Elite"
-        description="Browse all verified escort profiles & models in Kanpur and Lucknow. Filter by VIP, College Model, Independent, Luxury escorts with genuine photos and reviews."
-        canonicalUrl="https://totta.kanpureliteservice.com/profiles"
-        keywords="escort profiles kanpur, model directory lucknow, call girl photos kanpur, verified escorts lucknow"
+        title="Escort Profiles & Models Directory | Kanpur Escorts | Totta Elite"
+        description="Browse all verified escort profiles & models in Kanpur. Filter by VIP, College Model, Independent, Luxury escorts with genuine photos and reviews."
+        canonicalUrl="https://kanpureliteservice.com/profiles"
+        keywords="escort profiles kanpur, model directory kanpur, call girl photos kanpur, verified escorts kanpur"
       />
       <Header />
 
@@ -233,7 +233,7 @@ export default function Profiles() {
             All Models &amp; <span className="gradient-text-gold">Companion Directory</span>
           </h1>
           <p className="text-xs sm:text-sm text-[#c4bdad] max-w-2xl mx-auto">
-            100% verified companion profiles across Kanpur &amp; Lucknow with authentic photos, bio specs, and instant outcall booking.
+            100% verified companion profiles across Kanpur with authentic photos, bio specs, and instant outcall booking.
           </p>
         </div>
       </section>
@@ -249,7 +249,7 @@ export default function Profiles() {
             <div className="flex flex-wrap items-center gap-5">
               <div className="flex items-center gap-2">
                 <span className="text-[#a89f8f] font-semibold uppercase text-[11px]">City:</span>
-                {["All", "Kanpur", "Lucknow"].map((c) => (
+                {["All", "Kanpur", "Kanpur"].map((c) => (
                   <button
                     key={c}
                     onClick={() => setSelectedCity(c)}
@@ -339,13 +339,13 @@ export default function Profiles() {
                 className="text-2xl sm:text-3xl font-bold uppercase text-[#f6f3ee] mb-4"
                 style={{ fontFamily: "Playfair Display, Georgia, serif" }}
               >
-                Kanpur Escorts &amp; Lucknow Escorts — <span className="gradient-text-gold">Verified Profiles Directory</span>
+                Kanpur Escorts &amp; Kanpur Escorts — <span className="gradient-text-gold">Verified Profiles Directory</span>
               </h2>
               <p>
-                The <strong>Totta Elite Profiles Directory</strong> showcases verified <strong>Kanpur Escorts</strong> and <strong>Lucknow Escorts</strong> available for same-day outcall hotel stays and private home appointments. Every companion listed in our directory undergoes individual profile verification so that the photographs, age, location, and companion attributes you see on our site match the companion who arrives at your doorstep.
+                The <strong>Totta Elite Profiles Directory</strong> showcases verified <strong>Kanpur Escorts</strong> and <strong>Kanpur Escorts</strong> available for same-day outcall hotel stays and private home appointments. Every companion listed in our directory undergoes individual profile verification so that the photographs, age, location, and companion attributes you see on our site match the companion who arrives at your doorstep.
               </p>
               <p>
-                Filter profiles by city (<strong>Kanpur Hub</strong> vs. <strong>Lucknow Hub</strong>) or category (VIP Escorts, College Models, Independent Companions, Luxury Outcalls). All bookings feature 100% Cash on Arrival with 45-minute express delivery to all hotel zones including Civil Lines, Swaroop Nagar, Mall Road, Kanpur Cantt, Gomti Nagar, Hazratganj, Indira Nagar, Aliganj, and Shaheed Path.
+                Filter profiles by city (<strong>Kanpur Hub</strong> vs. <strong>Kanpur Hub</strong>) or category (VIP Escorts, College Models, Independent Companions, Luxury Outcalls). All bookings feature Private Enquirywith discreet outcall arrangements to all hotel zones including Civil Lines, Swaroop Nagar, Mall Road, Kanpur Cantt, Gomti Nagar, Hazratganj, Indira Nagar, Aliganj, and Shaheed Path.
               </p>
             </div>
           </section>

@@ -5,16 +5,16 @@ import { Footer } from "@/components/Footer";
 import { HelpCircle, Phone, MessageCircle, ShieldCheck, DollarSign, Clock, Lock, Sparkles, ChevronDown } from "lucide-react";
 import { Link } from "wouter";
 
-const phoneNumber = "+918523045235";
-const phoneNumber2 = "+919621326466";
-const whatsappUrl2 = "https://wa.me/919621326466?text=Hello%20Totta%20Elite,%20I%20have%20a%20question%20about%20booking.";
+const phoneNumber = "+918398855626";
+const phoneNumber2 = "+918127690552";
+const whatsappUrl2 = "https://wa.me/918398855626?text=Hello%20Totta%20Elite,%20I%20have%20a%20question%20about%20booking.";
 
 export default function FAQ() {
   const [openItem, setOpenItem] = useState<string | null>("0-0");
 
-  const pageTitle = "Frequently Asked Questions | Kanpur & Lucknow Escorts | Totta Elite";
-  const pageDesc = "Frequently Asked Questions for Kanpur & Lucknow Escorts service: zero advance payment policy, 45-minute hotel room delivery, complete discretion, call girl booking guide. Call +91 8523045235.";
-  const canonicalUrl = "https://totta.kanpureliteservice.com/faq";
+  const pageTitle = "Frequently Asked Questions | Kanpur Escorts | Totta Elite";
+  const pageDesc = "Frequently Asked Questions for Kanpur Escorts service: zero advance payment policy, discreet outcall arrangements, complete discretion, call girl booking guide. Call +91 8398855626.";
+  const canonicalUrl = "https://kanpureliteservice.com/faq";
 
   const faqCategories = [
     {
@@ -23,11 +23,11 @@ export default function FAQ() {
       faqs: [
         {
           q: "Is any advance payment required to book a companion with Totta Elite?",
-          a: "No. Totta Elite strictly operates on a 100% Cash on Arrival / Pay After Meeting policy across Kanpur and Lucknow. You pay only after the companion arrives at your location."
+          a: "No. Totta Elite strictly operates on a Private Enquiry policy across Kanpur. You pay only after the companion arrives at your location."
         },
         {
           q: "What payment methods are accepted?",
-          a: "We accept cash on arrival directly to the companion. Online payments can be discussed upon request after arrival."
+          a: "We accept Private Enquiry directly to the companion. Online payments can be discussed upon request after arrival."
         },
         {
           q: "Are there any hidden fees, registration charges, or travel expenses?",
@@ -45,25 +45,51 @@ export default function FAQ() {
         },
         {
           q: "How fast will the companion arrive at my location?",
-          a: "Average arrival time is 35 to 45 minutes from confirmation across major sectors in Kanpur and Lucknow."
+          a: "Timing varies by availability and location. Confirm the expected arrival time before booking."
         },
         {
           q: "Do you deliver to hotel rooms as well as private residences?",
-          a: "Yes, we provide 24/7 delivery to both private residences and all categories of 3-star, 4-star, and 5-star luxury hotels."
+          a: "Yes, we provide Delivery to both private residences and all categories of 3-star, 4-star, and 5-star luxury hotels."
         }
       ]
     },
     {
-      category: "Privacy & Discretion",
+      category: "Privacy & Screening",
       icon: Lock,
       faqs: [
         {
-          q: "How do you guarantee client privacy?",
-          a: "All communications are encrypted and confidential. No personal records or chat histories are stored. Companions arrive discreetly in unbranded civilian attire."
+          q: "How do you handle client privacy?",
+          a: "Enquiries are handled directly over phone or WhatsApp, and we do not publish client details or maintain a public client directory. Companions arrive discreetly in everyday civilian attire."
         },
         {
-          q: "Are profile photos real and verified?",
-          a: "Yes. All profile images shared on WhatsApp and on our website are 100% genuine and verified."
+          q: "How are companion profiles screened?",
+          a: "Profiles are screened for adult age (18+) and presentation prior to listing. You can confirm current availability and photos via WhatsApp before scheduling."
+        }
+      ]
+    },
+    {
+      category: "Eligibility, Verification & Policies",
+      icon: ShieldCheck,
+      faqs: [
+        {
+          q: "What are the age eligibility requirements?",
+          a: "All services are strictly for consenting adults aged 18 and above. Both clients and listed companions must meet legal adult age requirements."
+        },
+        {
+          q: "How does companion verification work?",
+          a: "Every companion profile undergoes an in-person screening and photo check before being listed, ensuring the person who arrives matches the verified details shared during enquiry."
+        },
+        {
+          q: "What are the service boundaries?",
+          a: "Bookings cover respectful, consensual social and private companionship at verified hotels or residences. Any unlawful, unsafe, or non-consensual behaviour is strictly declined."
+        },
+        {
+          q: "When is payment settled?",
+          a: "Payment is settled directly in person upon arrival after you meet your companion. No advance deposit or online booking fee is requested beforehand."
+        },
+        {
+          q: "What is your cancellation or rescheduling policy?",
+          a: "If your plans change, please inform our booking desk by phone or WhatsApp as early as possible before dispatch so we can reschedule or cancel without hassle."
         }
       ]
     }
@@ -79,7 +105,7 @@ export default function FAQ() {
           "@type": "ListItem",
           "position": 1,
           "name": "Home",
-          "item": "https://totta.kanpureliteservice.com/"
+          "item": "https://kanpureliteservice.com/"
         },
         {
           "@type": "ListItem",
@@ -106,7 +132,7 @@ export default function FAQ() {
 
   return (
     <div className="min-h-screen flex flex-col bg-[#08070b] text-[#f6f3ee]">
-      <SEOHead title={pageTitle} description={pageDesc} canonicalUrl={canonicalUrl} keywords="faq totta elite, kanpur escorts faq, lucknow escorts faq, booking questions escort kanpur" schema={faqSchema} />
+      <SEOHead title={pageTitle} description={pageDesc} canonicalUrl={canonicalUrl} keywords="faq totta elite, kanpur escorts faq, kanpur escorts faq, booking questions escort kanpur" schema={faqSchema} />
       <Header />
 
       {/* Breadcrumbs */}
@@ -132,7 +158,7 @@ export default function FAQ() {
             FREQUENTLY ASKED <span className="gradient-text-gold">QUESTIONS</span>
           </h1>
           <p className="text-xs sm:text-base max-w-2xl mx-auto leading-relaxed text-[#c4bdad]">
-            Find answers to common questions about Totta Elite companion bookings, our strict 100% Cash on Arrival policy, privacy protection, and service locations across Kanpur &amp; Lucknow.
+            Find answers to common questions about Totta Elite companion bookings, our strict Private Enquiry policy, privacy protection, and service locations across Kanpur.
           </p>
         </div>
       </section>
@@ -188,13 +214,13 @@ export default function FAQ() {
             className="text-2xl font-bold uppercase text-[#f6f3ee] mb-4"
             style={{ fontFamily: "Playfair Display, Georgia, serif" }}
           >
-            Why Choose #1 Kanpur Escorts &amp; <span className="gradient-text-gold">Lucknow Call Girls Service?</span>
+            Why Choose #1 Kanpur Escorts &amp; <span className="gradient-text-gold">Kanpur Call Girls Service?</span>
           </h2>
           <p>
-            When searching for <strong>Kanpur Escorts</strong> or <strong>Lucknow Escorts</strong> online, clients often worry about unverified agency listings or advance deposit scams. Totta Elite eliminates all risk by enforcing a strict <strong>100% Cash on Arrival / Pay After Arrival</strong> policy. You never send any money beforehand — you pay cash only after your companion arrives in person at your hotel room or residence.
+            When searching for <strong>Kanpur Escorts</strong> or <strong>Kanpur Escorts</strong> online, clients often worry about unverified agency listings or advance deposit scams. Totta Elite eliminates all risk by enforcing a strict <strong>Private Enquiry</strong> policy. You never send any money beforehand — you pay cash only after your companion arrives in person at your hotel room or residence.
           </p>
           <p>
-            Our dispatch service operates 24 hours a day, 7 days a week, covering Civil Lines, Swaroop Nagar, Mall Road, Kanpur Cantt, Gomti Nagar, Hazratganj, Indira Nagar, Aliganj, and Shaheed Path near Phoenix Palassio hotels. For direct booking and photo previews, call <a href={`tel:${phoneNumber}`} className="text-[#dfb76c] font-bold">+91 8523045235</a> or WhatsApp <a href={whatsappUrl2} className="text-[#dfb76c] font-bold">+91 9621326466</a>.
+            Our dispatch service operates 24 hours a day, 7 days a week, covering Civil Lines, Swaroop Nagar, Mall Road, Kanpur Cantt, Gomti Nagar, Hazratganj, Indira Nagar, Aliganj, and Shaheed Path near Phoenix Palassio hotels. For direct booking and photo previews, call <a href={`tel:${phoneNumber}`} className="text-[#dfb76c] font-bold">+91 8398855626</a> or WhatsApp <a href={whatsappUrl2} className="text-[#dfb76c] font-bold">+91 8127690552</a>.
           </p>
         </div>
       </section>

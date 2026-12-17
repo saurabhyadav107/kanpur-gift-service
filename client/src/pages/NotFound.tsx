@@ -43,12 +43,6 @@ export default function NotFound() {
           >
             Kanpur Hub
           </Link>
-          <Link
-            href="/lucknow"
-            className="btn-luxury-emerald py-3 px-6 text-xs sm:text-sm justify-center"
-          >
-            Lucknow Hub
-          </Link>
         </div>
       </div>
     </div>

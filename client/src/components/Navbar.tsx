@@ -2,19 +2,18 @@ import React, { useState } from "react";
 import { Phone, MessageCircle, Sparkles, ArrowRight, Menu, X, Crown } from "lucide-react";
 import { useLocation } from "wouter";
 
-const phoneNumber = "+918523045235";
-const phoneNumber2 = "+919621326466";
-const whatsappUrl = "https://wa.me/918523045235?text=Hello%20Kanpur%20%26%20Lucknow%20Escorts,%20I%20want%20to%20inquire%20about%20booking%20a%20companion.";
-const whatsappUrl2 = "https://wa.me/919621326466?text=Hello%20Kanpur%20%26%20Lucknow%20Escorts,%20I%20want%20to%20inquire%20about%20booking%20a%20companion.";
+const phoneNumber = "+918398855626";
+const phoneNumber2 = "+918127690552";
+const whatsappUrl = "https://wa.me/918398855626?text=Hello%20Kanpur%20Escorts,%20I%20want%20to%20inquire%20about%20booking%20a%20companion.";
+const whatsappUrl2 = "https://wa.me/918398855626?text=Hello%20Kanpur%20Escorts,%20I%20want%20to%20inquire%20about%20booking%20a%20companion.";
 
 export function Navbar() {
   const [location] = useLocation();
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
-  const navItems = [
+  const navItems: { name: string; href: string; badge?: string }[] = [
     { name: "Home", href: "/" },
     { name: "Kanpur Escorts", href: "/kanpur" },
-    { name: "Lucknow Escorts", href: "/lucknow", badge: "NEW" },
     { name: "All Models", href: "/profiles" },
     { name: "Services", href: "/services/vip-escorts" },
     { name: "Reviews", href: "/reviews" },
@@ -33,10 +32,10 @@ export function Navbar() {
     <>
       {/* ─── FLOATING DESKTOP CONCIERGE DOCK ─── */}
       <div className="float-sidebar hidden lg:flex" aria-label="Quick contact">
-        <a href={`tel:${phoneNumber}`} className="float-phone" title="Call Helpline 1: 8523045235" aria-label="Call Helpline 1">
+        <a href={`tel:${phoneNumber}`} className="float-phone" title="Call Helpline 1: 8398855626" aria-label="Call Helpline 1">
           <Phone size={18} />
         </a>
-        <a href={`tel:${phoneNumber2}`} className="float-phone-2" title="Call Helpline 2: 9621326466" aria-label="Call Helpline 2">
+        <a href={`tel:${phoneNumber2}`} className="float-phone-2" title="Call Helpline 2: 8127690552" aria-label="Call Helpline 2">
           <Phone size={18} />
         </a>
         <a href={whatsappUrl2} target="_blank" rel="noreferrer" className="float-wa" title="WhatsApp Concierge" aria-label="WhatsApp Concierge">
@@ -56,16 +55,16 @@ export function Navbar() {
           className="px-2.5 py-0.5 rounded-full text-[10px] uppercase font-bold tracking-wider flex items-center gap-1"
           style={{ background: "linear-gradient(135deg, #c59739, #e5c158)", color: "#08070b" }}
         >
-          <Crown className="h-3 w-3" /> 24/7 ESCORTS
+          <Crown className="h-3 w-3" /> Concierge ESCORTS
         </span>
         <span className="text-[#d8d1c3]">
-          🔥 Lucknow &amp; Kanpur Escort Service Live! Gomti Nagar, Civil Lines, Swaroop Nagar &amp; Hazratganj — 100% Pay on Arrival
+          🔥 Kanpur Escort Service Live! Civil Lines, Swaroop Nagar, Kakadeo &amp; Mall Road — 100% Private Enquiry
         </span>
         <a
-          href="/lucknow"
+          href="/kanpur"
           className="font-bold underline hover:text-[#faebd7] text-[#dfb76c] ml-1 transition-colors flex items-center gap-1"
         >
-          Explore Lucknow Hub <ArrowRight className="h-3 w-3 inline" />
+          Explore Kanpur Hub <ArrowRight className="h-3 w-3 inline" />
         </a>
       </div>
 
@@ -89,10 +88,10 @@ export function Navbar() {
                   className="block text-base sm:text-lg font-bold text-white leading-tight tracking-wider uppercase"
                   style={{ fontFamily: "Playfair Display, Georgia, serif" }}
                 >
-                  KANPUR &amp; LUCKNOW <span className="gradient-text-gold">ESCORTS</span>
+                  KANPUR <span className="gradient-text-gold">ESCORTS</span>
                 </span>
                 <span className="block text-[9px] uppercase tracking-widest text-[#b8b0a2]">
-                  VIP Escort Service &amp; Call Girls Agency • 24/7 Discretion
+                  VIP Escort Service &amp; Call Girls Agency • Discretion
                 </span>
               </div>
             </a>
@@ -123,11 +122,11 @@ export function Navbar() {
             <div className="hidden sm:flex items-center gap-2">
               <a href={`tel:${phoneNumber}`} className="btn-luxury-gold text-xs px-3.5 py-2">
                 <Phone className="h-3.5 w-3.5" />
-                <span>Call 8523045235</span>
+                <span>Call 8398855626</span>
               </a>
               <a href={`tel:${phoneNumber2}`} className="btn-luxury-burgundy text-xs px-3.5 py-2 hidden xl:inline-flex">
                 <Phone className="h-3.5 w-3.5" />
-                <span>9621326466</span>
+                <span>8127690552</span>
               </a>
               <a href={whatsappUrl2} target="_blank" rel="noreferrer" className="btn-luxury-emerald text-xs px-3.5 py-2">
                 <MessageCircle className="h-3.5 w-3.5" />
@@ -171,10 +170,10 @@ export function Navbar() {
             </nav>
             <div className="pt-3 border-t grid grid-cols-2 gap-2" style={{ borderColor: "#282033" }}>
               <a href={`tel:${phoneNumber}`} className="btn-luxury-gold text-xs py-2.5 justify-center">
-                <Phone className="h-3.5 w-3.5" /> 8523045235
+                <Phone className="h-3.5 w-3.5" /> 8398855626
               </a>
               <a href={`tel:${phoneNumber2}`} className="btn-luxury-burgundy text-xs py-2.5 justify-center">
-                <Phone className="h-3.5 w-3.5" /> 9621326466
+                <Phone className="h-3.5 w-3.5" /> 8127690552
               </a>
               <a href={whatsappUrl2} target="_blank" rel="noreferrer" className="btn-luxury-emerald text-xs py-2.5 justify-center col-span-2">
                 <MessageCircle className="h-3.5 w-3.5" /> WhatsApp VIP Booking
@@ -194,14 +193,14 @@ export function Navbar() {
           className="flex-1 flex items-center justify-center gap-1.5 py-3 text-xs font-bold text-[#08070b]"
           style={{ background: "linear-gradient(135deg, #c59739, #e5c158)", fontFamily: "Plus Jakarta Sans, system-ui, sans-serif" }}
         >
-          <Phone className="h-3.5 w-3.5" /> 8523045235
+          <Phone className="h-3.5 w-3.5" /> 8398855626
         </a>
         <a
           href={`tel:${phoneNumber2}`}
           className="flex-1 flex items-center justify-center gap-1.5 py-3 text-xs font-bold text-white"
           style={{ background: "#701a75", fontFamily: "Plus Jakarta Sans, system-ui, sans-serif" }}
         >
-          <Phone className="h-3.5 w-3.5" /> 9621326466
+          <Phone className="h-3.5 w-3.5" /> 8127690552
         </a>
         <a
           href={whatsappUrl2}

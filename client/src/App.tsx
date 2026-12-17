@@ -11,7 +11,6 @@ const AccessDenied = lazy(() => import("./components/AccessDenied"));
 const AgeGate = lazy(() => import("./components/AgeGate"));
 const NotFound = lazy(() => import("./pages/NotFound"));
 const KanpurHub = lazy(() => import("./pages/KanpurHub"));
-const LucknowHub = lazy(() => import("./pages/LucknowHub"));
 const ServiceDetail = lazy(() => import("./pages/ServiceDetail"));
 const AreaDetail = lazy(() => import("./pages/AreaDetail"));
 
@@ -41,17 +40,12 @@ function Router() {
 
       {/* Real Standalone Indexable Pages */}
       <Route path="/kanpur" component={KanpurHub} />
-      <Route path="/lucknow" component={LucknowHub} />
       <Route path="/services/:slug" component={ServiceDetail} />
       <Route path="/kanpur/:slug" component={AreaDetail} />
-      <Route path="/lucknow/:slug" component={AreaDetail} />
       <Route path="/areas/:slug" component={AreaDetail} />
 
       {/* Legacy Canonical Redirects to SPA Anchors (Excluded from Sitemap) */}
       <Route path="/kanpur-escorts">
-        {() => <RedirectToAnchor anchor="cities-coverage" />}
-      </Route>
-      <Route path="/lucknow-escorts">
         {() => <RedirectToAnchor anchor="cities-coverage" />}
       </Route>
       <Route path="/profiles">

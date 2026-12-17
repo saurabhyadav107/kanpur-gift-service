@@ -1,33 +1,33 @@
 {
   "$schema": "https://modelcontextprotocol.io/schemas/server-card/v1",
-  "name": "totta-elite-kanpur-lucknow",
-  "title": "Totta Elite — Kanpur & Lucknow Companion Directory",
+  "name": "totta-elite-kanpur",
+  "title": "Totta Elite — Kanpur Companion Directory",
   "version": "1.0.0",
-  "description": "Verified companion and escort directory for Kanpur & Lucknow with 100% Cash on Arrival, 24/7 booking helplines, and locality coverage.",
-  "url": "https://totta.kanpureliteservice.com/",
+  "description": "Verified companion and escort directory for Kanpur with Private Enquiry, Booking helplines, and locality coverage.",
+  "url": "https://kanpureliteservice.com/",
   "transport": {
     "type": "webmcp",
     "inBrowser": true
   },
-  "documentation": "https://totta.kanpureliteservice.com/llms.txt",
+  "documentation": "https://kanpureliteservice.com/llms.txt",
   "capabilities": {
     "tools": [
       {
         "name": "search_companions",
-        "description": "Search verified companion profiles by city (Kanpur or Lucknow), locality, or category (VIP, College Model, Independent, Luxury Escort)."
+        "description": "Search verified companion profiles in Kanpur by locality or category (VIP, College Model, Independent, Luxury Escort)."
       },
       {
         "name": "get_service_areas",
-        "description": "List covered localities and PIN codes across Kanpur and Lucknow."
+        "description": "List covered localities and PIN codes across Kanpur."
       },
       {
         "name": "get_booking_info",
-        "description": "Get 24/7 booking phone numbers, WhatsApp links, pricing tiers (INR), and 100% Cash on Arrival policy."
+        "description": "Get Booking phone numbers, WhatsApp links, pricing tiers (INR), and Private Enquirypolicy."
       }
     ],
     "resources": [
       {
-        "uri": "https://totta.kanpureliteservice.com/llms.txt",
+        "uri": "https://kanpureliteservice.com/llms.txt",
         "name": "Directory Markdown Summary",
         "mimeType": "text/markdown"
       }

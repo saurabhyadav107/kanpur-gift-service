@@ -6,10 +6,10 @@ import { ProfileModal, Profile } from "@/components/ProfileModal";
 import { MapPin, Phone, MessageCircle, ArrowRight, ShieldCheck, Star, Sparkles, Crown, ChevronDown } from "lucide-react";
 import { Link } from "wouter";
 
-const phoneNumber = "+918523045235";
-const phoneNumber2 = "+919621326466";
-const whatsappUrl = "https://wa.me/918523045235?text=Hello%20Totta%20Elite,%20I%20want%20to%20book%20a%20companion%20in%20Lucknow.";
-const whatsappUrl2 = "https://wa.me/919621326466?text=Hello%20Totta%20Elite,%20I%20want%20to%20book%20a%20companion%20in%20Lucknow.";
+const phoneNumber = "+918398855626";
+const phoneNumber2 = "+918127690552";
+const whatsappUrl = "https://wa.me/918398855626?text=Hello%20Totta%20Elite,%20I%20want%20to%20book%20a%20companion%20in%20Lucknow.";
+const whatsappUrl2 = "https://wa.me/918398855626?text=Hello%20Totta%20Elite,%20I%20want%20to%20book%20a%20companion%20in%20Lucknow.";
 
 const lucknowLocalities = [
   { name: "Gomti Nagar", slug: "gomti-nagar", pincode: "226010", status: "VIP Corridor • 45 Min Delivery", popular: true, desc: "Lucknow's premier corporate and luxury hotel hub near Hyatt Regency." },
@@ -44,7 +44,7 @@ export default function LucknowHub() {
   const [openFaq, setOpenFaq] = useState<number | null>(null);
 
   const title = "Lucknow Escorts & Executive Companion Directory | Totta Elite";
-  const desc = "Discreet 18+ companion service across Lucknow — Gomti Nagar, Hazratganj, Indira Nagar, Aliganj, Shaheed Path, and Amausi Airport. Cash on arrival, private enquiry. Call +91 8523045235.";
+  const desc = "Discreet 18+ companion service across Lucknow — Gomti Nagar, Hazratganj, Indira Nagar, Aliganj, Shaheed Path, and Amausi Airport. Cash on arrival, private enquiry. Call +91 8398855626.";
   const keywords = "lucknow escorts, escort in lucknow, lucknow companion service, gomti nagar escort, hazratganj lucknow, shaheed path lucknow, indira nagar lucknow, aliganj lucknow";
 
   const lucknowSchema = [
@@ -56,13 +56,13 @@ export default function LucknowHub() {
           "@type": "ListItem",
           "position": 1,
           "name": "Home",
-          "item": "https://totta.kanpureliteservice.com/"
+          "item": "https://kanpureliteservice.com/"
         },
         {
           "@type": "ListItem",
           "position": 2,
           "name": "Lucknow Escorts",
-          "item": "https://totta.kanpureliteservice.com/lucknow"
+          "item": "https://kanpureliteservice.com/lucknow"
         }
       ]
     },
@@ -70,9 +70,9 @@ export default function LucknowHub() {
       "@context": "https://schema.org",
       "@type": "LocalBusiness",
       "name": "Totta Elite — Lucknow Companion Service",
-      "url": "https://totta.kanpureliteservice.com/lucknow",
-      "telephone": ["+91-8523045235", "+91-9621326466"],
-      "image": "https://totta.kanpureliteservice.com/images/lucknow-401.jpg",
+      "url": "https://kanpureliteservice.com/lucknow",
+      "telephone": ["+91-8398855626", "+91-8127690552"],
+      "image": "https://kanpureliteservice.com/images/lucknow-401.jpg",
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Lucknow",
@@ -103,7 +103,7 @@ export default function LucknowHub() {
 
   return (
     <div className="min-h-screen flex flex-col bg-[#08070b] text-[#f6f3ee]">
-      <SEOHead title={title} description={desc} canonicalUrl="https://totta.kanpureliteservice.com/lucknow" keywords={keywords} schema={lucknowSchema} />
+      <SEOHead title={title} description={desc} canonicalUrl="https://kanpureliteservice.com/lucknow" keywords={keywords} schema={lucknowSchema} />
       <Header />
 
       {/* Breadcrumbs */}
@@ -129,10 +129,10 @@ export default function LucknowHub() {
           </p>
           <div className="flex flex-wrap justify-center gap-4">
             <a href={`tel:${phoneNumber}`} className="btn-luxury-gold text-xs sm:text-sm px-6 py-3.5">
-              <Phone className="h-4 w-4 inline mr-2" /> Helpline 1: +91 8523045235
+              <Phone className="h-4 w-4 inline mr-2" /> Helpline 1: +91 8398855626
             </a>
             <a href={`tel:${phoneNumber2}`} className="btn-luxury-burgundy text-xs sm:text-sm px-6 py-3.5">
-              <Phone className="h-4 w-4 inline mr-2" /> Helpline 2: +91 9621326466
+              <Phone className="h-4 w-4 inline mr-2" /> Helpline 2: +91 8127690552
             </a>
             <a href={whatsappUrl2} target="_blank" rel="noreferrer" className="btn-luxury-emerald text-xs sm:text-sm px-6 py-3.5">
               <MessageCircle className="h-4 w-4 inline mr-2" /> WhatsApp Lucknow Concierge
@@ -204,8 +204,8 @@ export default function LucknowHub() {
                     <a href={`tel:${phoneNumber2}`} className="btn-luxury-burgundy py-2 px-1 text-center justify-center"><Phone className="h-3 w-3 inline mr-1" /> Call 2</a>
                   </div>
                   <div className="grid grid-cols-2 gap-2 text-xs">
-                    <a href={`https://wa.me/918523045235?text=Hello%20${p.name},%20I%20want%20to%20book%20a%20companion%20in%20Lucknow.`} target="_blank" rel="noreferrer" className="btn-luxury-emerald py-2 px-1 text-center justify-center"><MessageCircle className="h-3 w-3 inline mr-1" /> WhatsApp 1</a>
-                    <a href={`https://wa.me/919621326466?text=Hello%20${p.name},%20I%20want%20to%20book%20a%20companion%20in%20Lucknow.`} target="_blank" rel="noreferrer" className="btn-luxury-emerald py-2 px-1 text-center justify-center"><MessageCircle className="h-3 w-3 inline mr-1" /> WhatsApp 2</a>
+                    <a href={`https://wa.me/918398855626?text=Hello%20${p.name},%20I%20want%20to%20book%20a%20companion%20in%20Lucknow.`} target="_blank" rel="noreferrer" className="btn-luxury-emerald py-2 px-1 text-center justify-center"><MessageCircle className="h-3 w-3 inline mr-1" /> WhatsApp 1</a>
+                    <a href={`https://wa.me/918398855626?text=Hello%20${p.name},%20I%20want%20to%20book%20a%20companion%20in%20Lucknow.`} target="_blank" rel="noreferrer" className="btn-luxury-emerald py-2 px-1 text-center justify-center"><MessageCircle className="h-3 w-3 inline mr-1" /> WhatsApp 2</a>
                   </div>
                 </div>
               </div>
@@ -321,7 +321,7 @@ export default function LucknowHub() {
           </p>
           <div className="flex flex-wrap justify-center gap-4">
             <a href={`tel:${phoneNumber}`} className="btn-luxury-gold text-xs sm:text-sm px-6 py-3">
-              <Phone className="h-4 w-4 inline mr-2" /> Call +91 8523045235
+              <Phone className="h-4 w-4 inline mr-2" /> Call +91 8398855626
             </a>
             <a href={whatsappUrl} target="_blank" rel="noreferrer" className="btn-luxury-emerald text-xs sm:text-sm px-6 py-3">
               <MessageCircle className="h-4 w-4 inline mr-2" /> WhatsApp Lucknow Desk

@@ -1,13 +1,15 @@
 import React from "react";
 import { Phone, MessageCircle, MapPin, X, Star, Sparkles, ShieldCheck } from "lucide-react";
 
-const phoneNumber = "+918523045235";
-const phoneNumber2 = "+919621326466";
-const whatsappUrl2 = "https://wa.me/919621326466?text=Hello%20Totta%20Elite,%20I%20want%20to%20inquire%20about%20booking%20a%20companion.";
+const phoneNumber = "+918398855626";
+const phoneNumber2 = "+918127690552";
+const whatsappUrl2 = "https://wa.me/918398855626?text=Hello%20Totta%20Elite,%20I%20want%20to%20inquire%20about%20booking%20a%20companion.";
 
 export interface Profile {
   id: number;
   name: string;
+  headline?: string;
+  featured?: boolean;
   age: number;
   category: string;
   image: string;
@@ -65,8 +67,7 @@ export function ProfileModal({ profile, onClose }: { profile: Profile | null; on
 
           <div className="absolute bottom-3 left-3 flex items-center gap-1 text-xs font-semibold text-white">
             <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-[10px] font-bold bg-emerald-950/90 text-emerald-300 border border-emerald-500/40 backdrop-blur-md">
-              <ShieldCheck className="h-3.5 w-3.5 text-emerald-400" /> 100% Cash On Arrival
-            </span>
+              <ShieldCheck className="h-3.5 w-3.5 text-emerald-400" /> Private Enquiry</span>
           </div>
         </div>
 
@@ -90,7 +91,7 @@ export function ProfileModal({ profile, onClose }: { profile: Profile | null; on
 
             <div className="flex items-center gap-2 text-xs mb-4 text-[#c4bdad]">
               <MapPin className="h-3.5 w-3.5 text-[#dfb76c]" />
-              <span>{profile.location} {profile.city ? `(${profile.city})` : ''} • Express 45-Min Outcall</span>
+              <span>{profile.location} {profile.city ? `(${profile.city})` : ''} • Express scheduled Outcall</span>
             </div>
 
             <div className="h-px bg-gradient-to-r from-[#dfb76c]/40 via-[#dfb76c]/10 to-transparent my-4" />
@@ -125,14 +126,14 @@ export function ProfileModal({ profile, onClose }: { profile: Profile | null; on
           <div className="mt-6 space-y-2 pt-4 border-t border-[#2d2438]">
             <div className="grid grid-cols-2 gap-2">
               <a href={`tel:${phoneNumber}`} className="btn-luxury-gold py-2.5 text-xs text-center justify-center">
-                <Phone className="h-3.5 w-3.5 inline mr-1" /> Call: 8523045235
+                <Phone className="h-3.5 w-3.5 inline mr-1" /> Call: 8398855626
               </a>
               <a href={`tel:${phoneNumber2}`} className="btn-luxury-burgundy py-2.5 text-xs text-center justify-center">
-                <Phone className="h-3.5 w-3.5 inline mr-1" /> Call: 9621326466
+                <Phone className="h-3.5 w-3.5 inline mr-1" /> Call: 8127690552
               </a>
             </div>
             <div className="grid grid-cols-2 gap-2">
-              <a href={`https://wa.me/918523045235?text=Hello%20${profile.name},%20I%20want%20to%20book%20a%20companion.`} target="_blank" rel="noreferrer" className="btn-luxury-emerald py-2.5 text-xs text-center justify-center">
+              <a href={`https://wa.me/918398855626?text=Hello%20${profile.name},%20I%20want%20to%20book%20a%20companion.`} target="_blank" rel="noreferrer" className="btn-luxury-emerald py-2.5 text-xs text-center justify-center">
                 <MessageCircle className="h-3.5 w-3.5 inline mr-1" /> WhatsApp 1
               </a>
               <a href={whatsappUrl2} target="_blank" rel="noreferrer" className="btn-luxury-emerald py-2.5 text-xs text-center justify-center">

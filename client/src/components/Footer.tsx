@@ -1,7 +1,7 @@
 import { Phone, MessageCircle, ShieldCheck, Sparkles, MapPin } from "lucide-react";
 
-const phoneNumber = "+918523045235";
-const phoneNumber2 = "+919621326466";
+const phoneNumber = "+918398855626";
+const phoneNumber2 = "+918127690552";
 
 export function Footer() {
   const kanpurAreas = [
@@ -18,18 +18,6 @@ export function Footer() {
     { name: "Barra",         href: "/kanpur/barra" },
   ];
 
-  const lucknowAreas = [
-    { name: "Gomti Nagar",     href: "/lucknow/gomti-nagar" },
-    { name: "Hazratganj",      href: "/lucknow/hazratganj" },
-    { name: "Indira Nagar",    href: "/lucknow/indira-nagar" },
-    { name: "Aliganj",         href: "/lucknow/aliganj" },
-    { name: "Shaheed Path",    href: "/lucknow/shaheed-path" },
-    { name: "Alambagh",        href: "/lucknow/alambagh" },
-    { name: "Mahanagar",       href: "/lucknow/mahanagar" },
-    { name: "Gomti Nagar Ext", href: "/lucknow/gomti-nagar-extension" },
-    { name: "Amausi Airport",  href: "/lucknow/amausi-airport" },
-  ];
-
   return (
     <footer
       style={{
@@ -39,7 +27,7 @@ export function Footer() {
       className="pt-16 pb-20 md:pb-12 text-xs"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6">
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-10 mb-12">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-10 mb-12">
           {/* Brand Info */}
           <div className="space-y-4">
             <div className="flex items-center gap-2.5">
@@ -53,20 +41,20 @@ export function Footer() {
                 className="text-lg font-bold text-[#f6f3ee] uppercase tracking-wider"
                 style={{ fontFamily: "Playfair Display, Georgia, serif" }}
               >
-                KANPUR &amp; LUCKNOW <span className="gradient-text-gold">VIP ESCORTS</span>
+                KANPUR <span className="gradient-text-gold">VIP ESCORTS</span>
               </div>
             </div>
             <p className="leading-relaxed text-[#c4bdad]">
-              North India's premier verified call girls and high-class companion directory for Kanpur and Lucknow. Enjoy 100% Cash on Arrival, zero advance deposits, and express 45-minute hotel suite or private residence delivery.
+              Kanpur's premier verified call girls and high-class companion directory. Enjoy private enquiry and discreet schedulings, and express scheduled hotel suite or private residence delivery.
             </p>
             <div className="space-y-2 pt-2 text-[#e4decb]">
               <div className="flex items-center gap-2">
                 <Phone className="h-3.5 w-3.5 text-[#dfb76c]" />
-                <span>Helpline 1: <a href={`tel:${phoneNumber}`} className="text-[#dfb76c] font-bold hover:underline">+91 8523045235</a></span>
+                <span>Helpline 1: <a href={`tel:${phoneNumber}`} className="text-[#dfb76c] font-bold hover:underline">+91 8398855626</a></span>
               </div>
               <div className="flex items-center gap-2">
                 <Phone className="h-3.5 w-3.5 text-[#dfb76c]" />
-                <span>Helpline 2: <a href={`tel:${phoneNumber2}`} className="text-[#dfb76c] font-bold hover:underline">+91 9621326466</a></span>
+                <span>Helpline 2: <a href={`tel:${phoneNumber2}`} className="text-[#dfb76c] font-bold hover:underline">+91 8127690552</a></span>
               </div>
               <div className="flex items-center gap-2">
                 <ShieldCheck className="h-3.5 w-3.5 text-emerald-400" />
@@ -85,7 +73,7 @@ export function Footer() {
             </h4>
             <div className="flex flex-col gap-2.5 text-[#c4bdad]">
               <a href="#models" className="hover:text-[#dfb76c] transition-colors">Verified Models Gallery</a>
-              <a href="#cities-coverage" className="hover:text-[#dfb76c] transition-colors">Kanpur &amp; Lucknow Coverage</a>
+              <a href="#cities-coverage" className="hover:text-[#dfb76c] transition-colors">Kanpur Locality Coverage</a>
               <a href="#services" className="hover:text-[#dfb76c] transition-colors">VIP Companion Services</a>
               <a href="#quick-booking" className="hover:text-[#dfb76c] transition-colors">4-Step Booking Guide</a>
               <a href="#pricing-policy" className="hover:text-[#dfb76c] transition-colors">Pricing &amp; Zero Advance Policy</a>
@@ -93,7 +81,7 @@ export function Footer() {
               <a href="/about" className="hover:text-[#dfb76c] transition-colors">About Us &amp; Standards</a>
               <a href="#reviews" className="hover:text-[#dfb76c] transition-colors">Client Reviews &amp; Ratings</a>
               <a href="/faq" className="hover:text-[#dfb76c] transition-colors">Frequently Asked Questions</a>
-              <a href="/contact" className="hover:text-[#dfb76c] transition-colors">Contact 24/7 Helplines</a>
+              <a href="/contact" className="hover:text-[#dfb76c] transition-colors">Contact Helplines</a>
               <a href="/terms" className="hover:text-[#dfb76c] transition-colors">Terms, Privacy &amp; Legal Policy</a>
             </div>
           </div>
@@ -119,34 +107,12 @@ export function Footer() {
               ))}
             </div>
           </div>
-
-          {/* Lucknow Localities */}
-          <div>
-            <h4
-              className="text-xs uppercase tracking-widest mb-4 font-bold text-[#f6f3ee] flex items-center gap-2"
-              style={{ fontFamily: "Playfair Display, Georgia, serif" }}
-            >
-              <MapPin className="h-3 w-3 text-[#dfb76c]" /> Lucknow Hub Sectors
-            </h4>
-            <div className="grid grid-cols-2 gap-x-2 gap-y-2 text-[#c4bdad]">
-              {lucknowAreas.map((area) => (
-                <a
-                  key={area.name}
-                  href={area.href}
-                  className="hover:text-[#dfb76c] transition-colors truncate"
-                  title={`Escorts in ${area.name} Lucknow`}
-                >
-                  • {area.name}
-                </a>
-              ))}
-            </div>
-          </div>
         </div>
 
         {/* Bottom Bar */}
         <div className="pt-8 border-t border-[#282033] flex flex-col md:flex-row items-center justify-between gap-4 text-[#a89f8f] text-[11px]">
           <div>
-            © {new Date().getFullYear()} Totta Elite (`totta.kanpureliteservice.com`). All rights reserved. <span className="inline-block px-2 py-0.5 ml-2 rounded bg-amber-950/40 text-[#dfb76c] border border-amber-600/30 text-[10px] font-bold">18+ Adults Only</span>
+            © {new Date().getFullYear()} Totta Elite (`kanpureliteservice.com`). All rights reserved. <span className="inline-block px-2 py-0.5 ml-2 rounded bg-amber-950/40 text-[#dfb76c] border border-amber-600/30 text-[10px] font-bold">18+ Adults Only</span>
           </div>
           <div className="flex items-center gap-6">
             <a href="/terms" className="hover:text-[#dfb76c] transition-colors">Privacy Policy</a>

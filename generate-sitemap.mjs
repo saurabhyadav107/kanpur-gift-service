@@ -4,7 +4,7 @@ import { execSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const BASE_URL = "https://totta.kanpureliteservice.com";
+const BASE_URL = "https://kanpureliteservice.com";
 
 // ── Cache for file lastmod dates from git ──────────────────────────────────
 const dateCache = new Map();
@@ -62,7 +62,7 @@ const sitemapRoutes = [
     changefreq: "weekly",
     priority: "1.0",
     images: [
-      { loc: "/images/301.jpg", title: "Kanpur & Lucknow Escorts — Totta Elite" },
+      { loc: "/images/301.jpg", title: "Kanpur Escorts — Totta Elite" },
       { loc: "/images/banner-2.avif", title: "Totta Elite VIP Companion Directory" },
     ],
   },
@@ -83,15 +83,6 @@ const sitemapRoutes = [
       { loc: "/images/301.jpg", title: "Kanpur Escorts — Verified Call Girls | Totta Elite" },
     ],
   },
-  {
-    path: "/lucknow",
-    sourceFile: "client/src/pages/LucknowHub.tsx",
-    changefreq: "weekly",
-    priority: "0.9",
-    images: [
-      { loc: "/images/lucknow-401.jpg", title: "Lucknow Escorts — Verified Call Girls | Totta Elite" },
-    ],
-  },
 
   // 3. Service Category Pages
   {
@@ -100,7 +91,7 @@ const sitemapRoutes = [
     changefreq: "weekly",
     priority: "0.8",
     images: [
-      { loc: "/images/301.jpg", title: "VIP Escort Service Kanpur & Lucknow — Luxury Hotel Companions" },
+      { loc: "/images/301.jpg", title: "VIP Escort Service Kanpur — Luxury Hotel Companions" },
     ],
   },
   {
@@ -109,7 +100,7 @@ const sitemapRoutes = [
     changefreq: "weekly",
     priority: "0.8",
     images: [
-      { loc: "/images/302.jpg", title: "College Girl Escorts Kanpur & Lucknow — Young Dating Companions" },
+      { loc: "/images/302.jpg", title: "College Girl Escorts Kanpur — Young Dating Companions" },
     ],
   },
   {
@@ -118,7 +109,7 @@ const sitemapRoutes = [
     changefreq: "weekly",
     priority: "0.8",
     images: [
-      { loc: "/images/304.jpg", title: "Independent Escorts Kanpur & Lucknow — Direct Booking Models" },
+      { loc: "/images/304.jpg", title: "Independent Escorts Kanpur — Direct Booking Models" },
     ],
   },
   {
@@ -127,7 +118,7 @@ const sitemapRoutes = [
     changefreq: "weekly",
     priority: "0.8",
     images: [
-      { loc: "/images/305.webp", title: "Luxury 5-Star Escorts Kanpur & Lucknow — Executive Suite Companions" },
+      { loc: "/images/305.webp", title: "Luxury 5-Star Escorts Kanpur — Executive Suite Companions" },
     ],
   },
 
@@ -208,71 +199,6 @@ const sitemapRoutes = [
     changefreq: "monthly",
     priority: "0.7",
     images: [{ loc: "/images/307.jpg", title: "Barra Escorts Kanpur — Sneha South Kanpur Model" }],
-  },
-
-  // 5. Lucknow Localities
-  {
-    path: "/lucknow/gomti-nagar",
-    sourceFile: "client/src/pages/AreaDetail.tsx",
-    changefreq: "monthly",
-    priority: "0.7",
-    images: [{ loc: "/images/lucknow-401.jpg", title: "Gomti Nagar Escorts Lucknow — Priya VIP Call Girl" }],
-  },
-  {
-    path: "/lucknow/hazratganj",
-    sourceFile: "client/src/pages/AreaDetail.tsx",
-    changefreq: "monthly",
-    priority: "0.7",
-    images: [{ loc: "/images/lucknow-402.jpg", title: "Hazratganj Escorts Lucknow — Aanya Independent Escort" }],
-  },
-  {
-    path: "/lucknow/indira-nagar",
-    sourceFile: "client/src/pages/AreaDetail.tsx",
-    changefreq: "monthly",
-    priority: "0.7",
-    images: [{ loc: "/images/lucknow-403.jpg", title: "Indira Nagar Escorts Lucknow — Nisha College Model" }],
-  },
-  {
-    path: "/lucknow/aliganj",
-    sourceFile: "client/src/pages/AreaDetail.tsx",
-    changefreq: "monthly",
-    priority: "0.7",
-    images: [{ loc: "/images/lucknow-404.jpg", title: "Aliganj Escorts Lucknow — Kavya Luxury Escort" }],
-  },
-  {
-    path: "/lucknow/alambagh",
-    sourceFile: "client/src/pages/AreaDetail.tsx",
-    changefreq: "monthly",
-    priority: "0.7",
-    images: [{ loc: "/images/lucknow-405.jpg", title: "Alambagh Escorts Lucknow — Ritika Transit Escort" }],
-  },
-  {
-    path: "/lucknow/shaheed-path",
-    sourceFile: "client/src/pages/AreaDetail.tsx",
-    changefreq: "monthly",
-    priority: "0.7",
-    images: [{ loc: "/images/lucknow-406.jpg", title: "Shaheed Path Escorts Lucknow — Meera Independent" }],
-  },
-  {
-    path: "/lucknow/mahanagar",
-    sourceFile: "client/src/pages/AreaDetail.tsx",
-    changefreq: "monthly",
-    priority: "0.7",
-    images: [{ loc: "/images/lucknow-user-1.jpg", title: "Mahanagar Escorts Lucknow — Shanaya VIP Escort" }],
-  },
-  {
-    path: "/lucknow/gomti-nagar-extension",
-    sourceFile: "client/src/pages/AreaDetail.tsx",
-    changefreq: "monthly",
-    priority: "0.7",
-    images: [{ loc: "/images/lucknow-user-2.jpg", title: "Gomti Nagar Extension Escorts Lucknow — Kritika Model" }],
-  },
-  {
-    path: "/lucknow/amausi-airport",
-    sourceFile: "client/src/pages/AreaDetail.tsx",
-    changefreq: "monthly",
-    priority: "0.7",
-    images: [{ loc: "/images/lucknow-user-3.jpg", title: "Amausi Airport Escorts Lucknow — Tanvi Airport Transit Companion" }],
   },
 ];
 

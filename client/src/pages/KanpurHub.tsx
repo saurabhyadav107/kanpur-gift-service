@@ -6,23 +6,23 @@ import { Footer } from "@/components/Footer";
 import { ProfileModal, Profile } from "@/components/ProfileModal";
 import { MapPin, Phone, MessageCircle, ArrowRight, ShieldCheck, Star, Sparkles, Crown, ChevronDown } from "lucide-react";
 
-const phoneNumber = "+918523045235";
-const phoneNumber2 = "+919621326466";
-const whatsappUrl = "https://wa.me/918523045235?text=Hello%20Totta%20Elite,%20I%20want%20to%20book%20a%20companion%20in%20Kanpur.";
-const whatsappUrl2 = "https://wa.me/919621326466?text=Hello%20Totta%20Elite,%20I%20want%20to%20book%20a%20companion%20in%20Kanpur.";
+const phoneNumber = "+918398855626";
+const phoneNumber2 = "+918127690552";
+const whatsappUrl = "https://wa.me/918398855626?text=Hello%20Totta%20Elite,%20I%20want%20to%20book%20a%20companion%20in%20Kanpur.";
+const whatsappUrl2 = "https://wa.me/918398855626?text=Hello%20Totta%20Elite,%20I%20want%20to%20book%20a%20companion%20in%20Kanpur.";
 
 const kanpurLocalities = [
-  { name: "Civil Lines", slug: "civil-lines", pincode: "208001", status: "VIP Corridor • 45 Min Delivery", popular: true, desc: "Kanpur's premier administrative and high-profile hotel district." },
-  { name: "Swaroop Nagar", slug: "swaroop-nagar", pincode: "208002", status: "Upscale District • 45 Min Delivery", popular: true, desc: "High-end residential neighborhood near GSVM Medical College." },
-  { name: "Govind Nagar", slug: "govind-nagar", pincode: "208006", status: "South-West Hub • 45 Min Delivery", popular: true, desc: "Active commercial and residential sector in South Kanpur." },
-  { name: "Kidwai Nagar", slug: "kidwai-nagar", pincode: "208011", status: "Planned Township • 45 Min Delivery", popular: true, desc: "Organized residential blocks with maximum privacy." },
-  { name: "Kakadeo", slug: "kakadeo", pincode: "208025", status: "Coaching Hub • 45 Min Delivery", popular: true, desc: "Dynamic student and modern apartment hub." },
-  { name: "Mall Road", slug: "mall-road", pincode: "208001", status: "Hotel Strip • 45 Min Delivery", popular: true, desc: "Prime commercial hotel corridor for business travelers." },
-  { name: "Rawatpur", slug: "rawatpur", pincode: "208019", status: "Railway Zone • 45 Min Delivery", popular: false, desc: "Convenient transit location near Rawatpur station." },
-  { name: "Shyam Nagar", slug: "shyam-nagar", pincode: "208013", status: "GT Road Sector • 45 Min Delivery", popular: false, desc: "Fast-developing residential area along the GT Road corridor." },
-  { name: "Saket Nagar", slug: "saket-nagar", pincode: "208014", status: "Suburban Haven • 45 Min Delivery", popular: false, desc: "Quiet residential colony with verified home outcall options." },
-  { name: "Kanpur Cantt", slug: "kanpur-cantt", pincode: "208004", status: "Cantonment Zone • 45 Min Delivery", popular: false, desc: "Prestigious green zone with strict security and complete privacy." },
-  { name: "Barra", slug: "barra", pincode: "208027", status: "Sprawling Sector • 45 Min Delivery", popular: false, desc: "Large township with broad coverage for outcall hotel stays." },
+  { name: "Civil Lines", slug: "civil-lines", pincode: "208001", status: "VIP Corridor • discreet outcall arrangements", popular: true, desc: "Kanpur's premier administrative and high-profile hotel district." },
+  { name: "Swaroop Nagar", slug: "swaroop-nagar", pincode: "208002", status: "Upscale District • discreet outcall arrangements", popular: true, desc: "High-end residential neighborhood near GSVM Medical College." },
+  { name: "Govind Nagar", slug: "govind-nagar", pincode: "208006", status: "South-West Hub • discreet outcall arrangements", popular: true, desc: "Active commercial and residential sector in South Kanpur." },
+  { name: "Kidwai Nagar", slug: "kidwai-nagar", pincode: "208011", status: "Planned Township • discreet outcall arrangements", popular: true, desc: "Organized residential blocks with maximum privacy." },
+  { name: "Kakadeo", slug: "kakadeo", pincode: "208025", status: "Coaching Hub • discreet outcall arrangements", popular: true, desc: "Dynamic student and modern apartment hub." },
+  { name: "Mall Road", slug: "mall-road", pincode: "208001", status: "Hotel Strip • discreet outcall arrangements", popular: true, desc: "Prime commercial hotel corridor for business travelers." },
+  { name: "Rawatpur", slug: "rawatpur", pincode: "208019", status: "Railway Zone • discreet outcall arrangements", popular: false, desc: "Convenient transit location near Rawatpur station." },
+  { name: "Shyam Nagar", slug: "shyam-nagar", pincode: "208013", status: "GT Road Sector • discreet outcall arrangements", popular: false, desc: "Fast-developing residential area along the GT Road corridor." },
+  { name: "Saket Nagar", slug: "saket-nagar", pincode: "208014", status: "Suburban Haven • discreet outcall arrangements", popular: false, desc: "Quiet residential colony with verified home outcall options." },
+  { name: "Kanpur Cantt", slug: "kanpur-cantt", pincode: "208004", status: "Cantonment Zone • discreet outcall arrangements", popular: false, desc: "Prestigious green zone with strict security and complete privacy." },
+  { name: "Barra", slug: "barra", pincode: "208027", status: "Sprawling Sector • discreet outcall arrangements", popular: false, desc: "Large township with broad coverage for outcall hotel stays." },
 ];
 
 const kanpurProfiles: Profile[] = [
@@ -38,7 +38,7 @@ const kanpurProfiles: Profile[] = [
     reviewsCount: 142, 
     height: "5'6\"", 
     languages: ["Hindi", "English"], 
-    bio: "VIP PREMIUM ESCORT AGENCY SERVICE IN CIVIL LINES KANPUR ❣️ 100% GENUINE & SAFE SERVICE WITH CLEAN HYGIENIC ACCOMMODATION. AVAILABLE 24/7 INCALL & OUTCALL BOTH. • SERVICES: A-Level 5-Star VIP Escort ◾ S-GFE (Special Girlfriend Experience) ◾ Hotel Suite Outcall ◾ Romantic Dinner Companion ◾ Night Out Party Escort ◾ 100% Cash On Arrival.", 
+    bio: "VIP PREMIUM ESCORT AGENCY SERVICE IN CIVIL LINES KANPUR ❣️ 100% GENUINE & SAFE SERVICE WITH CLEAN HYGIENIC ACCOMMODATION. AVAILABLE INCALL & OUTCALL BOTH. • SERVICES: A-Level 5-Star VIP Escort ◾ S-GFE (Special Girlfriend Experience) ◾ Hotel Suite Outcall ◾ Romantic Dinner Companion ◾ Night Out Party Escort ◾ Private Enquiry.", 
     tags: ["VIP Escort", "Civil Lines", "Incall/Outcall", "GFE"], 
     city: "Kanpur" 
   },
@@ -54,7 +54,7 @@ const kanpurProfiles: Profile[] = [
     reviewsCount: 104, 
     height: "5'5\"", 
     languages: ["Hindi", "English"], 
-    bio: "VIP CALL GIRL SERVICE IN GOVIND NAGAR KANPUR ❣️ CHARMING & SWEET-NATURED VIP COMPANION FOR RELAXING HOTEL & HOME DATES. AVAILABLE 24/7 INCALL & OUTCALL. • SERVICES: VIP Call Girl ◾ GFE Romantic Companion ◾ South Kanpur Outcall ◾ 100% Cash On Arrival.", 
+    bio: "VIP CALL GIRL SERVICE IN GOVIND NAGAR KANPUR ❣️ CHARMING & SWEET-NATURED VIP COMPANION FOR RELAXING HOTEL & HOME DATES. AVAILABLE INCALL & OUTCALL. • SERVICES: VIP Call Girl ◾ GFE Romantic Companion ◾ South Kanpur Outcall ◾ Private Enquiry.", 
     tags: ["VIP Escort", "Govind Nagar", "South Kanpur", "Incall/Outcall"], 
     city: "Kanpur" 
   },
@@ -70,7 +70,7 @@ const kanpurProfiles: Profile[] = [
     reviewsCount: 88, 
     height: "5'4\"", 
     languages: ["Hindi", "English"], 
-    bio: "COLLEGE MODEL COMPANION IN KIDWAI NAGAR KANPUR 🔥 STUNNING & LIVELY COMPANION FOR CASUAL DATING, DINNER OUTINGS, & HOTEL VISITS. AVAILABLE 24/7 WITH EXPRESS 45-MIN DELIVERY. • 100% CASH ON ARRIVAL.", 
+    bio: "COLLEGE MODEL COMPANION IN KIDWAI NAGAR KANPUR 🔥 STUNNING & LIVELY COMPANION FOR CASUAL DATING, DINNER OUTINGS, & HOTEL VISITS. Available by Appointment WITH discreet hotel and residential outcalls. • Private Enquiry.", 
     tags: ["College Model", "Kidwai Nagar", "Direct Booking", "Incall/Outcall"], 
     city: "Kanpur" 
   },
@@ -79,11 +79,11 @@ const kanpurProfiles: Profile[] = [
 const kanpurFaqs = [
   {
     q: "Is advance payment required for escort booking in Kanpur?",
-    a: "Never. Totta Elite operates on a 100% Cash on Arrival policy across all Kanpur localities. You pay only after meeting your companion in person at your hotel or residence."
+    a: "Never. Totta Elite operates on a Private Enquiry policy across all Kanpur localities. You pay only after meeting your companion in person at your hotel or residence."
   },
   {
-    q: "Which areas in Kanpur do you cover for 45-minute delivery?",
-    a: "We provide 24/7 express delivery across Civil Lines, Swaroop Nagar, Govind Nagar, Kidwai Nagar, Kakadeo, Mall Road, Rawatpur, Shyam Nagar, Saket Nagar, Kanpur Cantt, and Barra."
+    q: "Which areas in Kanpur do you cover for discreet outcall arrangements?",
+    a: "We provide Express delivery across Civil Lines, Swaroop Nagar, Govind Nagar, Kidwai Nagar, Kakadeo, Mall Road, Rawatpur, Shyam Nagar, Saket Nagar, Kanpur Cantt, and Barra."
   },
   {
     q: "Can I book companion outcalls to hotels on Mall Road and Civil Lines?",
@@ -100,7 +100,7 @@ export default function KanpurHub() {
   const [openFaq, setOpenFaq] = useState<number | null>(null);
 
   const title = "Kanpur Escorts & VIP Companion Service | Totta Elite";
-  const desc = "Discreet 18+ companion and escort directory for Kanpur — Civil Lines, Swaroop Nagar, Mall Road, Kakadeo, and South Kanpur. Cash on arrival, zero advance. Call +91 8523045235.";
+  const desc = "Discreet 18+ companion and escort directory for Kanpur — Civil Lines, Swaroop Nagar, Mall Road, Kakadeo, and South Kanpur. Private Enquiry, zero advance. Call +91 8398855626.";
   const keywords = "kanpur escorts, escort in kanpur, kanpur companion service, civil lines escort, swaroop nagar kanpur, kakadeo kanpur, mall road kanpur, govind nagar kanpur";
 
   const kanpurSchema = [
@@ -112,13 +112,13 @@ export default function KanpurHub() {
           "@type": "ListItem",
           "position": 1,
           "name": "Home",
-          "item": "https://totta.kanpureliteservice.com/"
+          "item": "https://kanpureliteservice.com/"
         },
         {
           "@type": "ListItem",
           "position": 2,
           "name": "Kanpur Escorts",
-          "item": "https://totta.kanpureliteservice.com/kanpur"
+          "item": "https://kanpureliteservice.com/kanpur"
         }
       ]
     },
@@ -126,9 +126,9 @@ export default function KanpurHub() {
       "@context": "https://schema.org",
       "@type": "LocalBusiness",
       "name": "Totta Elite — Kanpur Companion Service",
-      "url": "https://totta.kanpureliteservice.com/kanpur",
-      "telephone": ["+91-8523045235", "+91-9621326466"],
-      "image": "https://totta.kanpureliteservice.com/images/301.jpg",
+      "url": "https://kanpureliteservice.com/kanpur",
+      "telephone": ["+91-8398855626", "+91-8127690552"],
+      "image": "https://kanpureliteservice.com/images/301.jpg",
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "Civil Lines",
@@ -160,7 +160,7 @@ export default function KanpurHub() {
 
   return (
     <div className="min-h-screen flex flex-col bg-[#08070b] text-[#f6f3ee]">
-      <SEOHead title={title} description={desc} canonicalUrl="https://totta.kanpureliteservice.com/kanpur" keywords={keywords} schema={kanpurSchema} />
+      <SEOHead title={title} description={desc} canonicalUrl="https://kanpureliteservice.com/kanpur" keywords={keywords} schema={kanpurSchema} />
       <Header />
 
       {/* Breadcrumbs */}
@@ -190,15 +190,15 @@ export default function KanpurHub() {
           </h1>
 
           <p className="max-w-3xl mx-auto text-sm sm:text-base leading-relaxed text-[#c4bdad] mb-10">
-            Premier verified escort directory for Kanpur, Uttar Pradesh. Discover VIP companions, independent escorts, and college models across Civil Lines, Swaroop Nagar, Mall Road, and Kakadeo. Guaranteed <strong className="text-[#dfb76c]">100% Cash on Arrival</strong> &amp; express 45-minute hotel room delivery.
+            Premier verified escort directory for Kanpur, Uttar Pradesh. Discover VIP companions, independent escorts, and college models across Civil Lines, Swaroop Nagar, Mall Road, and Kakadeo. Guaranteed <strong className="text-[#dfb76c]">Private Enquiry</strong> &amp; discreet hotel and residential outcalls.
           </p>
 
           <div className="flex flex-wrap justify-center gap-4">
             <a href={`tel:${phoneNumber}`} className="btn-luxury-gold text-xs sm:text-sm px-6 py-3.5">
-              <Phone className="h-4 w-4 inline mr-2" /> Helpline 1: +91 8523045235
+              <Phone className="h-4 w-4 inline mr-2" /> Helpline 1: +91 8398855626
             </a>
             <a href={`tel:${phoneNumber2}`} className="btn-luxury-burgundy text-xs sm:text-sm px-6 py-3.5">
-              <Phone className="h-4 w-4 inline mr-2" /> Helpline 2: +91 9621326466
+              <Phone className="h-4 w-4 inline mr-2" /> Helpline 2: +91 8127690552
             </a>
             <a href={whatsappUrl2} target="_blank" rel="noreferrer" className="btn-luxury-emerald text-xs sm:text-sm px-6 py-3.5">
               <MessageCircle className="h-4 w-4 inline mr-2" /> WhatsApp Kanpur Concierge
@@ -331,10 +331,10 @@ export default function KanpurHub() {
                     </a>
                   </div>
                   <div className="grid grid-cols-2 gap-2 text-xs">
-                    <a href={`https://wa.me/918523045235?text=Hello%20${p.name},%20I%20want%20to%20book%20a%20companion%20in%20Kanpur.`} target="_blank" rel="noreferrer" className="btn-luxury-emerald py-2 px-1 text-center justify-center">
+                    <a href={`https://wa.me/918398855626?text=Hello%20${p.name},%20I%20want%20to%20book%20a%20companion%20in%20Kanpur.`} target="_blank" rel="noreferrer" className="btn-luxury-emerald py-2 px-1 text-center justify-center">
                       <MessageCircle className="h-3 w-3 inline mr-1" /> WhatsApp 1
                     </a>
-                    <a href={`https://wa.me/919621326466?text=Hello%20${p.name},%20I%20want%20to%20book%20a%20companion%20in%20Kanpur.`} target="_blank" rel="noreferrer" className="btn-luxury-emerald py-2 px-1 text-center justify-center">
+                    <a href={`https://wa.me/918398855626?text=Hello%20${p.name},%20I%20want%20to%20book%20a%20companion%20in%20Kanpur.`} target="_blank" rel="noreferrer" className="btn-luxury-emerald py-2 px-1 text-center justify-center">
                       <MessageCircle className="h-3 w-3 inline mr-1" /> WhatsApp 2
                     </a>
                   </div>
@@ -356,7 +356,7 @@ export default function KanpurHub() {
               Kanpur Escorts &amp; Call Girls — <span className="gradient-text-gold">#1 Verified Escort Service in Kanpur</span>
             </h2>
             <p className="text-xs sm:text-sm leading-relaxed text-[#c4bdad] mb-4">
-              Welcome to the official <strong>Kanpur Escorts Hub</strong> on <strong>Totta Elite</strong>. We offer high-class, 100% verified <strong>Kanpur Call Girls</strong>, VIP escorts, independent companions, college models, and housewife call girls available for 24/7 Incall and Outcall bookings across Kanpur, Uttar Pradesh. Whether you are staying at a luxury 5-star hotel on Mall Road, a private residence in Civil Lines, or a cozy apartment in Swaroop Nagar, our escort service guarantees doorstep arrival within 45 minutes with 100% Cash on Arrival and zero advance payment required.
+              Welcome to the official <strong>Kanpur Escorts Hub</strong> on <strong>Totta Elite</strong>. We offer high-class, 100% verified <strong>Kanpur Call Girls</strong>, VIP escorts, independent companions, college models, and housewife call girls available for Incall and Outcall bookings across Kanpur, Uttar Pradesh. Whether you are staying at a luxury 5-star hotel on Mall Road, a private residence in Civil Lines, or a cozy apartment in Swaroop Nagar, our escort service guarantees doorstep arrival by scheduled appointment with private enquiry and discreet scheduling required.
             </p>
             <p className="text-xs sm:text-sm leading-relaxed text-[#c4bdad]">
               Kanpur is Uttar Pradesh's commercial capital, attracting business travelers, corporate delegates, and luxury seekers. Our escort agency in Kanpur caters to gentlemen who value privacy, elegance, clean hygienic accommodation, and authentic companion profiles.
@@ -391,7 +391,7 @@ export default function KanpurHub() {
                 Independent Companions in South Kanpur
               </h3>
               <p className="text-xs leading-relaxed text-[#c4bdad] mb-3">
-                Direct independent companion arrangements across Govind Nagar, Kidwai Nagar, Saket Nagar, and Barra with cash on arrival.
+                Direct independent companion arrangements across Govind Nagar, Kidwai Nagar, Saket Nagar, and Barra with Private Enquiry.
               </p>
               <Link href="/services/independent" className="text-xs font-bold text-[#dfb76c] hover:underline inline-flex items-center gap-1">
                 Independent Escorts <ArrowRight className="h-3 w-3" />
@@ -408,7 +408,7 @@ export default function KanpurHub() {
               <ol className="space-y-2 text-xs text-[#c4bdad] list-decimal list-inside leading-relaxed">
                 <li>Call or message our Kanpur helpline with your locality or hotel zone and preferred timing.</li>
                 <li>Review available companion profiles and confirm your selection on WhatsApp.</li>
-                <li>Meet your companion in person and settle payment via Cash on Arrival or direct UPI — zero advance deposit.</li>
+                <li>Meet your companion in person and settle payment via Private Enquiry or direct UPI — zero advance deposit.</li>
               </ol>
             </div>
             <div className="card-luxury p-6">
@@ -481,11 +481,11 @@ export default function KanpurHub() {
             Ready to Enquire in <span className="gradient-text-gold">Kanpur</span>?
           </h2>
           <p className="text-xs sm:text-sm text-[#c4bdad] mb-6">
-            Speak directly with our Kanpur concierge desk for 18+ companion availability and Cash on Arrival bookings.
+            Speak directly with our Kanpur concierge desk for 18+ companion availability and Private Enquiry bookings.
           </p>
           <div className="flex flex-wrap justify-center gap-4">
             <a href={`tel:${phoneNumber}`} className="btn-luxury-gold text-xs sm:text-sm px-6 py-3">
-              <Phone className="h-4 w-4 inline mr-2" /> Call +91 8523045235
+              <Phone className="h-4 w-4 inline mr-2" /> Call +91 8398855626
             </a>
             <a href={whatsappUrl} target="_blank" rel="noreferrer" className="btn-luxury-emerald text-xs sm:text-sm px-6 py-3">
               <MessageCircle className="h-4 w-4 inline mr-2" /> WhatsApp Kanpur Desk

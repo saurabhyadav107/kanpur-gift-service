@@ -13,7 +13,6 @@ const COMPRESSIBLE_TYPES = /\.(html|css|js|mjs|json|xml|txt|svg|md)(\?.*)?$/i;
 const KNOWN_STATIC_ROUTES = new Set([
   "/",
   "/kanpur",
-  "/lucknow",
   "/about",
   "/contact",
   "/reviews",
@@ -23,13 +22,11 @@ const KNOWN_STATIC_ROUTES = new Set([
   "/profiles",
   "/services",
   "/kanpur-escorts",
-  "/lucknow-escorts",
 ]);
 
 const KNOWN_PREFIX_ROUTES = [
   "/services/",
   "/kanpur/",
-  "/lucknow/",
   "/areas/",
 ];
 
@@ -49,15 +46,6 @@ const KNOWN_SLUGS = new Set([
   "saket-nagar",
   "kanpur-cantt",
   "barra",
-  "gomti-nagar",
-  "hazratganj",
-  "indira-nagar",
-  "aliganj",
-  "alambagh",
-  "shaheed-path",
-  "mahanagar",
-  "gomti-nagar-extension",
-  "amausi-airport",
 ]);
 
 function isKnownRoute(reqPath: string): boolean {
@@ -82,15 +70,15 @@ function buildRouteMarkdown(reqPath: string, staticPath: string): string {
   }
   const clean = reqPath.replace(/^\/+|\/+$/g, "");
   return [
-    `# Totta Elite — ${clean || "Kanpur & Lucknow Escorts"}`,
+    `# Totta Elite — ${clean || "Kanpur Escorts"}`,
     "",
     `Canonical URL: https://totta.kanpureliteservice.com/${clean}`,
     "",
-    "Verified companion and escort directory for Kanpur & Lucknow.",
-    "- Policy: 100% Cash on Arrival (Zero Advance Deposit)",
+    "Verified companion and escort directory for Kanpur.",
+    "- Policy: Private Enquiry(Zero Advance Deposit)",
     "- Starting Rates: INR 5,000 (Short Time) | INR 10,000 (Dinner Date) | INR 18,000 (Full Night)",
-    "- Helpline 1: +91 8523045235",
-    "- Helpline 2: +91 9621326466",
+    "- Helpline 1: +91 8398855626",
+    "- Helpline 2: +91 8127690552",
     "- Full Directory: https://totta.kanpureliteservice.com/llms.txt",
     "",
   ].join("\n");

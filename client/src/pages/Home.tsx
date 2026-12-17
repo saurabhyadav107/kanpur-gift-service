@@ -33,299 +33,354 @@ const ProfileModal = lazy(() =>
   import("@/components/ProfileModal").then((m) => ({ default: m.ProfileModal }))
 );
 
-const phoneNumber = "+918523045235";
-const phoneNumber2 = "+919621326466";
-const whatsappUrl = "https://wa.me/918523045235?text=Hello%20Totta%20Elite,%20I%20want%20to%20book%20a%20companion.";
-const whatsappUrl2 = "https://wa.me/919621326466?text=Hello%20Totta%20Elite,%20I%20want%20to%20book%20a%20companion.";
+const phoneNumber = "+918398855626";
+const phoneNumber2 = "+918127690552";
+const whatsappUrl = "https://wa.me/918398855626?text=Hello%20Totta%20Elite,%20I%20want%20to%20book%20a%20companion.";
+const whatsappUrl2 = "https://wa.me/918398855626?text=Hello%20Totta%20Elite,%20I%20want%20to%20book%20a%20companion.";
 
-// ─── 16 CONSOLIDATED VERIFIED PROFILES (KANPUR & LUCKNOW) ───────────────────
+// ─── 18 DIRECTORY PROFILES (Kanpur) ─────────────────────────────────────────
 const allProfiles: Profile[] = [
-  // Kanpur Companions
   {
     id: 301,
     name: "Aarohi",
+    headline: "VIP Companion for Private Dinners & Hotels",
+    featured: true,
     age: 22,
     category: "VIP",
     image: "/images/301.jpg",
-    alt: "Aarohi - VIP Call Girl in Civil Lines Kanpur",
+    alt: "Aarohi - VIP companion in Civil Lines Kanpur",
     location: "Civil Lines",
     rating: 5.0,
     reviewsCount: 142,
     height: "5'6\"",
     languages: ["Hindi", "English"],
-    bio: "VIP PREMIUM ESCORT AGENCY SERVICE IN CIVIL LINES KANPUR ❣️ 100% GENUINE & SAFE SERVICE WITH CLEAN HYGIENIC ACCOMMODATION. AVAILABLE 24/7 INCALL & OUTCALL BOTH. • SERVICES: A-Level 5-Star VIP Escort ◾ S-GFE (Special Girlfriend Experience) ◾ Hotel Suite Outcall ◾ 100% Cash On Arrival.",
-    tags: ["VIP Escort", "Civil Lines", "Incall/Outcall", "GFE"],
+    bio: "Poised and articulate VIP companion available for private dinners, executive evenings, and hotel outcalls in Civil Lines.",
+    tags: ["VIP", "Civil Lines", "Outcall", "Private Dinner"],
     city: "Kanpur"
   },
   {
     id: 305,
     name: "Tanya",
+    headline: "Luxury 5-Star Suite & Event Companion",
+    featured: true,
     age: 21,
     category: "Luxury Escort",
     image: "/images/305.webp",
-    alt: "Tanya - Luxury Escort on Mall Road Kanpur",
+    alt: "Tanya - Luxury companion on Mall Road Kanpur",
     location: "Mall Road",
     rating: 5.0,
     reviewsCount: 164,
     height: "5'7\"",
     languages: ["English", "Hindi"],
-    bio: "LUXURY 5-STAR ESCORT AGENCY SERVICE ON MALL ROAD KANPUR 👑 HIGH-CLASS SUPERMODEL COMPANION FOR EXECUTIVE GENTLEMEN. AVAILABLE 24/7 INCALL & OUTCALL. • SERVICES: Supermodel VIP Escort ◾ S-GFE ◾ Luxury Hotel Suite Delivery ◾ 100% Cash On Arrival.",
-    tags: ["Luxury Escort", "Mall Road", "5-Star Service", "VIP Outcall"],
+    bio: "High-fashion companion suited for 5-star hotel suites on Mall Road, formal receptions, and extended evening bookings.",
+    tags: ["Luxury", "Mall Road", "5-Star Suite", "Events"],
     city: "Kanpur"
   },
   {
     id: 302,
     name: "Riya",
+    headline: "Friendly College Model for Casual Dates",
+    featured: true,
     age: 23,
     category: "College Model",
     image: "/images/302.jpg",
-    alt: "Riya - College Model Escort in Swaroop Nagar Kanpur",
+    alt: "Riya - College model companion in Swaroop Nagar Kanpur",
     location: "Swaroop Nagar",
     rating: 4.9,
     reviewsCount: 118,
     height: "5'4\"",
     languages: ["Hindi", "English"],
-    bio: "COLLEGE MODEL ESCORT SERVICE IN SWAROOP NAGAR KANPUR 🔥 100% REAL & VERIFIED COMPANION. AVAILABLE 24/7 INCALL & OUTCALL BOTH WITH 45-MIN FAST DELIVERY. • SERVICES: Young College Companion ◾ S-GFE ◾ Cozy Hotel Dates ◾ 100% Discretion.",
-    tags: ["College Model", "Swaroop Nagar", "Incall/Outcall", "Verified"],
+    bio: "Warm, lively companion based near Swaroop Nagar for relaxed coffee dates, dinner outings, and scheduled hotel visits.",
+    tags: ["College Model", "Swaroop Nagar", "Casual Date", "Outcall"],
     city: "Kanpur"
   },
   {
     id: 304,
     name: "Simran",
+    headline: "Independent Companion, Direct Booking",
+    featured: true,
     age: 24,
     category: "Independent",
     image: "/images/304.jpg",
-    alt: "Simran - Independent Escort in Kakadeo Kanpur",
+    alt: "Simran - Independent companion in Kakadeo Kanpur",
     location: "Kakadeo",
     rating: 4.9,
     reviewsCount: 96,
     height: "5'5\"",
     languages: ["Hindi", "English"],
-    bio: "INDEPENDENT VIP ESCORT SERVICE IN KAKADEO KANPUR ❣️ 100% PRIVATE DIRECT BOOKING WITH ZERO ADVANCE DEPOSIT. AVAILABLE 24/7 INCALL & OUTCALL BOTH. • SERVICES: Independent Companion ◾ GFE Experience ◾ Private Home Visit ◾ Safe Hygienic Environment.",
-    tags: ["Independent Escort", "Kakadeo", "Direct Booking", "Incall/Outcall"],
+    bio: "Mature, self-managed companion in Kakadeo offering unhurried private home and hotel appointments with pay-on-arrival terms.",
+    tags: ["Independent", "Kakadeo", "Home Visit", "Pay on Arrival"],
     city: "Kanpur"
   },
   {
     id: 307,
     name: "Komal",
+    headline: "Charming VIP Companion, South Kanpur",
+    featured: true,
     age: 22,
     category: "VIP",
     image: "/images/307.jpg",
-    alt: "Komal - VIP Escort in Govind Nagar Kanpur",
+    alt: "Komal - VIP companion in Govind Nagar Kanpur",
     location: "Govind Nagar",
     rating: 4.8,
     reviewsCount: 104,
     height: "5'5\"",
     languages: ["Hindi", "English"],
-    bio: "VIP CALL GIRL SERVICE IN GOVIND NAGAR KANPUR ❣️ CHARMING & SWEET-NATURED VIP COMPANION FOR RELAXING HOTEL & HOME DATES. AVAILABLE 24/7 INCALL & OUTCALL. • SERVICES: VIP Call Girl ◾ GFE Romantic Companion ◾ South Kanpur Outcall ◾ 100% Cash On Arrival.",
-    tags: ["VIP Escort", "Govind Nagar", "South Kanpur", "Incall/Outcall"],
+    bio: "Sweet-natured and attentive companion available by appointment for residential and hotel visits across Govind Nagar.",
+    tags: ["VIP", "Govind Nagar", "South Kanpur", "Outcall"],
     city: "Kanpur"
   },
   {
     id: 308,
     name: "Shreya",
+    headline: "Vibrant Evening & Weekend Companion",
+    featured: true,
     age: 23,
     category: "College Model",
     image: "/images/308.jpg",
-    alt: "Shreya - College Model in Kidwai Nagar Kanpur",
+    alt: "Shreya - College model companion in Kidwai Nagar Kanpur",
     location: "Kidwai Nagar",
     rating: 4.9,
     reviewsCount: 88,
     height: "5'4\"",
     languages: ["Hindi", "English"],
-    bio: "COLLEGE MODEL COMPANION IN KIDWAI NAGAR KANPUR 🔥 STUNNING & LIVELY COMPANION FOR CASUAL DATING, DINNER OUTINGS, & HOTEL VISITS. AVAILABLE 24/7 WITH EXPRESS 45-MIN DELIVERY. • 100% CASH ON ARRIVAL.",
-    tags: ["College Model", "Kidwai Nagar", "Direct Booking", "Incall/Outcall"],
+    bio: "Energetic companion for casual outings, dinner dates, and quiet hotel visits in Kidwai Nagar with private enquiry.",
+    tags: ["College Model", "Kidwai Nagar", "Dinner Date", "Outcall"],
     city: "Kanpur"
   },
-  // Lucknow Companions
   {
-    id: 401,
-    name: "Priya",
+    id: 309,
+    name: "Sneha",
+    headline: "Friendly Companion, Discreet & Courteous",
+    featured: true,
     age: 23,
-    category: "VIP",
-    image: "/images/lucknow-401.jpg",
-    alt: "Priya - VIP Call Girl in Gomti Nagar Lucknow",
-    location: "Gomti Nagar",
-    rating: 5.0,
-    reviewsCount: 156,
+    category: "Independent",
+    image: "/images/309.jpg",
+    alt: "Sneha - Independent companion in Rawatpur Kanpur",
+    location: "Rawatpur",
+    rating: 4.9,
+    reviewsCount: 74,
     height: "5'5\"",
     languages: ["Hindi", "English"],
-    bio: "VIP PREMIUM ESCORT AGENCY SERVICE IN GOMTI NAGAR LUCKNOW ❣️ 100% GENUINE SERVICE WITH GOOD & SAFE HYGIENIC HOTEL ROOM ACCOMMODATION NEAR HYATT REGENCY. AVAILABLE 24/7 INCALL & OUTCALL BOTH. • SERVICES: A-Level 5-Star VIP Call Girl ◾ S-GFE ◾ Hotel Suite Outcall ◾ 100% Cash On Arrival.",
-    tags: ["VIP Call Girl", "Gomti Nagar", "Incall/Outcall", "S-GFE"],
-    city: "Lucknow"
+    bio: "Spend quality time with a friendly, courteous companion near Rawatpur and Moti Jheel for private residential or hotel visits.",
+    tags: ["Independent", "Rawatpur", "Discreet", "Private Enquiry"],
+    city: "Kanpur"
   },
   {
-    id: 402,
-    name: "Aanya",
+    id: 310,
+    name: "Divya",
+    headline: "High-Class Independent Companion",
+    featured: true,
     age: 24,
+    category: "Luxury Escort",
+    image: "/images/310.jpg",
+    alt: "Divya - Luxury companion in Kanpur Cantt",
+    location: "Kanpur Cantt",
+    rating: 4.9,
+    reviewsCount: 91,
+    height: "5'6\"",
+    languages: ["English", "Hindi"],
+    bio: "Elegant and well-spoken companion serving Kanpur Cantt and nearby club corridors with calm, unhurried hospitality.",
+    tags: ["Luxury", "Kanpur Cantt", "Hotel Suite", "Outcall"],
+    city: "Kanpur"
+  },
+  {
+    id: 311,
+    name: "Naina",
+    headline: "Evening & Hotel Outcall Companion",
+    featured: true,
+    age: 22,
+    category: "VIP",
+    image: "/images/lucknow-401.jpg",
+    alt: "Naina - VIP companion in Shyam Nagar Kanpur",
+    location: "Shyam Nagar",
+    rating: 4.8,
+    reviewsCount: 63,
+    height: "5'5\"",
+    languages: ["Hindi", "English"],
+    bio: "Stylish companion available along the Shyam Nagar and GT Road corridor for scheduled hotel and residential appointments.",
+    tags: ["VIP", "Shyam Nagar", "Evening Date", "Outcall"],
+    city: "Kanpur"
+  },
+  {
+    id: 312,
+    name: "Ritu",
+    headline: "Relaxed & Welcoming Companion",
+    featured: false,
+    age: 22,
     category: "Independent",
     image: "/images/lucknow-402.jpg",
-    alt: "Aanya - Independent Escort in Hazratganj Lucknow",
-    location: "Hazratganj",
-    rating: 4.9,
-    reviewsCount: 132,
-    height: "5'6\"",
-    languages: ["Hindi", "English"],
-    bio: "INDEPENDENT VIP ESCORT SERVICE IN HAZRATGANJ LUCKNOW 🔥 100% PRIVATE DIRECT BOOKING NEAR TAJ HOTEL. AVAILABLE 24/7 INCALL & OUTCALL BOTH. • SERVICES: Independent Call Girl ◾ GFE Companion ◾ Outcall Hotel Delivery ◾ 100% Cash On Arrival.",
-    tags: ["Independent Escort", "Hazratganj", "Taj Hotel Outcall", "Incall/Outcall"],
-    city: "Lucknow"
+    alt: "Ritu - Independent companion in Saket Nagar Kanpur",
+    location: "Saket Nagar",
+    rating: 4.8,
+    reviewsCount: 58,
+    height: "5'3\"",
+    languages: ["Hindi"],
+    bio: "Well-mannered independent companion in Saket Nagar for calm, private appointments with transparent pay-on-arrival terms.",
+    tags: ["Independent", "Saket Nagar", "Home Visit", "Outcall"],
+    city: "Kanpur"
   },
   {
-    id: 403,
-    name: "Nisha",
-    age: 22,
-    category: "College Model",
+    id: 313,
+    name: "Ananya",
+    headline: "Executive Dinner & Travel Companion",
+    featured: true,
+    age: 24,
+    category: "VIP",
     image: "/images/lucknow-403.jpg",
-    alt: "Nisha - College Model Call Girl in Indira Nagar Lucknow",
-    location: "Indira Nagar",
+    alt: "Ananya - VIP companion in Civil Lines Kanpur",
+    location: "Civil Lines",
     rating: 4.9,
-    reviewsCount: 108,
-    height: "5'4\"",
-    languages: ["Hindi", "English"],
-    bio: "COLLEGE MODEL CALL GIRL AGENCY SERVICE IN INDIRA NAGAR LUCKNOW ❣️ 100% REAL PHOTOS & FAST 45-MIN DOORSTEP DELIVERY. AVAILABLE 24/7 INCALL & OUTCALL. • SERVICES: Young College Girl ◾ S-GFE ◾ Clean Safe Environment ◾ Pay On Arrival.",
-    tags: ["College Model", "Indira Nagar", "45-Min Fast Delivery", "GFE"],
-    city: "Lucknow"
+    reviewsCount: 82,
+    height: "5'6\"",
+    languages: ["English", "Hindi"],
+    bio: "Confident conversationalist ideal for business travelers staying near Civil Lines and VIP Road looking for dinner company.",
+    tags: ["VIP", "Civil Lines", "Business Dinner", "Bilingual"],
+    city: "Kanpur"
   },
   {
-    id: 404,
+    id: 314,
     name: "Kavya",
+    headline: "5-Star Hotel & Social Event Companion",
+    featured: true,
     age: 25,
     category: "Luxury Escort",
     image: "/images/lucknow-404.jpg",
-    alt: "Kavya - Luxury Escort in Aliganj Lucknow",
-    location: "Aliganj",
+    alt: "Kavya - Luxury companion on Mall Road Kanpur",
+    location: "Mall Road",
     rating: 5.0,
-    reviewsCount: 174,
+    reviewsCount: 112,
     height: "5'7\"",
     languages: ["English", "Hindi"],
-    bio: "LUXURY 5-STAR VIP ESCORT SERVICE IN ALIGANJ & MAHANAGAR LUCKNOW 👑 HIGH PROFILE SUPERMODEL COMPANION. AVAILABLE 24/7 INCALL & OUTCALL. • SERVICES: 5-Star VIP Escort ◾ S-GFE ◾ Executive Suite Dates ◾ Safe Clean Accommodation.",
-    tags: ["Luxury Escort", "Aliganj", "5-Star Service", "Incall/Outcall"],
-    city: "Lucknow"
+    bio: "Polished, event-ready companion for premier Mall Road hotel suites, private celebrations, and overnight stays.",
+    tags: ["Luxury", "Mall Road", "Overnight", "5-Star"],
+    city: "Kanpur"
   },
   {
-    id: 405,
-    name: "Ritika",
-    age: 21,
-    category: "VIP",
-    image: "/images/lucknow-405.jpg",
-    alt: "Ritika - VIP Call Girl in Alambagh Lucknow",
-    location: "Alambagh",
-    rating: 4.8,
-    reviewsCount: 95,
-    height: "5'5\"",
-    languages: ["Hindi", "English"],
-    bio: "VIP CALL GIRL SERVICE IN ALAMBAGH LUCKNOW NEAR CHARBAGH 🔥 100% GENUINE & SAFE PLACE COMPANION. AVAILABLE 24/7 INCALL & OUTCALL BOTH. • SERVICES: VIP Call Girl ◾ GFE Experience ◾ Express Transit Delivery ◾ Hotel Outcall ◾ Pay After Arrival.",
-    tags: ["VIP Call Girl", "Alambagh", "Transit Escort", "Pay On Arrival"],
-    city: "Lucknow"
-  },
-  {
-    id: 406,
+    id: 315,
     name: "Meera",
-    age: 24,
+    headline: "Warm & Mature Independent Companion",
+    featured: false,
+    age: 25,
     category: "Independent",
-    image: "/images/lucknow-406.jpg",
-    alt: "Meera - Independent Escort in Shaheed Path Lucknow",
-    location: "Shaheed Path",
-    rating: 4.9,
-    reviewsCount: 121,
-    height: "5'6\"",
+    image: "/images/lucknow-405.jpg",
+    alt: "Meera - Independent companion in Barra Kanpur",
+    location: "Barra",
+    rating: 4.8,
+    reviewsCount: 49,
+    height: "5'4\"",
     languages: ["Hindi", "English"],
-    bio: "INDEPENDENT VIP ESCORT SERVICE NEAR SHAHEED PATH & SUSHANT GOLF CITY LUCKNOW ❣️ 100% PRIVATE ESCORT FOR LUXURY SUITES & VILLAS. AVAILABLE 24/7 INCALL & OUTCALL. • SERVICES: Independent Companion ◾ Romantic S-GFE ◾ High Profile Outcall ◾ 100% Cash On Arrival.",
-    tags: ["Independent Escort", "Shaheed Path", "Sushant Golf City", "Incall/Outcall"],
-    city: "Lucknow"
+    bio: "Approachable, mature companion serving Barra and South Kanpur for relaxed evening visits by prior appointment.",
+    tags: ["Independent", "Barra", "South Kanpur", "Outcall"],
+    city: "Kanpur"
   },
   {
-    id: 407,
-    name: "Shanaya",
-    age: 22,
+    id: 316,
+    name: "Nisha",
+    headline: "Playful & Energetic Date Companion",
+    featured: false,
+    age: 21,
+    category: "College Model",
+    image: "/images/lucknow-406.jpg",
+    alt: "Nisha - College model companion in Kakadeo Kanpur",
+    location: "Kakadeo",
+    rating: 4.9,
+    reviewsCount: 67,
+    height: "5'3\"",
+    languages: ["Hindi", "English"],
+    bio: "Cheerful young companion near Kakadeo for casual restaurant dates, coffee meetups, and private hotel visits.",
+    tags: ["College Model", "Kakadeo", "Casual Date", "Evening"],
+    city: "Kanpur"
+  },
+  {
+    id: 317,
+    name: "Pooja",
+    headline: "Graceful Companion for Quiet Evenings",
+    featured: false,
+    age: 24,
     category: "VIP",
     image: "/images/lucknow-user-1.jpg",
-    alt: "Shanaya - VIP Call Girl in Gomti Nagar Extension Lucknow",
-    location: "Gomti Nagar Ext",
-    rating: 5.0,
-    reviewsCount: 168,
-    height: "5'6\"",
-    languages: ["Hindi", "English"],
-    bio: "STYLISH VIP CALL GIRL AGENCY SERVICE IN GOMTI NAGAR EXTENSION LUCKNOW ❣️ 100% GENUINE & SAFE ACCOMMODATION. AVAILABLE 24/7 INCALL & OUTCALL. • SERVICES: VIP Companion ◾ S-GFE ◾ Hotel Suite Outcall ◾ 100% Cash On Arrival.",
-    tags: ["VIP Call Girl", "Gomti Nagar Ext", "Incall/Outcall", "GFE"],
-    city: "Lucknow"
-  },
-  {
-    id: 408,
-    name: "Kritika",
-    age: 23,
-    category: "College Model",
-    image: "/images/lucknow-user-2.jpg",
-    alt: "Kritika - College Model Escort in Hazratganj Lucknow",
-    location: "Hazratganj",
+    alt: "Pooja - VIP companion in Swaroop Nagar Kanpur",
+    location: "Swaroop Nagar",
     rating: 4.9,
-    reviewsCount: 142,
+    reviewsCount: 77,
     height: "5'5\"",
     languages: ["Hindi", "English"],
-    bio: "PLAYFUL COLLEGE MODEL ESCORT SERVICE IN HAZRATGANJ LUCKNOW 🔥 100% GENUINE SAFE SERVICE. AVAILABLE 24/7 INCALL & OUTCALL BOTH. • SERVICES: College Girl Escort ◾ S-GFE ◾ Cozy Hotel Dates ◾ Zero Advance Deposit.",
-    tags: ["College Model", "Hazratganj", "Sweet Romance", "Incall/Outcall"],
-    city: "Lucknow"
+    bio: "Graceful, soft-spoken companion available for boutique hotels and private residences around Swaroop Nagar.",
+    tags: ["VIP", "Swaroop Nagar", "Boutique Hotel", "Outcall"],
+    city: "Kanpur"
   },
   {
-    id: 409,
-    name: "Tanisha",
-    age: 24,
+    id: 318,
+    name: "Zoya",
+    headline: "Stylish Suite & Lounge Companion",
+    featured: true,
+    age: 23,
     category: "Luxury Escort",
-    image: "/images/lucknow-user-3.jpg",
-    alt: "Tanisha - Luxury Escort in Shaheed Path Lucknow",
-    location: "Shaheed Path",
-    rating: 5.0,
-    reviewsCount: 185,
-    height: "5'7\"",
+    image: "/images/lucknow-user-2.jpg",
+    alt: "Zoya - Luxury companion in Civil Lines Kanpur",
+    location: "Civil Lines",
+    rating: 4.9,
+    reviewsCount: 85,
+    height: "5'6\"",
     languages: ["English", "Hindi"],
-    bio: "GLAMOROUS LUXURY 5-STAR ESCORT SERVICE NEAR SHAHEED PATH LUCKNOW 👑 HIGH PROFILE SUPERMODEL. AVAILABLE 24/7 INCALL & OUTCALL. • SERVICES: Supermodel VIP Escort ◾ S-GFE ◾ Executive Suite Outcall ◾ 100% Clean Service.",
-    tags: ["Luxury Escort", "Shaheed Path", "Executive Suite", "5-Star Service"],
-    city: "Lucknow"
+    bio: "Fashion-forward companion for upscale lounge evenings and private hotel-suite bookings in central Kanpur.",
+    tags: ["Luxury", "Civil Lines", "Lounge", "Suite"],
+    city: "Kanpur"
   },
   {
-    id: 410,
-    name: "Mehak",
+    id: 319,
+    name: "Ishita",
+    headline: "Sweet & Attentive Private Companion",
+    featured: false,
+    age: 22,
+    category: "College Model",
+    image: "/images/lucknow-user-3.jpg",
+    alt: "Ishita - College model companion in Govind Nagar Kanpur",
+    location: "Govind Nagar",
+    rating: 4.8,
+    reviewsCount: 54,
+    height: "5'4\"",
+    languages: ["Hindi", "English"],
+    bio: "Friendly and punctual companion available for scheduled afternoon and evening dates around Govind Nagar.",
+    tags: ["College Model", "Govind Nagar", "Afternoon", "Outcall"],
+    city: "Kanpur"
+  },
+  {
+    id: 320,
+    name: "Aisha",
+    headline: "Refined Companion for Overnight Stays",
+    featured: false,
     age: 25,
     category: "Independent",
     image: "/images/lucknow-user-4.jpg",
-    alt: "Mehak - Independent Escort in Aliganj Lucknow",
-    location: "Aliganj",
+    alt: "Aisha - Independent companion in Kidwai Nagar Kanpur",
+    location: "Kidwai Nagar",
     rating: 4.9,
-    reviewsCount: 136,
-    height: "5'6\"",
+    reviewsCount: 69,
+    height: "5'5\"",
     languages: ["Hindi", "English"],
-    bio: "GRACEFUL INDEPENDENT CALL GIRL SERVICE IN ALIGANJ LUCKNOW ❣️ 100% SAFE CLEAN ACCOMMODATION. AVAILABLE 24/7 INCALL & OUTCALL. • SERVICES: Independent Call Girl ◾ GFE Companion ◾ Private Home Visit ◾ 100% Cash On Arrival.",
-    tags: ["Independent Escort", "Aliganj", "Home & Hotel Delivery", "Incall/Outcall"],
-    city: "Lucknow"
-  }
+    bio: "Calm, well-groomed independent companion in Kidwai Nagar for unhurried dinner dates and overnight hotel stays.",
+    tags: ["Independent", "Kidwai Nagar", "Overnight", "Pay on Arrival"],
+    city: "Kanpur"
+  },
 ];
 
 // ─── LOCALITIES DATA ────────────────────────────────────────────────────────
 const kanpurLocalities = [
-  { name: "Civil Lines", slug: "civil-lines", pincode: "208001", status: "VIP Hotel Strip • 45 Min", desc: "Premier administrative & 5-star hotel corridor (The Landmark, VIP Road)." },
-  { name: "Swaroop Nagar", slug: "swaroop-nagar", pincode: "208002", status: "Upscale District • 45 Min", desc: "High-end residential enclave near GSVM Medical College & restaurants." },
-  { name: "Mall Road", slug: "mall-road", pincode: "208001", status: "Commercial Hub • 45 Min", desc: "Prime hospitality corridor for corporate executives and business guests." },
-  { name: "Kakadeo", slug: "kakadeo", pincode: "208025", status: "Student Hub • 45 Min", desc: "Dynamic student area with lively college models & modern apartments." },
-  { name: "Govind Nagar", slug: "govind-nagar", pincode: "208006", status: "South-West Hub • 45 Min", desc: "Active commercial and residential sector with mature independent escorts." },
-  { name: "Kidwai Nagar", slug: "kidwai-nagar", pincode: "208011", status: "Planned Colony • 45 Min", desc: "Organized residential blocks with quiet, discreet home outcall visits." },
-  { name: "Rawatpur", slug: "rawatpur", pincode: "208019", status: "Railway Zone • 45 Min", desc: "Fast transit location near Rawatpur station and Moti Jheel." },
-  { name: "Kanpur Cantt", slug: "kanpur-cantt", pincode: "208004", status: "Cantonment Zone • 45 Min", desc: "Prestigious green defense zone with strict privacy and golf club surroundings." },
-  { name: "Shyam Nagar", slug: "shyam-nagar", pincode: "208013", status: "GT Road Sector • 45 Min", desc: "Convenient residential corridor along the Grand Trunk Road." },
-  { name: "Saket Nagar", slug: "saket-nagar", pincode: "208014", status: "Suburban Haven • 45 Min", desc: "Peaceful residential neighborhood ideal for unhurried private dates." },
-  { name: "Barra", slug: "barra", pincode: "208027", status: "Sprawling Sector • 45 Min", desc: "Extensive South Kanpur township with fast 24/7 doorstep arrival." },
+  { name: "Civil Lines", slug: "civil-lines", pincode: "208001", status: "VIP Hotel Strip • Outcall", desc: "Premier administrative & 5-star hotel corridor (The Landmark, VIP Road)." },
+  { name: "Swaroop Nagar", slug: "swaroop-nagar", pincode: "208002", status: "Upscale District • Outcall", desc: "High-end residential enclave near GSVM Medical College & restaurants." },
+  { name: "Mall Road", slug: "mall-road", pincode: "208001", status: "Commercial Hub • Outcall", desc: "Prime hospitality corridor for corporate executives and business guests." },
+  { name: "Kakadeo", slug: "kakadeo", pincode: "208025", status: "Student Hub • Outcall", desc: "Dynamic student area with lively college models & modern apartments." },
+  { name: "Govind Nagar", slug: "govind-nagar", pincode: "208006", status: "South-West Hub • Outcall", desc: "Active commercial and residential sector with mature independent escorts." },
+  { name: "Kidwai Nagar", slug: "kidwai-nagar", pincode: "208011", status: "Planned Colony • Outcall", desc: "Organized residential blocks with quiet, discreet home outcall visits." },
+  { name: "Rawatpur", slug: "rawatpur", pincode: "208019", status: "Railway Zone • Outcall", desc: "Fast transit location near Rawatpur station and Moti Jheel." },
+  { name: "Kanpur Cantt", slug: "kanpur-cantt", pincode: "208004", status: "Cantonment Zone • Outcall", desc: "Prestigious green defense zone with strict privacy and golf club surroundings." },
+  { name: "Shyam Nagar", slug: "shyam-nagar", pincode: "208013", status: "GT Road Sector • Outcall", desc: "Convenient residential corridor along the Grand Trunk Road." },
+  { name: "Saket Nagar", slug: "saket-nagar", pincode: "208014", status: "Suburban Haven • Outcall", desc: "Peaceful residential neighborhood ideal for unhurried private dates." },
+  { name: "Barra", slug: "barra", pincode: "208027", status: "Sprawling Sector • Outcall", desc: "Extensive South Kanpur township with fast Concierge doorstep arrival." },
 ];
 
-const lucknowLocalities = [
-  { name: "Gomti Nagar", slug: "gomti-nagar", pincode: "226010", status: "VIP Corridor • 45 Min", desc: "Premier corporate & 5-star hotel center (Hyatt Regency, Novotel, Vibhuti Khand)." },
-  { name: "Hazratganj", slug: "hazratganj", pincode: "226001", status: "Heritage Heart • 45 Min", desc: "Iconic shopping arcades, government secretariat & Taj Hotel corridor." },
-  { name: "Indira Nagar", slug: "indira-nagar", pincode: "226016", status: "Residential Hub • 45 Min", desc: "Asia's largest organized colony, ideal for discreet private home dates." },
-  { name: "Aliganj", slug: "aliganj", pincode: "226024", status: "North Lucknow • 45 Min", desc: "Major commercial & university center near Kapoorthala & IT Crossing." },
-  { name: "Shaheed Path", slug: "shaheed-path", pincode: "226002", status: "Expressway Luxury • 45 Min", desc: "Modern luxury corridor near Phoenix Palassio & Sushant Golf City villas." },
-  { name: "Alambagh", slug: "alambagh", pincode: "226005", status: "Transit Sector • 45 Min", desc: "Bustling corridor near Charbagh Railway Station for fast transit hotel visits." },
-  { name: "Mahanagar", slug: "mahanagar", pincode: "226006", status: "Elite Residential • 45 Min", desc: "Classical high-status neighborhood near Gole Market and Nishatganj." },
-  { name: "Gomti Nagar Ext", slug: "gomti-nagar-extension", pincode: "226010", status: "Riverfront Towers • 45 Min", desc: "Modern riverfront high-rise apartments and Janeshwar Mishra Park enclave." },
-  { name: "Amausi Airport", slug: "amausi-airport", pincode: "226009", status: "Airport Hotels • 45 Min", desc: "Rapid 45-minute hotel room delivery for air travelers, flight crews & VIPs." },
-];
 
 // ─── 8 CONSOLIDATED SERVICE OFFERINGS ───────────────────────────────────────
 const servicesList = [
@@ -335,20 +390,20 @@ const servicesList = [
     href: "/services/vip-escorts",
     badge: "Most Popular",
     desc: "Supermodel-class companions for luxury hotel stays, private dinners, and executive appointments in Civil Lines, Mall Road, and Gomti Nagar.",
-    features: ["5-Star Hotel Suite Outcalls", "Social & Dinner Fluency", "Impeccable Grooming", "100% Cash On Arrival"]
+    features: ["5-Star Hotel Suite Outcalls", "Social & Dinner Fluency", "Impeccable Grooming", "Private Enquiry"]
   },
   {
     icon: Building,
     title: "5-Star Hotel Escorts",
     badge: "Elite Class",
-    desc: "Specialized companions accustomed to premier luxury hotels (The Landmark Kanpur, Hyatt Regency Lucknow, Taj Mahal Lucknow, Novotel, Renaissance).",
-    features: ["Discreet Check-In Etiquette", "High Social Presence", "Luxury Attire", "Express 45-Min Arrival"]
+    desc: "Specialized companions accustomed to premier luxury hotels (The Landmark Kanpur, Best Western Plus, Hotel Royal Cliff).",
+    features: ["Discreet Check-In Etiquette", "High Social Presence", "Luxury Attire", "Express Scheduled Outcall"]
   },
   {
     icon: Sparkles,
     title: "Incall & Outcall Services",
     badge: "Flexible",
-    desc: "Freedom to choose between express 45-minute delivery to your hotel/residence or clean, safe, and hygienic private incall accommodations.",
+    desc: "Freedom to choose between discreet hotel and residential outcalls to your hotel/residence or clean, safe, and hygienic private incall accommodations.",
     features: ["Home & Hotel Outcall", "Safe Sanitized Incalls", "Available 24 Hours / 7 Days", "Zero Hidden Charges"]
   },
   {
@@ -370,7 +425,7 @@ const servicesList = [
     title: "College Model Escorts",
     href: "/services/college-models",
     badge: "Youthful Charm",
-    desc: "Young, lively, and energetic college student companions in Swaroop Nagar, Kakadeo, Indira Nagar, and Hazratganj for sweet, casual outings.",
+    desc: "Young, lively, and energetic college student companions in Swaroop Nagar, Kakadeo, and Kakadeo for sweet, casual outings.",
     features: ["Natural Beauty & Energy", "Playful S-GFE Experience", "Casual Outings & Parties", "Verified Recent Photos"]
   },
   {
@@ -402,28 +457,12 @@ const clientReviews = [
     text: "Booked Aarohi for an executive hotel stay near Mall Road Kanpur. Arrived in exactly 35 minutes, identical to her WhatsApp preview photos. Impeccably polite, sophisticated, and zero advance payment was asked. Totta Elite is true luxury."
   },
   {
-    id: 2,
-    name: "Anand M.",
-    city: "Lucknow (Gomti Nagar)",
-    rating: 5,
-    date: "August 2026",
-    text: "Used their Lucknow service for a VIP suite booking near Hyatt Regency Gomti Nagar. Priya was stunning, charming, articulate, and well-dressed. The entire booking was smooth, private, and 100% cash on arrival. The pinnacle of escort services in UP."
-  },
-  {
     id: 3,
     name: "Siddharth K.",
     city: "Kanpur (Swaroop Nagar)",
     rating: 5,
     date: "August 2026",
-    text: "Called Helpline 2 (9621326466), received authentic photo previews on WhatsApp, and the companion arrived in unbranded civilian clothes within 40 minutes at Swaroop Nagar. Outstanding confidentiality and professional conduct."
-  },
-  {
-    id: 4,
-    name: "Rahul T.",
-    city: "Lucknow (Hazratganj)",
-    rating: 5,
-    date: "August 2026",
-    text: "Best escort service in Lucknow without question. Aanya arrived at our Hazratganj hotel room within 40 minutes of confirmation. Paid 100% cash on arrival with zero registration fee hassle."
+    text: "Called Helpline 2 (8127690552), received authentic photo previews on WhatsApp, and the companion arrived in unbranded civilian clothes within 40 minutes at Swaroop Nagar. Outstanding confidentiality and professional conduct."
   },
   {
     id: 5,
@@ -432,50 +471,42 @@ const clientReviews = [
     rating: 5,
     date: "August 2026",
     text: "Booked Simran for a quiet private dinner date. Flawless communication, genuine natural beauty, and total discretion. Will definitely book through Totta Elite again."
-  },
-  {
-    id: 6,
-    name: "Manish P.",
-    city: "Lucknow (Shaheed Path)",
-    rating: 5,
-    date: "August 2026",
-    text: "Punctual delivery to Sushant Golf City near Phoenix Palassio. Meera was wonderful company, warm and caring. Highly recommended to any executive or business visitor."
   }
 ];
 
 // ─── 10 CONSOLIDATED FAQS ───────────────────────────────────────────────────
 const masterFaqs = [
   {
-    q: "How can I book an escort service in Kanpur or Lucknow?",
-    a: "Booking with Totta Elite is simple and 100% confidential. Call our 24/7 helplines (+91 8523045235 or +91 9621326466) or message us directly on WhatsApp. Share your city (Kanpur or Lucknow), preferred locality or hotel, and model tier. We send verified photo previews and dispatch your companion within 45 minutes."
+    q: "How can I book a companion in Kanpur?",
+    a: "Call our helplines (+91 8398855626 or +91 8127690552) or message us on WhatsApp. Share your preferred Kanpur locality or hotel, timing, and category to receive current availability and confirm your appointment."
   },
   {
     q: "Is any advance payment, deposit, or registration fee required?",
-    a: "Never. Totta Elite enforces a strict 100% Cash on Arrival / Pay After Meeting policy. You never pay any advance deposit, registration charge, or card swipe. You pay only after your verified companion arrives in person at your location."
+    a: "No. Totta Elite operates on a pay-on-arrival Private Enquiry policy. You do not pay an advance deposit or registration charge; payment is settled in person after meeting your companion."
   },
   {
     q: "What payment methods are accepted upon arrival?",
-    a: "We accept cash directly handed to the companion upon arrival. Direct UPI (Google Pay, PhonePe, Paytm) transfer is also accepted in person after you have met and verified your companion."
+    a: "We accept cash handed directly to the companion upon arrival, as well as in-person UPI (Google Pay, PhonePe, Paytm) after meeting."
   },
   {
-    q: "Which specific areas in Kanpur and Lucknow do you cover?",
-    a: "In Kanpur: Civil Lines, Swaroop Nagar, Mall Road, Kakadeo, Govind Nagar, Kidwai Nagar, Rawatpur, Kanpur Cantt, Shyam Nagar, Saket Nagar, and Barra. In Lucknow: Gomti Nagar, Hazratganj, Indira Nagar, Aliganj, Alambagh, Shaheed Path, Mahanagar, Gomti Nagar Extension, and Amausi Airport."
+    q: "Which specific areas in Kanpur do you cover?",
+    a: "In Kanpur: Civil Lines, Swaroop Nagar, Mall Road, Kakadeo, Govind Nagar, Kidwai Nagar, Rawatpur, Kanpur Cantt, Shyam Nagar, Saket Nagar, and Barra."
   },
   {
     q: "How fast is companion outcall delivery to hotels and residences?",
-    a: "Our companions typically arrive within 35 to 45 minutes of booking confirmation across all major sectors, commercial zones, and hotel corridors in both Kanpur and Lucknow."
+    a: "Timing varies by availability and location. Confirm the expected arrival time before booking."
   },
   {
     q: "Can I book outcalls to luxury 5-star hotels?",
-    a: "Yes. We frequently serve clients at top luxury hotels including The Landmark Hotel Kanpur, Hyatt Regency Lucknow, Taj Mahal Lucknow (Hazratganj), Renaissance Lucknow, Novotel, Best Western Plus, and boutique hotel suites. Companions understand discreet hotel check-in etiquette."
+    a: "Yes. We serve guests staying at hotels across Kanpur, including properties along Mall Road, Civil Lines, and Swaroop Nagar. Companions follow discreet hotel check-in etiquette."
   },
   {
-    q: "Are companion profile photos authentic and verified?",
-    a: "Yes, 100%. Every profile on Totta Elite is individually verified with real photo sessions. The model you select on WhatsApp is the exact companion who arrives at your doorstep."
+    q: "How are companion profiles screened?",
+    a: "Profiles are screened for adult age (18+) and presentation before listing. You can confirm current photos and availability via WhatsApp before finalizing an appointment."
   },
   {
-    q: "How is client privacy and personal discretion guaranteed?",
-    a: "We maintain zero permanent client records and use end-to-end encrypted messaging. Companions arrive in stylish, elegant civilian attire without attracting unwanted attention. Your visit is strictly confidential."
+    q: "How is client privacy and personal discretion handled?",
+    a: "Enquiries are handled directly over phone or WhatsApp, and we do not publish client details. Companions arrive in unbranded, everyday civilian attire."
   },
   {
     q: "What companion categories are available?",
@@ -483,7 +514,7 @@ const masterFaqs = [
   },
   {
     q: "Can I book full night stay or dinner date appointments?",
-    a: "Yes. We provide short-time appointments (1-2 hours), dinner date companionship (3-4 hours), and full night / overnight stays (8-10 hours). All options operate strictly on 100% Cash on Arrival."
+    a: "Yes. We provide short-time appointments (1-2 hours), dinner date companionship (3-4 hours), and full night / overnight stays (8-10 hours). All options operate strictly on Private Enquiry."
   }
 ];
 
@@ -494,35 +525,35 @@ export default function Home() {
   const [categoryFilter, setCategoryFilter] = useState<string>("All");
   const [searchQuery, setSearchQuery] = useState<string>("");
 
-  const homeTitle = "Kanpur & Lucknow Escorts — Verified | Totta Elite";
-  const homeDesc = "Premier escort directory for Kanpur & Lucknow. Verified VIP companions, 100% Cash on Arrival, zero advance deposit, 45-min hotel delivery. Call +91 8523045235.";
-  const homeKeywords = "kanpur escorts, lucknow escorts, escort in kanpur, escort in lucknow, kanpur call girls, lucknow call girls, vip escorts kanpur, independent escorts lucknow, civil lines escort, gomti nagar escort, hazratganj call girls, cash on arrival escort kanpur";
+  const homeTitle = "Totta Elite — Kanpur Companion Directory & Private Enquiry";
+  const homeDesc = "Adult (18+) companion directory in Kanpur with private phone and WhatsApp enquiry, transparent pay-on-arrival pricing, and hotel or residential outcall scheduling.";
+  const homeKeywords = "kanpur companion service, private enquiry kanpur, civil lines companion, swaroop nagar, mall road kanpur, totta elite";
 
   const homeSchema = [
     {
       "@context": "https://schema.org",
       "@type": "WebSite",
-      "name": "Totta Elite — Kanpur & Lucknow Escorts",
-      "url": "https://totta.kanpureliteservice.com/",
+      "name": "Totta Elite — Kanpur Companion Service",
+      "url": "https://kanpureliteservice.com/",
       "potentialAction": {
         "@type": "SearchAction",
-        "target": "https://totta.kanpureliteservice.com/#models",
+        "target": "https://kanpureliteservice.com/#models",
         "query-input": "required name=search_term_string"
       }
     },
     {
       "@context": "https://schema.org",
       "@type": "LocalBusiness",
-      "name": "Totta Elite — Kanpur & Lucknow Escorts",
-      "alternateName": ["Kanpur Escort Service", "Lucknow Escort Service", "VIP Call Girls Kanpur", "Call Girls in Lucknow"],
-      "image": "https://totta.kanpureliteservice.com/images/banner-2.avif",
-      "@id": "https://totta.kanpureliteservice.com/#organization",
-      "url": "https://totta.kanpureliteservice.com/",
-      "telephone": ["+91-8523045235", "+91-9621326466"],
+      "name": "Totta Elite — Kanpur Companion Service",
+      "alternateName": ["Totta Elite Kanpur"],
+      "image": "https://kanpureliteservice.com/images/banner-2.avif",
+      "@id": "https://kanpureliteservice.com/#organization",
+      "url": "https://kanpureliteservice.com/",
+      "telephone": ["+91-8398855626", "+91-8127690552"],
       "priceRange": "₹₹₹",
       "currenciesAccepted": "INR",
       "paymentAccepted": "Cash, UPI",
-      "description": "Premier verified companion and escort service in Kanpur and Lucknow. 100% discretion, zero advance deposit, 45-minute doorstep and hotel delivery.",
+      "description": "Adult (18+) companion directory in Kanpur offering private enquiry, pay-on-arrival booking, and hotel or residential outcall appointments.",
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "Civil Lines",
@@ -536,16 +567,8 @@ export default function Home() {
         "latitude": 26.4499,
         "longitude": 80.3319
       },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "bestRating": "5",
-        "worstRating": "1",
-        "ratingCount": "3890"
-      },
       "areaServed": [
         { "@type": "City", "name": "Kanpur" },
-        { "@type": "City", "name": "Lucknow" }
       ]
     },
     {
@@ -591,7 +614,7 @@ export default function Home() {
       <SEOHead
         title={homeTitle}
         description={homeDesc}
-        canonicalUrl="https://totta.kanpureliteservice.com/"
+        canonicalUrl="https://kanpureliteservice.com/"
         keywords={homeKeywords}
         schema={homeSchema}
       />
@@ -613,7 +636,7 @@ export default function Home() {
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-semibold mb-6 bg-[#181220]/90 border border-[#dfb76c]/40 shadow-xl backdrop-blur-md">
             <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
             <span className="text-[#dfb76c] font-bold tracking-wider uppercase">
-              #1 VERIFIED COMPANION DIRECTORY • KANPUR &amp; LUCKNOW
+              #1 VERIFIED COMPANION DIRECTORY • Kanpur
             </span>
           </div>
 
@@ -622,14 +645,14 @@ export default function Home() {
             className="text-3xl sm:text-5xl lg:text-6xl font-bold uppercase text-[#f6f3ee] mb-6 leading-tight tracking-wide max-w-5xl mx-auto"
             style={{ fontFamily: "Playfair Display, Georgia, serif" }}
           >
-            Kanpur Escorts &amp; <span className="gradient-text-gold">Lucknow Escorts</span>
+            Kanpur <span className="gradient-text-gold">Escorts</span>
             <span className="block text-2xl sm:text-4xl mt-2.5 font-normal text-[#e4decb]">
               Premier VIP Companion Service &amp; Call Girls
             </span>
           </h1>
 
           <p className="max-w-3xl mx-auto text-sm sm:text-base lg:text-lg mb-10 leading-relaxed text-[#c4bdad]">
-            Experience authentic high-class companionship across Kanpur &amp; Lucknow. Handpicked verified models, VIP escorts, independent call girls, and college companions. Guaranteed <strong className="text-[#dfb76c]">100% Cash on Arrival</strong> with zero advance deposit, complete privacy, and express <strong className="text-[#dfb76c]">45-minute hotel suite delivery</strong>.
+            Experience authentic high-class companionship across Kanpur. Handpicked verified models, VIP escorts, independent call girls, and college companions. Guaranteed <strong className="text-[#dfb76c]">Private Enquiry</strong> with zero advance deposit, complete privacy, and express <strong className="text-[#dfb76c]">discreet outcall arrangements</strong>.
           </p>
 
           {/* Primary Action Buttons */}
@@ -649,7 +672,7 @@ export default function Home() {
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 max-w-4xl mx-auto">
             <div className="p-4 rounded-xl bg-[#130e1a]/80 border border-[#2d2438] backdrop-blur-md hover:border-[#dfb76c]/40 transition-colors">
               <div className="text-2xl mb-1 text-[#dfb76c]">💵</div>
-              <div className="text-xs font-bold uppercase text-[#f6f3ee]">100% Cash On Arrival</div>
+              <div className="text-xs font-bold uppercase text-[#f6f3ee]">Private Enquiry</div>
               <div className="text-[11px] text-[#a89f8f]">Zero advance or fees</div>
             </div>
             <div className="p-4 rounded-xl bg-[#130e1a]/80 border border-[#2d2438] backdrop-blur-md hover:border-[#dfb76c]/40 transition-colors">
@@ -682,7 +705,7 @@ export default function Home() {
               How to Book in <span className="gradient-text-gold">4 Simple Steps</span>
             </h2>
             <p className="text-xs sm:text-sm text-[#c4bdad] mt-2 max-w-2xl mx-auto">
-              No complicated registrations, no credit card forms. Connect directly with our concierge team and have your verified companion at your door within 45 minutes.
+              No complicated registrations, no credit card forms. Connect directly with our concierge team and have your verified companion at your door by scheduled appointment.
             </p>
           </div>
 
@@ -691,7 +714,7 @@ export default function Home() {
               {
                 step: "01",
                 title: "Contact Concierge",
-                desc: "Call Helpline 1 (+91 8523045235) or send a WhatsApp message mentioning your location in Kanpur or Lucknow.",
+                desc: "Call Helpline 1 (+91 8398855626) or send a WhatsApp message mentioning your location in Kanpur.",
                 icon: Phone
               },
               {
@@ -702,13 +725,13 @@ export default function Home() {
               },
               {
                 step: "03",
-                title: "45-Min Dispatch",
+                title: "scheduled Dispatch",
                 desc: "Your companion is dispatched directly to your hotel room or private residence in discreet civilian attire.",
                 icon: Clock
               },
               {
                 step: "04",
-                title: "Cash On Arrival",
+                title: "Private Enquiry",
                 desc: "Meet your companion in person first. Pay 100% cash or UPI after arrival. Zero advance deposit required.",
                 icon: CreditCard
               },
@@ -745,7 +768,7 @@ export default function Home() {
                   Zero Advance Deposit • 100% Risk-Free Guarantee
                 </div>
                 <div className="text-xs text-[#a89f8f]">
-                  Do not pay any agent asking for advance deposits or QR code registration. Totta Elite is strictly 100% Cash on Arrival.
+                  Do not pay any agent asking for advance deposits or QR code registration. Totta Elite is strictly Private Enquiry.
                 </div>
               </div>
             </div>
@@ -769,21 +792,21 @@ export default function Home() {
               className="text-2xl sm:text-4xl font-bold uppercase text-[#f6f3ee]"
               style={{ fontFamily: "Playfair Display, Georgia, serif" }}
             >
-              Comprehensive Coverage: <span className="gradient-text-gold">Kanpur &amp; Lucknow</span>
+              Comprehensive Coverage: <span className="gradient-text-gold">Kanpur</span>
             </h2>
             <p className="text-xs sm:text-sm text-[#c4bdad] mt-2 max-w-2xl mx-auto">
-              Our private concierge operates 24/7 with express 45-minute hotel suite and residence dispatch across all premier sectors:
+              Our private concierge operates Concierge with express scheduled hotel suite and residence dispatch across all premier sectors:
             </p>
           </div>
 
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-12">
+          <div className="grid max-w-4xl mx-auto mb-12">
             {/* Kanpur Coverage Block */}
             <div className="card-luxury p-7 relative overflow-hidden border-[#dfb76c]/30">
               <div className="absolute top-0 right-0 w-48 h-48 bg-[#dfb76c]/10 rounded-full blur-3xl pointer-events-none" />
               <div className="flex items-center justify-between mb-4">
                 <span className="badge-vip">Kanpur Destination Hub</span>
                 <span className="text-xs font-bold text-emerald-400 flex items-center gap-1">
-                  <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" /> 24/7 Outcall Active
+                  <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" /> Outcall Available
                 </span>
               </div>
               <h3
@@ -793,7 +816,7 @@ export default function Home() {
                 Kanpur Escorts &amp; <span className="gradient-text-gold">Call Girls Hub</span>
               </h3>
               <p className="text-xs sm:text-sm text-[#c4bdad] mb-6 leading-relaxed">
-                Covering premier hotel corridors and residences across Civil Lines (The Landmark Hotel, VIP Road), Swaroop Nagar, Mall Road, Kakadeo, Govind Nagar, Kidwai Nagar, Kanpur Cantt, and Barra. Rapid 45-minute delivery guaranteed.
+                Covering premier hotel corridors and residences across Civil Lines (The Landmark Hotel, VIP Road), Swaroop Nagar, Mall Road, Kakadeo, Govind Nagar, Kidwai Nagar, Kanpur Cantt, and Barra. Rapid discreet outcall arrangements guaranteed.
               </p>
 
               <div className="text-xs font-bold text-[#dfb76c] uppercase mb-2">
@@ -834,64 +857,6 @@ export default function Home() {
               </div>
             </div>
 
-            {/* Lucknow Coverage Block */}
-            <div className="card-luxury p-7 relative overflow-hidden border-[#881337]/50">
-              <div className="absolute top-0 right-0 w-48 h-48 bg-[#881337]/20 rounded-full blur-3xl pointer-events-none" />
-              <div className="flex items-center justify-between mb-4">
-                <span className="badge-vip bg-[#881337]/30 border-[#881337]/50 text-pink-200">
-                  Lucknow Flagship Hub
-                </span>
-                <span className="text-xs font-bold text-emerald-400 flex items-center gap-1">
-                  <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" /> 24/7 Outcall Active
-                </span>
-              </div>
-              <h3
-                className="text-2xl font-bold uppercase text-[#f6f3ee] mb-3"
-                style={{ fontFamily: "Playfair Display, Georgia, serif" }}
-              >
-                Lucknow Escorts &amp; <span className="gradient-text-gold">VIP Call Girls Hub</span>
-              </h3>
-              <p className="text-xs sm:text-sm text-[#c4bdad] mb-6 leading-relaxed">
-                Covering luxury corporate sectors and heritage centers across Gomti Nagar (Hyatt Regency, Novotel, Vibhuti Khand), Hazratganj (Taj Hotel), Indira Nagar, Aliganj, Shaheed Path (Phoenix Palassio), and Amausi Airport.
-              </p>
-
-              <div className="text-xs font-bold text-[#dfb76c] uppercase mb-2">
-                Explore Dedicated Lucknow Locality Guides:
-              </div>
-              <div className="flex flex-wrap gap-2 mb-6">
-                {lucknowLocalities.map((loc) => (
-                  <Link
-                    key={loc.name}
-                    href={`/lucknow/${loc.slug}`}
-                    className="px-2.5 py-1.5 rounded bg-[#181220] border border-[#2d2438] text-[11px] text-[#c4bdad] hover:text-[#dfb76c] hover:border-[#dfb76c] transition-all text-left"
-                    title={`Escorts in ${loc.name} Lucknow (PIN: ${loc.pincode})`}
-                  >
-                    📍 {loc.name} <span className="text-[9px] text-[#a89f8f]">({loc.pincode})</span>
-                  </Link>
-                ))}
-              </div>
-
-              <div className="p-4 rounded-lg bg-[#140e1c] border border-[#2d2438] text-xs text-[#a89f8f] space-y-1">
-                <div className="font-bold text-[#f6f3ee]">Top Lucknow Hotel Delivery:</div>
-                <div>• Hyatt Regency (Gomti Nagar) • Taj Mahal Lucknow (Hazratganj)</div>
-                <div>• Renaissance Hotel • Novotel • Hilton Garden Inn • Fairfield by Marriott</div>
-              </div>
-
-              <div className="mt-6 flex flex-wrap gap-3">
-                <button
-                  onClick={() => handleCityTagClick("Lucknow")}
-                  className="btn-luxury-burgundy text-xs px-5 py-2.5 flex-1 justify-center"
-                >
-                  View Lucknow Models ({allProfiles.filter(p => p.city === "Lucknow").length})
-                </button>
-                <Link href="/lucknow" className="btn-luxury-outline text-xs px-4 py-2.5">
-                  Lucknow Guide →
-                </Link>
-                <a href={`tel:${phoneNumber2}`} className="btn-luxury-outline text-xs px-4 py-2.5">
-                  <Phone className="h-3.5 w-3.5 inline mr-1" /> Call Desk
-                </a>
-              </div>
-            </div>
           </div>
         </div>
       </section>
@@ -929,7 +894,7 @@ export default function Home() {
                 {...({
                   toolname: "search_companions",
                   tooldescription:
-                    "Search verified companions in Kanpur or Lucknow by city, locality, or category.",
+                    "Search verified companions in Kanpur by city, locality, or category.",
                 } as Record<string, string>)}
                 className="relative w-full sm:w-80"
               >
@@ -960,7 +925,7 @@ export default function Home() {
               {/* City Filter */}
               <div className="flex items-center gap-2">
                 <span className="text-[#a89f8f] font-semibold uppercase text-[11px]">City:</span>
-                {["All", "Kanpur", "Lucknow"].map((c) => (
+                {["All", "Kanpur"].map((c) => (
                   <button
                     key={c}
                     onClick={() => setCityFilter(c)}
@@ -995,74 +960,92 @@ export default function Home() {
             </div>
           </div>
 
-          {/* Profiles Grid */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          {/* Profiles Directory List */}
+          <div className="max-w-5xl mx-auto space-y-4">
             {filteredProfiles.map((p, idx) => (
               <article
                 key={p.id}
-                className="card-luxury overflow-hidden cursor-pointer group flex flex-col justify-between hover:border-[#dfb76c] transition-all"
+                className="card-luxury overflow-hidden cursor-pointer group flex flex-col sm:flex-row hover:border-[#dfb76c] transition-all"
                 onClick={() => setSelectedProfile(p)}
               >
-                <div>
-                  <div className="relative h-72 overflow-hidden">
-                    <picture>
-                      {p.image.endsWith('.webp') && (
-                        <source srcSet={p.image} type="image/webp" />
-                      )}
-                      <img
-                        src={p.image.endsWith('.webp') ? p.image.replace('.webp', '.jpg') : p.image}
-                        alt={p.alt}
-                        width={400}
-                        height={288}
-                        className="h-full w-full object-cover object-top group-hover:scale-105 transition-transform duration-700 ease-out"
-                        loading={idx === 0 ? "eager" : "lazy"}
-                        decoding="async"
-                        fetchPriority={idx === 0 ? "high" : "auto"}
-                      />
-                    </picture>
-                    <div className="absolute inset-0 bg-gradient-to-t from-[#0d0a13] via-transparent to-transparent opacity-90" />
+                {/* Left Thumbnail with Featured Ribbon */}
+                <div className="relative w-full sm:w-52 h-56 sm:h-44 shrink-0 overflow-hidden bg-[#120d1a]">
+                  <picture>
+                    {p.image.endsWith('.webp') && (
+                      <source srcSet={p.image} type="image/webp" />
+                    )}
+                    <img
+                      src={p.image.endsWith('.webp') ? p.image.replace('.webp', '.jpg') : p.image}
+                      alt={p.alt}
+                      width={240}
+                      height={192}
+                      className="h-full w-full object-cover object-top group-hover:scale-105 transition-transform duration-700 ease-out"
+                      loading={idx < 2 ? "eager" : "lazy"}
+                      decoding="async"
+                      fetchPriority={idx === 0 ? "high" : "auto"}
+                    />
+                  </picture>
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#0d0a13]/70 via-transparent to-transparent" />
 
-                    <div className="absolute top-3 left-3 flex gap-1.5">
-                      <span className="badge-vip shadow-md text-[10px]">
-                        <Crown className="h-3 w-3 inline text-[#dfb76c]" /> {p.category}
-                      </span>
+                  {p.featured && (
+                    <div className="absolute top-2.5 left-0 bg-gradient-to-r from-[#0ea5e9] to-[#0284c7] text-white text-[10px] font-bold uppercase tracking-wider px-2.5 py-0.5 shadow-md flex items-center gap-1 rounded-r">
+                      <Star className="h-2.5 w-2.5 fill-white text-white" /> Featured
                     </div>
+                  )}
 
-                    <div className="absolute top-3 right-3">
-                      <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[9px] font-bold bg-emerald-950/80 text-emerald-300 border border-emerald-500/40 backdrop-blur-md">
-                        <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" /> 45-Min
-                      </span>
-                    </div>
+                  <span
+                    aria-hidden="true"
+                    className="absolute bottom-2.5 left-2.5 w-7 h-7 rounded-full bg-black/50 border border-white/25 flex items-center justify-center text-white/80 group-hover:text-[#dfb76c] transition-colors"
+                  >
+                    <Heart className="h-3.5 w-3.5" />
+                  </span>
+                </div>
 
-                    <div className="absolute bottom-3 left-3 flex items-center gap-1 text-xs font-semibold text-[#f6f3ee]">
-                      <MapPin className="h-3.5 w-3.5 text-[#dfb76c]" /> {p.location}, {p.city}
-                    </div>
-                  </div>
+                {/* Right Content Column */}
+                <div className="flex-1 p-4 sm:p-5 flex flex-col justify-between gap-3">
+                  <div>
+                    <h3
+                      className="text-base sm:text-lg font-bold text-[#dfb76c] group-hover:text-[#faebd7] transition-colors leading-snug"
+                      style={{ fontFamily: "Playfair Display, Georgia, serif" }}
+                    >
+                      {p.name} - {p.headline || p.category}
+                    </h3>
 
-                  <div className="p-4">
-                    <div className="flex items-center justify-between mb-1.5">
-                      <h3
-                        className="text-[#f6f3ee] font-bold text-lg uppercase tracking-wide"
-                        style={{ fontFamily: "Playfair Display, Georgia, serif" }}
-                      >
-                        {p.name}, <span className="gradient-text-gold">{p.age}</span>
-                      </h3>
-                      <span className="text-xs font-bold text-amber-300 flex items-center gap-1 bg-amber-950/50 px-2 py-0.5 rounded border border-amber-500/30">
-                        <Star className="h-3 w-3 fill-amber-400 text-amber-400" /> {p.rating}
-                      </span>
-                    </div>
-
-                    <p className="text-xs line-clamp-2 my-2 text-[#c4bdad] leading-relaxed">
+                    <p className="text-xs sm:text-sm line-clamp-2 mt-1.5 text-[#c4bdad] leading-relaxed">
                       {p.bio}
                     </p>
                   </div>
-                </div>
 
-                <div className="px-4 pb-4 pt-2 border-t border-[#2d2438] flex items-center justify-between text-xs">
-                  <span className="text-[#dfb76c] text-[11px] font-semibold">100% Cash On Arrival</span>
-                  <span className="text-[#dfb76c] font-bold group-hover:text-[#faebd7] flex items-center gap-1 transition-colors">
-                    View Profile <ArrowRight className="h-3.5 w-3.5 group-hover:translate-x-1 transition-transform" />
-                  </span>
+                  <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pt-2 border-t border-[#2d2438]/70">
+                    <div className="flex flex-wrap items-center gap-2 text-xs text-[#e5dec9] font-medium">
+                      <span>{p.age} Years</span>
+                      <span className="text-[#5c4f6b]">|</span>
+                      <span>{p.category}</span>
+                      <span className="text-[#5c4f6b]">|</span>
+                      <span className="inline-flex items-center gap-1">
+                        <MapPin className="h-3 w-3 text-[#dfb76c]" /> {p.location}, {p.city}
+                      </span>
+                    </div>
+
+                    <div className="flex items-center gap-2.5 shrink-0">
+                      <a
+                        href={`https://wa.me/918398855626?text=${encodeURIComponent(`Hello Totta Elite, I would like to enquire about ${p.name} (${p.location}, Kanpur).`)}`}
+                        target="_blank"
+                        rel="noreferrer"
+                        onClick={(e) => e.stopPropagation()}
+                        className="inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-lg bg-[#16874b] hover:bg-[#126e3d] text-white text-xs font-semibold transition-colors shadow-sm"
+                      >
+                        <MessageCircle className="h-3.5 w-3.5" /> WhatsApp
+                      </a>
+                      <a
+                        href={`tel:${phoneNumber}`}
+                        onClick={(e) => e.stopPropagation()}
+                        className="inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-lg bg-[#8f113b] hover:bg-[#730c2e] text-white text-xs font-semibold transition-colors shadow-sm"
+                      >
+                        <Phone className="h-3.5 w-3.5" /> Call now
+                      </a>
+                    </div>
+                  </div>
                 </div>
               </article>
             ))}
@@ -1098,7 +1081,7 @@ export default function Home() {
               Our Exclusive <span className="gradient-text-gold">Service Offerings</span>
             </h2>
             <p className="text-xs sm:text-sm text-[#c4bdad] mt-2 max-w-2xl mx-auto">
-              From supermodel VIP hotel outcalls to romantic dinner dates and extended overnight stays across Kanpur and Lucknow:
+              From supermodel VIP hotel outcalls to romantic dinner dates and extended overnight stays across Kanpur:
             </p>
           </div>
 
@@ -1143,7 +1126,7 @@ export default function Home() {
                     </Link>
                   )}
                   <a
-                    href={`https://wa.me/918523045235?text=Hello%20Totta%20Elite,%20I%20want%20to%20inquire%20about%20${encodeURIComponent(srv.title)}.`}
+                    href={`https://wa.me/918398855626?text=Hello%20Totta%20Elite,%20I%20want%20to%20inquire%20about%20${encodeURIComponent(srv.title)}.`}
                     target="_blank"
                     rel="noreferrer"
                     className="btn-luxury-outline text-xs py-2 text-center justify-center w-full"
@@ -1173,7 +1156,7 @@ export default function Home() {
               Pricing Guidance &amp; <span className="gradient-text-gold">Zero Advance Guarantee</span>
             </h2>
             <p className="text-xs sm:text-sm text-[#c4bdad] mt-2 max-w-2xl mx-auto">
-              We operate on a strict 100% Cash on Arrival policy. You never send money before meeting your companion.
+              We operate on a strict Private Enquiry policy. You never send money before meeting your companion.
             </p>
           </div>
 
@@ -1189,9 +1172,9 @@ export default function Home() {
                   Ideal for quick relaxation in your hotel room or private home. Full intimacy and Girlfriend Experience with zero rush.
                 </p>
                 <div className="p-3 rounded-lg bg-[#140e1c] border border-[#2d2438] text-xs text-[#a89f8f] space-y-1 mb-6">
-                  <div>• 100% Cash on Arrival</div>
-                  <div>• 45-minute hotel room delivery</div>
-                  <div>• 100% privacy &amp; civilian attire</div>
+                  <div>• Private Enquiry</div>
+                  <div>• discreet outcall arrangements</div>
+                  <div>• Discreet civilian attire</div>
                 </div>
               </div>
               <a href={whatsappUrl2} target="_blank" rel="noreferrer" className="btn-luxury-gold text-xs py-3 w-full justify-center">
@@ -1231,7 +1214,7 @@ export default function Home() {
                 </h3>
                 <div className="text-xl font-extrabold gradient-text-gold mb-3">Starting ₹18,000 INR</div>
                 <p className="text-xs text-[#c4bdad] mb-6 leading-relaxed">
-                  Total unhurried luxury. Spend the night together with tender passion, morning coffee, and complete confidential discretion.
+                  Total unhurried comfort for overnight stays at your hotel suite or private residence, with clear pricing agreed upfront.
                 </p>
                 <div className="p-3 rounded-lg bg-[#140e1c] border border-[#2d2438] text-xs text-[#a89f8f] space-y-1 mb-6">
                   <div>• Extended romantic companionship</div>
@@ -1251,7 +1234,7 @@ export default function Home() {
               ⚠️ Anti-Fraud Warning: Never Pay Any Advance Deposit
             </h4>
             <p className="text-xs sm:text-sm text-[#c4bdad] leading-relaxed">
-              Scam sites frequently demand payment via online QR codes or "security deposits" before arrival and then disappear. <strong>Totta Elite NEVER asks for advance payments</strong>. You pay cash or UPI only after greeting your verified companion in person in Kanpur or Lucknow.
+              Scam sites frequently demand payment via online QR codes or "security deposits" before arrival and then disappear. <strong>Totta Elite NEVER asks for advance payments</strong>. You pay cash or UPI only after greeting your companion in person in Kanpur.
             </p>
           </div>
         </div>
@@ -1270,19 +1253,19 @@ export default function Home() {
               className="text-2xl sm:text-4xl font-bold uppercase text-[#f6f3ee]"
               style={{ fontFamily: "Playfair Display, Georgia, serif" }}
             >
-              About Totta Elite — <span className="gradient-text-gold">Kanpur &amp; Lucknow</span>
+              About Totta Elite — <span className="gradient-text-gold">Kanpur</span>
             </h2>
             <p className="text-xs sm:text-sm text-[#c4bdad] mt-2 max-w-2xl mx-auto">
-              Setting the gold standard for verified companionship, strict guest discretion, and genuine profile authenticity across North India.
+              Clear operating standards, adult-only screening, and private enquiry communication across Kanpur.
             </p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
             {[
-              { icon: ShieldCheck, title: "100% Real Verification", desc: "Every model is individually vetted in person. The photographs you preview on WhatsApp match the companion who arrives." },
-              { icon: CheckCircle2, title: "Strict Zero Advance", desc: "We enforce a 100% Cash on Arrival policy. You never pay a single rupee until your companion reaches your location." },
-              { icon: Lock, title: "Ironclad Privacy", desc: "We maintain zero permanent customer records. Encrypted communication ensures complete confidentiality." },
-              { icon: Clock, title: "45-Min Express Dispatch", desc: "Operating 24/7, 365 days a year across Kanpur & Lucknow with average arrival times under 45 minutes." },
+              { icon: ShieldCheck, title: "Age & Profile Screening", desc: "Profiles are screened for adult age (18+) and presentation before listing. Confirm current availability via WhatsApp before booking." },
+              { icon: CheckCircle2, title: "Pay-on-Arrival Policy", desc: "We enforce a Private Enquiry policy with no advance deposit. Payment is settled in person upon arrival." },
+              { icon: Lock, title: "Private Communication", desc: "Enquiries are handled directly over phone or WhatsApp, and companions arrive in unbranded civilian attire." },
+              { icon: Clock, title: "Scheduled Appointments", desc: "Operating 24/7 across Kanpur with arrival timing confirmed individually based on locality and availability." },
             ].map((p, idx) => (
               <div key={idx} className="card-luxury p-6 flex flex-col justify-between">
                 <div>
@@ -1303,10 +1286,10 @@ export default function Home() {
               Our Story &amp; Professional Philosophy
             </h3>
             <p>
-              Founded to elevate the adult companion directory landscape in Uttar Pradesh, Totta Elite bridges the gap between discerning gentlemen and authentic, verified independent companions. Whether you are a business executive visiting Kanpur's industrial corridors along Mall Road and Civil Lines, or a corporate traveler staying in Lucknow's luxury hotel zone near Gomti Nagar and Hazratganj, we provide unmatched charm, hygiene, and punctuality.
+              Founded to offer a clear, respectful adult companion directory in Kanpur, Uttar Pradesh, Totta Elite connects consenting adult guests (18+) with companions across Civil Lines, Mall Road, Swaroop Nagar, and Kakadeo.
             </p>
             <p>
-              Unlike unverified classified aggregators, we prioritize guest safety, authentic photography, polite communication, and transparent cash-on-arrival rates. Our companions arrive in regular, tasteful civilian clothing, ensuring your privacy is respected at all times.
+              We focus on transparent private-enquiry rates, clear expectations before scheduling, and polite communication. Companions arrive in everyday civilian clothing, and both parties are expected to maintain mutual respect and lawful conduct at all times.
             </p>
           </div>
         </div>
@@ -1325,10 +1308,10 @@ export default function Home() {
               className="text-2xl sm:text-4xl font-bold uppercase text-[#f6f3ee]"
               style={{ fontFamily: "Playfair Display, Georgia, serif" }}
             >
-              Verified Client <span className="gradient-text-gold">Reviews &amp; Ratings</span>
+              Client <span className="gradient-text-gold">Feedback</span>
             </h2>
             <p className="text-xs sm:text-sm text-[#c4bdad] mt-2 max-w-2xl mx-auto">
-              Over 3,890 satisfied clients with an average rating of 4.9★ across Kanpur and Lucknow.
+              Recent feedback shared by guests across Kanpur localities.
             </p>
           </div>
 
@@ -1417,16 +1400,16 @@ export default function Home() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6">
           <div className="text-center mb-12">
             <span className="text-xs font-bold tracking-widest uppercase text-[#dfb76c] mb-2 block">
-              24/7 VIP CONCIERGE DESK
+              PRIVATE ENQUIRY DESK
             </span>
             <h2
               className="text-2xl sm:text-4xl font-bold uppercase text-[#f6f3ee]"
               style={{ fontFamily: "Playfair Display, Georgia, serif" }}
             >
-              Contact Totta Elite — <span className="gradient-text-gold">Kanpur &amp; Lucknow</span>
+              Contact Totta Elite — <span className="gradient-text-gold">Kanpur</span>
             </h2>
             <p className="text-xs sm:text-sm text-[#c4bdad] mt-2 max-w-2xl mx-auto">
-              Call or message our private dispatch team anytime day or night for immediate verified companion dispatch.
+              Call or message our booking desk to check availability, confirm expected arrival timing, or report any booking concern.
             </p>
           </div>
 
@@ -1440,14 +1423,14 @@ export default function Home() {
                 <h3 className="text-xl font-bold text-[#f6f3ee] uppercase mb-1" style={{ fontFamily: "Playfair Display, Georgia, serif" }}>
                   Priority Helpline 1
                 </h3>
-                <p className="text-xs text-[#c4bdad] mb-4">Direct call line for instant Kanpur &amp; Lucknow booking.</p>
+                <p className="text-xs text-[#c4bdad] mb-4">Direct call line for instant Kanpur booking.</p>
                 <div className="text-2xl font-bold text-[#dfb76c] mb-6" style={{ fontFamily: "Playfair Display, Georgia, serif" }}>
-                  +91 8523045235
+                  +91 8398855626
                 </div>
               </div>
               <div className="space-y-3">
                 <a href={`tel:${phoneNumber}`} className="btn-luxury-gold py-3.5 text-xs sm:text-sm w-full block">
-                  <Phone className="h-4 w-4 inline mr-2" /> Call +91 8523045235
+                  <Phone className="h-4 w-4 inline mr-2" /> Call +91 8398855626
                 </a>
                 <a href={whatsappUrl} target="_blank" rel="noreferrer" className="btn-luxury-emerald py-3.5 text-xs sm:text-sm w-full block">
                   <MessageCircle className="h-4 w-4 inline mr-2" /> WhatsApp Concierge 1
@@ -1466,12 +1449,12 @@ export default function Home() {
                 </h3>
                 <p className="text-xs text-[#c4bdad] mb-4">Secondary dispatch line for instant profile photos and rates.</p>
                 <div className="text-2xl font-bold text-[#dfb76c] mb-6" style={{ fontFamily: "Playfair Display, Georgia, serif" }}>
-                  +91 9621326466
+                  +91 8127690552
                 </div>
               </div>
               <div className="space-y-3">
                 <a href={`tel:${phoneNumber2}`} className="btn-luxury-burgundy py-3.5 text-xs sm:text-sm w-full block">
-                  <Phone className="h-4 w-4 inline mr-2" /> Call +91 9621326466
+                  <Phone className="h-4 w-4 inline mr-2" /> Call +91 8127690552
                 </a>
                 <a href={whatsappUrl2} target="_blank" rel="noreferrer" className="btn-luxury-emerald py-3.5 text-xs sm:text-sm w-full block">
                   <MessageCircle className="h-4 w-4 inline mr-2" /> WhatsApp Concierge 2
@@ -1485,11 +1468,80 @@ export default function Home() {
               <strong className="text-[#f6f3ee]">Service Hours:</strong> 24 Hours a Day • 7 Days a Week • 365 Days a Year
             </div>
             <div>
-              <strong className="text-[#f6f3ee]">Main Hubs:</strong> Civil Lines Kanpur (208001) &amp; Gomti Nagar Lucknow (226010)
+              <strong className="text-[#f6f3ee]">Main Hub:</strong> Civil Lines Kanpur (208001)
             </div>
             <div className="text-[#dfb76c]">
-              Strictly 18+ Adults Only • 100% Cash on Arrival Guarantee • Total Privacy Maintained
+              Strictly 18+ Adults Only • Private Enquiry Policy • Mutual Respect Required
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ═══════════════════════════════════════════════════════════════════════
+          11. #TERMS, SAFETY & PRIVACY POLICY SECTION
+          ═══════════════════════════════════════════════════════════════════════ */}
+      <section id="terms" className="py-16 bg-[#08070b] border-b border-[#282033]/60 scroll-mt-24">
+        <div className="mx-auto max-w-5xl px-4 sm:px-6 space-y-6">
+          <div className="text-center mb-8">
+            <span className="text-xs font-bold tracking-widest uppercase text-[#dfb76c] mb-2 block">
+              POLICIES &amp; SAFETY
+            </span>
+            <h2
+              className="text-2xl sm:text-3xl font-bold uppercase text-[#f6f3ee]"
+              style={{ fontFamily: "Playfair Display, Georgia, serif" }}
+            >
+              Terms, Privacy &amp; <span className="gradient-text-gold">Safety Guidelines</span>
+            </h2>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 text-xs sm:text-sm text-[#c4bdad] leading-relaxed">
+            <div className="card-luxury p-6 space-y-2">
+              <h3 className="text-base font-bold text-[#f6f3ee] uppercase" style={{ fontFamily: "Playfair Display, Georgia, serif" }}>
+                Adult Consent &amp; Eligibility
+              </h3>
+              <p>
+                All listings and appointments are strictly restricted to consenting adults aged 18 and above. Any request involving minors, coercion, or unlawful conduct is refused immediately.
+              </p>
+            </div>
+            <div className="card-luxury p-6 space-y-2">
+              <h3 className="text-base font-bold text-[#f6f3ee] uppercase" style={{ fontFamily: "Playfair Display, Georgia, serif" }}>
+                Privacy &amp; Data Retention
+              </h3>
+              <p>
+                Enquiries are handled directly over phone or WhatsApp. We do not publish client identities or maintain a public client database, and enquiry details are used only to coordinate the requested appointment.
+              </p>
+            </div>
+            <div className="card-luxury p-6 space-y-2">
+              <h3 className="text-base font-bold text-[#f6f3ee] uppercase" style={{ fontFamily: "Playfair Display, Georgia, serif" }}>
+                Booking, Cancellation &amp; Arrival
+              </h3>
+              <p>
+                Confirm rates, locality, and expected arrival time before scheduling. If your plans change, notify our helpline as early as possible before dispatch to cancel or reschedule without hassle.
+              </p>
+            </div>
+            <div className="card-luxury p-6 space-y-2">
+              <h3 className="text-base font-bold text-[#f6f3ee] uppercase" style={{ fontFamily: "Playfair Display, Georgia, serif" }}>
+                Safety &amp; Issue Reporting
+              </h3>
+              <p>
+                If a profile does not match expectations or you experience any safety or conduct issue, call <a href={`tel:${phoneNumber}`} className="text-[#dfb76c] font-semibold hover:underline">+91 8398855626</a> or <a href={`tel:${phoneNumber2}`} className="text-[#dfb76c] font-semibold hover:underline">+91 8127690552</a> right away for review.
+              </p>
+            </div>
+          </div>
+
+          <div className="flex flex-wrap justify-center gap-3 pt-2 text-xs">
+            <Link href="/kanpur" className="px-4 py-2 rounded-lg bg-[#181220] border border-[#2d2438] text-[#c4bdad] hover:text-[#dfb76c] transition-colors">
+              Kanpur City Overview
+            </Link>
+            <Link href="/services/vip-escorts" className="px-4 py-2 rounded-lg bg-[#181220] border border-[#2d2438] text-[#c4bdad] hover:text-[#dfb76c] transition-colors">
+              VIP Companion Service
+            </Link>
+            <Link href="/services/luxury-escorts" className="px-4 py-2 rounded-lg bg-[#181220] border border-[#2d2438] text-[#c4bdad] hover:text-[#dfb76c] transition-colors">
+              Luxury 5-Star Service
+            </Link>
+            <Link href="/faq" className="px-4 py-2 rounded-lg bg-[#181220] border border-[#2d2438] text-[#c4bdad] hover:text-[#dfb76c] transition-colors">
+              Frequently Asked Questions
+            </Link>
           </div>
         </div>
       </section>

@@ -1,10 +1,10 @@
 import { Sparkles, Phone, MessageCircle, ArrowRight, Menu, X, Crown } from "lucide-react";
 import { useState } from "react";
 
-const phoneNumber = "+918523045235";
-const phoneNumber2 = "+919621326466";
-const whatsappUrl = "https://wa.me/918523045235?text=Hello%20Totta%20Elite,%20I%20want%20to%20inquire%20about%20booking%20a%20companion.";
-const whatsappUrl2 = "https://wa.me/919621326466?text=Hello%20Totta%20Elite,%20I%20want%20to%20inquire%20about%20booking%20a%20companion.";
+const phoneNumber = "+918398855626";
+const phoneNumber2 = "+918127690552";
+const whatsappUrl = "https://wa.me/918398855626?text=Hello%20Totta%20Elite,%20I%20want%20to%20inquire%20about%20booking%20a%20companion.";
+const whatsappUrl2 = "https://wa.me/918398855626?text=Hello%20Totta%20Elite,%20I%20want%20to%20inquire%20about%20booking%20a%20companion.";
 
 export function Header() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -25,13 +25,13 @@ export function Header() {
     <>
       {/* ─── FLOATING DESKTOP CONCIERGE DOCK ─── */}
       <div className="float-sidebar hidden lg:flex" aria-label="Quick Concierge Access">
-        <a href={`tel:${phoneNumber}`} className="float-phone" title="Call Helpline 1: 8523045235" aria-label="Call Helpline 1">
+        <a href={`tel:${phoneNumber}`} className="float-phone" title="Call Helpline 1: 8398855626" aria-label="Call Helpline 1">
           <Phone size={18} />
         </a>
-        <a href={`tel:${phoneNumber2}`} className="float-phone-2" title="Call Helpline 2: 9621326466" aria-label="Call Helpline 2">
+        <a href={`tel:${phoneNumber2}`} className="float-phone-2" title="Call Helpline 2: 8127690552" aria-label="Call Helpline 2">
           <Phone size={18} />
         </a>
-        <a href={whatsappUrl2} target="_blank" rel="noreferrer" className="float-wa" title="WhatsApp 24/7 Concierge" aria-label="WhatsApp Concierge">
+        <a href={whatsappUrl2} target="_blank" rel="noreferrer" className="float-wa" title="WhatsApp Concierge" aria-label="WhatsApp Concierge">
           <MessageCircle size={18} />
         </a>
       </div>
@@ -51,16 +51,16 @@ export function Header() {
           <Crown className="h-3 w-3" /> LUXURY COMPANIONS
         </span>
         <span className="text-[#d8d1c3] hidden sm:inline">
-          Kanpur &amp; Lucknow Premier Escort Directory • 100% Cash On Arrival • Zero Advance • 45-Min Arrival
+          Kanpur Premier Escort Directory • Private Enquiry• Zero Advance • Scheduled Outcall
         </span>
         <span className="text-[#d8d1c3] sm:hidden">
-          100% Cash On Arrival • 45-Min Delivery
+          Private Enquiry• discreet outcall arrangements
         </span>
         <a
-          href="#cities-coverage"
+          href="/kanpur"
           className="font-bold underline hover:text-[#faebd7] text-[#dfb76c] ml-1 transition-colors inline-flex items-center gap-1"
         >
-          Kanpur &amp; Lucknow Hubs <ArrowRight className="h-3 w-3" />
+          Kanpur Hub <ArrowRight className="h-3 w-3" />
         </a>
       </div>
 
@@ -84,10 +84,10 @@ export function Header() {
                   className="block text-base sm:text-lg font-bold text-[#f6f3ee] leading-tight tracking-wider uppercase"
                   style={{ fontFamily: "Playfair Display, Georgia, serif" }}
                 >
-                  KANPUR &amp; LUCKNOW <span className="gradient-text-gold">ESCORTS</span>
+                  KANPUR <span className="gradient-text-gold">ESCORTS</span>
                 </span>
                 <span className="block text-[9px] uppercase tracking-widest text-[#b8b0a2]">
-                  VIP Escort Service &amp; Call Girls Agency • 24/7 Discretion
+                  VIP Escort Service &amp; Call Girls Agency • Discretion
                 </span>
               </div>
             </a>
@@ -160,13 +160,13 @@ export function Header() {
               ))}
               <div className="pt-3 border-t flex flex-col gap-2" style={{ borderColor: "#282033" }}>
                 <a href={`tel:${phoneNumber}`} className="btn-luxury-gold py-2.5 text-center text-xs">
-                  <Phone className="h-3.5 w-3.5 inline mr-2" /> Helpline 1: +91 8523045235
+                  <Phone className="h-3.5 w-3.5 inline mr-2" /> Helpline 1: +91 8398855626
                 </a>
                 <a
                   href={`tel:${phoneNumber2}`}
                   className="btn-luxury-burgundy py-2.5 text-center text-xs"
                 >
-                  <Phone className="h-3.5 w-3.5 inline mr-2" /> Helpline 2: +91 9621326466
+                  <Phone className="h-3.5 w-3.5 inline mr-2" /> Helpline 2: +91 8127690552
                 </a>
                 <a href={whatsappUrl2} target="_blank" rel="noreferrer" className="btn-luxury-emerald py-2.5 text-center text-xs">
                   <MessageCircle className="h-3.5 w-3.5 inline mr-2" /> WhatsApp VIP Booking
@@ -187,14 +187,14 @@ export function Header() {
           className="flex-1 flex items-center justify-center gap-1.5 py-3 text-xs font-bold text-[#08070b]"
           style={{ background: "linear-gradient(135deg, #c59739, #e5c158)", fontFamily: "Plus Jakarta Sans, system-ui, sans-serif" }}
         >
-          <Phone className="h-3.5 w-3.5" /> 8523045235
+          <Phone className="h-3.5 w-3.5" /> 8398855626
         </a>
         <a
           href={`tel:${phoneNumber2}`}
           className="flex-1 flex items-center justify-center gap-1.5 py-3 text-xs font-bold text-white"
           style={{ background: "#701a75", fontFamily: "Plus Jakarta Sans, system-ui, sans-serif" }}
         >
-          <Phone className="h-3.5 w-3.5" /> 9621326466
+          <Phone className="h-3.5 w-3.5" /> 8127690552
         </a>
         <a
           href={whatsappUrl2}

@@ -5,10 +5,10 @@ import { Footer } from "@/components/Footer";
 import { ProfileModal, Profile } from "@/components/ProfileModal";
 import { Phone, MessageCircle, MapPin, Shield, Star, Clock, Zap, ArrowRight, Heart } from "lucide-react";
 
-const phoneNumber = "+918523045235";
-const phoneNumber2 = "+919621326466";
-const whatsappUrl = "https://wa.me/918523045235?text=Hello,%20I%20want%20to%20book%20an%20escort%20in%20Kanpur.";
-const whatsappUrl2 = "https://wa.me/919621326466?text=Hello,%20I%20want%20to%20book%20an%20escort%20in%20Kanpur.";
+const phoneNumber = "+918398855626";
+const phoneNumber2 = "+918127690552";
+const whatsappUrl = "https://wa.me/918398855626?text=Hello,%20I%20want%20to%20book%20an%20escort%20in%20Kanpur.";
+const whatsappUrl2 = "https://wa.me/918398855626?text=Hello,%20I%20want%20to%20book%20an%20escort%20in%20Kanpur.";
 
 const kanpurProfiles: Profile[] = [
   {
@@ -87,7 +87,7 @@ const kanpurProfiles: Profile[] = [
     reviewsCount: 89,
     height: "5'5\"",
     languages: ["Hindi", "English"],
-    bio: "VIP companion based in Govind Nagar Kanpur. Warm personality, beautiful, and available 24/7.",
+    bio: "VIP companion based in Govind Nagar Kanpur. Warm personality, beautiful, and Available by Appointment.",
     tags: ["VIP", "Govind Nagar", "Discreet"],
     city: "Kanpur"
   },
@@ -159,9 +159,9 @@ const kanpurAreas = [
 export default function KanpurEscorts() {
   const [selectedProfile, setSelectedProfile] = useState<Profile | null>(null);
 
-  const title = "Kanpur Escorts & Call Girls | Escort Service in Kanpur | Call +91 8523045235";
-  const desc = "Verified Kanpur escorts and call girls — Civil Lines, Swaroop Nagar, Kakadeo, Govind Nagar & Mall Road. 100% pay on arrival, zero advance payment. Fast 45-min home/hotel delivery. Call +91 8523045235 / +91 9621326466.";
-  const canonical = "https://totta.kanpureliteservice.com/kanpur-escorts";
+  const title = "Kanpur Escorts & Call Girls | Escort Service in Kanpur | Call +91 8398855626";
+  const desc = "Verified Kanpur escorts and call girls — Civil Lines, Swaroop Nagar, Kakadeo, Govind Nagar & Mall Road. 100% Private Enquiry, zero advance payment. Fast scheduled home/hotel delivery. Call +91 8398855626 / +91 8127690552.";
+  const canonical = "https://kanpureliteservice.com/kanpur-escorts";
   const keywords = "kanpur escorts, escort in kanpur, kanpur call girls, call girl in kanpur, escort service kanpur, civil lines escort kanpur, swaroop nagar call girl, kakadeo escorts, govind nagar call girl";
 
   return (
@@ -179,14 +179,14 @@ export default function KanpurEscorts() {
             Kanpur <span className="gradient-text-pink">Escorts &amp; Call Girls</span>
           </h1>
           <p className="max-w-3xl mx-auto text-sm sm:text-base leading-relaxed mb-6" style={{ color: "#d4aab3" }}>
-            Kanpur's premier verified escort directory. Covering Civil Lines, Swaroop Nagar, Kakadeo, Govind Nagar, Mall Road, Kidwai Nagar &amp; Kanpur Cantt. 100% Cash on Arrival — Zero Advance Deposit.
+            Kanpur's premier verified escort directory. Covering Civil Lines, Swaroop Nagar, Kakadeo, Govind Nagar, Mall Road, Kidwai Nagar &amp; Kanpur Cantt. Private Enquiry— Zero Advance Deposit.
           </p>
           <div className="flex flex-wrap justify-center gap-3">
             <a href={`tel:${phoneNumber}`} className="btn-primary text-sm px-6 py-3">
-              <Phone className="h-4 w-4" /> Call: +91 8523045235
+              <Phone className="h-4 w-4" /> Call: +91 8398855626
             </a>
             <a href={`tel:${phoneNumber2}`} className="btn-primary text-sm px-6 py-3" style={{ background: "linear-gradient(135deg,#8e24aa,#c0134e)" }}>
-              <Phone className="h-4 w-4" /> Call: +91 9621326466
+              <Phone className="h-4 w-4" /> Call: +91 8127690552
             </a>
             <a href={whatsappUrl2} target="_blank" rel="noreferrer" className="btn-whatsapp text-sm px-6 py-3">
               <MessageCircle className="h-4 w-4" /> WhatsApp Booking

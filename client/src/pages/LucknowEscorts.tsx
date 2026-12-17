@@ -5,9 +5,9 @@ import { Footer } from "@/components/Footer";
 import { ProfileModal, Profile } from "@/components/ProfileModal";
 import { Phone, MessageCircle, MapPin, Shield, Star, Clock, Zap, ArrowRight } from "lucide-react";
 
-const phoneNumber = "+918523045235";
-const phoneNumber2 = "+919621326466";
-const whatsappUrl2 = "https://wa.me/919621326466?text=Hello,%20I%20want%20to%20book%20an%20escort%20in%20Lucknow.";
+const phoneNumber = "+918398855626";
+const phoneNumber2 = "+918127690552";
+const whatsappUrl2 = "https://wa.me/918398855626?text=Hello,%20I%20want%20to%20book%20an%20escort%20in%20Lucknow.";
 
 const lucknowProfiles: Profile[] = [
   {
@@ -123,9 +123,9 @@ const lucknowAreas = [
 export default function LucknowEscorts() {
   const [selectedProfile, setSelectedProfile] = useState<Profile | null>(null);
 
-  const title = "Lucknow Escorts & Call Girls | Escort Service in Lucknow | Call +91 8523045235";
-  const desc = "Premium verified Lucknow escorts and call girls — Gomti Nagar, Hazratganj, Indira Nagar, Aliganj, Alambagh & Shaheed Path. 100% pay cash on arrival, zero advance payment. Fast 45-minute delivery. Call +91 8523045235 / +91 9621326466.";
-  const canonical = "https://totta.kanpureliteservice.com/lucknow-escorts";
+  const title = "Lucknow Escorts & Call Girls | Escort Service in Lucknow | Call +91 8398855626";
+  const desc = "Premium verified Lucknow escorts and call girls — Gomti Nagar, Hazratganj, Indira Nagar, Aliganj, Alambagh & Shaheed Path. 100% pay cash on arrival, zero advance payment. Fast 45-minute delivery. Call +91 8398855626 / +91 8127690552.";
+  const canonical = "https://kanpureliteservice.com/lucknow-escorts";
   const keywords = "lucknow escorts, escort in lucknow, lucknow call girls, call girl in lucknow, escort service lucknow, gomti nagar escort lucknow, hazratganj call girl, indira nagar escort, aliganj escort lucknow";
 
   return (
@@ -147,10 +147,10 @@ export default function LucknowEscorts() {
           </p>
           <div className="flex flex-wrap justify-center gap-3">
             <a href={`tel:${phoneNumber}`} className="btn-primary text-sm px-6 py-3">
-              <Phone className="h-4 w-4" /> Call Helpline 1: 8523045235
+              <Phone className="h-4 w-4" /> Call Helpline 1: 8398855626
             </a>
             <a href={`tel:${phoneNumber2}`} className="btn-primary text-sm px-6 py-3" style={{ background: "linear-gradient(135deg,#8e24aa,#c0134e)" }}>
-              <Phone className="h-4 w-4" /> Call Helpline 2: 9621326466
+              <Phone className="h-4 w-4" /> Call Helpline 2: 8127690552
             </a>
             <a href={whatsappUrl2} target="_blank" rel="noreferrer" className="btn-whatsapp text-sm px-6 py-3">
               <MessageCircle className="h-4 w-4" /> WhatsApp Lucknow

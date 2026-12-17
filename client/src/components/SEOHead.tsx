@@ -9,7 +9,7 @@ interface SEOHeadProps {
   schema?: object | object[];
 }
 
-export function SEOHead({ title, description, canonicalUrl = "https://totta.kanpureliteservice.com/", keywords, pageImage, schema }: SEOHeadProps) {
+export function SEOHead({ title, description, canonicalUrl = "https://kanpureliteservice.com/", keywords, pageImage, schema }: SEOHeadProps) {
   useEffect(() => {
     // Title
     document.title = title;
